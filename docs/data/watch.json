@@ -1,7 +1,7 @@
 {
  "pages": {
   "leadership": {
-   "hash": "b5ad6bfceecca24423be5b62fb0afb19ce09f428",
+   "hash": "3c65612471bd9520b1abef9927ce6fff0f7e1f48",
    "lines": [
     "Our Leadership",
     "We are a team of over 48,000 people across the globe, working for a common purpose. We are led by one of India&#39;s most visionary chairmen, supported by a talented and experienced management team.",
@@ -46,14 +46,12 @@
     "Group CFO",
     "Sudipta Bhattacharya",
     "Chief Transformation Officer",
-    "Suresh Manglani",
-    "Executive Director, Adani Total Gas Ltd",
     "Dr. Vinay Prakash",
     "CEO, Adani Natural Resources",
     "Vneet S. Jaain",
     "Managing Director, Adani Green Energy Ltd and CEO, Adani New Industries Ltd"
    ],
-   "checked": "2026-11-28T07:53:17.492786+05:30"
+   "checked": "2026-11-29T07:50:47.358174+05:30"
   },
   "investors": {
    "hash": "13ae5eb5350d5a0efd71b3aec3fe3604e10379fb",
@@ -70,8 +68,19 @@
     "NDTV Ltd",
     "Orient Cement Ltd"
    ],
-   "checked": "2026-11-28T07:53:18.598388+05:30"
+   "checked": "2026-11-29T07:50:48.278744+05:30"
   }
  },
- "events": []
+ "events": [
+  {
+   "page": "leadership",
+   "url": "https://www.adani.com/about-us/leadership",
+   "date": "2026-11-29",
+   "added": [],
+   "removed": [
+    "Executive Director, Adani Total Gas Ltd",
+    "Suresh Manglani"
+   ]
+  }
+ ]
 }

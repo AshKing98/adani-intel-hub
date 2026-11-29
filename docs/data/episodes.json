@@ -1,5 +1,20 @@
 [
  {
+  "date": "2026-11-29",
+  "kind": "weekly",
+  "title": "Week in review",
+  "file": "audio/weekly/2026-11-29.mp3",
+  "secs": 492
+ },
+ {
+  "date": "2026-11-29",
+  "kind": "daily",
+  "title": "Adani Group plans ₹2.2 trillion FY27 capex and seeks approval for airline investments",
+  "file": "audio/daily/2026-11-29.mp3",
+  "words": 483,
+  "secs": 245
+ },
+ {
   "date": "2026-11-28",
   "kind": "daily",
   "title": "Adani charts major aviation expansion, ₹2.2 trillion FY27 capex, and bond offerings",

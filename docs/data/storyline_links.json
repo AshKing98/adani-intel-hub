@@ -42,7 +42,16 @@
   }
  ],
  "bangladesh": [],
- "dharavi": [],
+ "dharavi": [
+  {
+   "id": "66138cd57ab4",
+   "title": "Shiv Sena (UBT), Congress join protest rally against Adani-led Dharavi redevelopment project",
+   "source": "The Hindu",
+   "tier": "independent",
+   "date": "2026-11-29T02:22:00+05:30",
+   "url": "https://www.thehindu.com/news/cities/mumbai/shiv-sena-ubt-congress-join-protest-rally-against-adani-led-dharavi-redevelopment-project/article71755664.ece/amp/"
+  }
+ ],
  "debt-funding": [
   {
    "id": "ef0141b9481f",
@@ -58,7 +67,7 @@
    "source": "Forbes India",
    "tier": "independent",
    "date": "2026-11-27T16:19:56+05:30",
-   "url": "https://www.forbesindia.com/business/aviation/this-week-in-aviation-air-indias-savings-targets-adani-airports-fundraise-photogallery/3001107"
+   "url": "https://www.businesstoday.in/latest/corporate/story/more-airlines-more-choice-adani-seeks-govt-nod-to-invest-in-aviation-challenge-air-india-indigo-duopoly-570051-2026-11-28"
   },
   {
    "id": "c51586f346c9",
