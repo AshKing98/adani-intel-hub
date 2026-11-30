@@ -1,79 +1,161 @@
 {
- "headline": "Adani Group plans ₹2.2 trillion FY27 capex and seeks approval for airline investments",
- "summary": "Adani Group outlined massive expansion plans, targeting ₹2.2 trillion in FY27 capex and an entry into airlines alongside a potential 2027 airport listing. Concurrently, political protests emerged in Mumbai over Dharavi, while the Delhi High Court summoned an Adani Gas official over unfiled regulatory documents.",
+ "headline": "Adani Group plans major investments across airlines, nuclear energy, and infrastructure nationwide.",
+ "summary": "Adani Group is seeking government approval to invest in airlines by lifting ownership caps. Chairman Gautam Adani announced plans for over ₹2.5-lakh crore in nuclear energy and a regional investment focus shift. Meanwhile, opposition protests hit the Dharavi project, and MSCI rebalancing impacts group stocks.",
  "stories": [
   {
-   "id": "93b4de04e724",
+   "id": "b92dff8789eb",
    "company": "airports",
-   "what": "Adani Group plans ₹2.2 trillion capex in FY27 and has asked the government for approval to invest in airlines, seeking an exemption from the 10% equity cap. The group also aims to invest up to $10 billion in data centres over four years and prepare Adani Airport Holdings for listing by 2027.",
-   "why": "Entering airlines would vertically integrate the group's airport platform, while large-scale capex accelerates digital and physical infrastructure monetization ahead of planned demergers.",
+   "what": "Adani Group has requested government permission to invest in the airline sector via funds, existing carriers, or new ventures. Group CFO Jugeshinder Singh stated an exemption request was filed in June to bypass the 10% equity cap placed on airport operators.",
+   "why": "Entering the airline business expands Adani's aviation footprint beyond airport management, allowing it to drive growth in domestic flight capacity.",
    "brief": {
-    "happened": "Adani Group CFO Jugeshinder Robbie Singh announced at the India Debt Capital Market Summit 2026 that the conglomerate plans ₹2.2 trillion capex in FY27. Singh confirmed the group asked the government for permission to invest in airlines, seeking relief from concession rules capping airport operators' airline stakes at 10%. Additionally, the group plans $10 billion capex for data centres via AdaniConneX over four years and expects total borrowings of ₹1.3-1.4 lakh crore in FY27 and FY28, with Adani Airport Holdings potentially ready for demerger or public listing by calendar year 2027.",
-    "background": "Airport concession agreements in India currently prohibit airport operators from holding more than 10% equity in domestic scheduled airlines to prevent anti-competitive conflicts of interest. Flagship Adani Enterprises operates data centres through AdaniConneX, its joint venture with EdgeConneX.",
-    "next": "The government must decide whether to grant an exemption to concession agreements to allow Adani to hold significant equity in airlines.",
+    "happened": "Adani Group has formally approached the government for permission to invest in India's airline sector. Speaking at the India Debt Capital Market Summit, Group CFO Jugeshinder Robbie Singh confirmed the conglomerate filed an exemption request in June to bypass restrictions limiting airport operators to a maximum 10% equity stake in scheduled carriers. The group plans to invest through an airline fund, back existing carriers, or fund new entrepreneurs rather than launching its own airline.",
+    "background": "Public-private partnership rules introduced during the 2006 privatization of Delhi and Mumbai airports cap airport operators at a 10% equity stake in scheduled airlines to prevent conflicts of interest.",
+    "next": "The government and Ministry of Civil Aviation are evaluating the requested regulatory exemption.",
     "numbers": [
-     "₹2.2 trillion planned capex in FY27",
-     "10% current statutory equity cap for airport operators in airlines",
-     "$10 billion targeted investment in data centres over four years",
-     "₹1.3-1.4 lakh crore expected borrowings in FY27 and FY28",
-     "2027 targeted timeline for Adani Airports listing"
+     "10% equity cap on airport operators",
+     "3,200-3,300 daily domestic flights currently",
+     "30,000 daily flights potential target",
+     "60 crore potential flyers target population"
     ],
     "views": [
-     "CFO Jugeshinder Singh says India must expand daily flight capacity to serve a vast underserved population",
-     "CNBCTV18 reports AdaniConneX data centres will be backed by renewable power from group entities",
-     "Moneycontrol reports ports and airports units are positioned to benefit from ongoing trade agreements"
+     "Group CFO Jugeshinder Singh says India has 60 crore potential flyers who lack route options",
+     "Civil Aviation Minister K Ram Mohan Naidu says the exemption request is under consideration",
+     "Business Today reports experts advocate building safeguards against conflicts of interest"
     ]
    },
    "evidence": "independent",
-   "watch": "Civil Aviation Ministry response regarding concessions and equity caps for airport operators",
+   "watch": "Decision from the Ministry of Civil Aviation on the 10% equity cap exemption.",
    "terms": [
-    "demerger",
-    "capex",
-    "concession agreement"
+    "conflict of interest",
+    "equity cap"
    ],
-   "title": "Adani Group plans ₹2.2 trillion capex in FY27, eyes airport business demerger next year",
-   "url": "https://www.cnbctv18.com/business/companies/adani-group-plans-rs-2-trillion-capex-in-fy27-eyes-airport-business-demerger-in-2027-20043244.htm",
-   "source": "CNBCTV18",
-   "coverage": 6,
+   "title": "Govt restriction on airport operators holding more than 10% equity in airlines, Adani seeks exemption",
+   "url": "https://swarajyamag.com/news-brief/adani-airport-holdings-requests-waiver-from-decade-old-rule-capping-airline-equity-at-10-per-cent",
+   "source": "ET Infra",
+   "coverage": 11,
+   "also": []
+  },
+  {
+   "id": "704578db4791",
+   "company": "group",
+   "what": "Chairman Gautam Adani announced plans to invest over ₹2.5-lakh crore in nuclear energy and manufacture 140-seater commercial aircraft in Dholera, Gujarat, with Embraer. The group is prioritizing investments in eastern and northern Indian states.",
+   "why": "This signals a major strategic pivot into nuclear power and high-tech defense/aerospace manufacturing while diversifying geographic presence across India.",
+   "brief": {
+    "happened": "In an interview with BusinessLine, Chairman Gautam Adani outlined major long-term expansion plans. The group plans to deploy over ₹2.5-lakh crore in nuclear energy and spend ₹12-lakh crore across businesses over the next five-six years. Additionally, Adani plans to partner with Brazilian major Embraer to manufacture 140-seater commercial aircraft at Dholera in Gujarat, while prioritizing future investments in eastern and northern states over Gujarat.",
+    "background": "The moves follow India's passage of the SHANTI Act, which opens the nuclear power sector to private sector participation.",
+    "next": "Finalization of partner agreements and state-level project allocations.",
+    "numbers": [
+     "₹2.5-lakh crore planned for nuclear energy",
+     "₹12-lakh crore total capital expenditure planned over 5-6 years",
+     "140-seater aircraft targeted for production"
+    ],
+    "views": [
+     "Gautam Adani says execution is the core unique selling proposition of the group"
+    ]
+   },
+   "evidence": "independent",
+   "watch": "Formalization of the manufacturing partnership with Embraer at Dholera.",
+   "terms": [
+    "capital expenditure",
+    "SHANTI Act"
+   ],
+   "title": "The USP of the Adani Group is execution: Gautam Adani",
+   "url": "https://www.thehindubusinessline.com/companies/the-main-usp-of-the-adani-group-is-execution-gautam-adani/article71751477.ece",
+   "source": "The Hindu BusinessLine",
+   "coverage": 3,
    "also": [
     {
-     "source": "CNBC TV18",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbVhqM0tCZXlSbDEwQ29TR0xpYVVEMDZsSVh4UnhpMUxycHlvUkVEaDVEa0FaaGY4RzlrNnRoZk12RVNlb3V6UUpnSDlTdi1KSE5adGEwX3B0X0JHWDQ3dmZ6MDk3c1p5QmZYZHVsOTZoMjlLWkZSM2drYlVZaWU2aEp4bVJwWjljV0RZaHFCZmViaENvVEpXTlUzMUppc0pfWjB4M1lJdWpKa2VRckM1MmpTYXplOXJnSy0wblk3LVhGNHNxVDd2TmtlckMtQ094LV9sbTluejZMcEc3UmfSAd4BQVVfeXFMUG1YajNLQmV5UmwxMENvU0dMaWFVRDA2bElYeFJ4aTFMcnB5b1JFRGg1RGtBWmhmOEc5azZ0aGZNdkVTZW91elFKZ0g5U3YtSkhOWnRhMF9wdF9CR1g0N3ZmejA5N3NaeUJmWGR1bDk2aDI5S1pGUjNna2JVWWllNmhKeG1ScFo5Y1dEWWhxQmZlYmhDb1RKV05VMzFKaXNKX1oweDNZSXVqSmtlUXJDNTJqU2F6ZTlyZ0stMG5ZNy1YRjRzcVQ3dk5rZXJDLUNPeC1fbG05bno2THBHN1Jn?oc=5"
+     "source": "BusinessLine",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNnpLM1FtXzJPS1NsaUlHU3haaUxBX1hjUS1sckloY25kWThSMDRWZ0hydXpjc1E5RDFJWjBGcnJZa21sWjVUZ1loZERzaVFKczg3MEw1TmEwTGpvcnJxLWFPWk92aWVMcTRDTGZUVlVBc2RtX1VhOVhsWmZGaHFjdnlNRi1JWF81aTM3NnBTVERWQndFSlg1M1dNWUN5aGVkeGdrWTFDNFFoZ0Y5TkNrMnlReXlObG55U2JfcmxiYllNWEM0T0xQbNIByAFBVV95cUxPNnpLM1FtXzJPS1NsaUlHU3haaUxBX1hjUS1sckloY25kWThSMDRWZ0hydXpjc1E5RDFJWjBGcnJZa21sWjVUZ1loZERzaVFKczg3MEw1TmEwTGpvcnJxLWFPWk92aWVMcTRDTGZUVlVBc2RtX1VhOVhsWmZGaHFjdnlNRi1JWF81aTM3NnBTVERWQndFSlg1M1dNWUN5aGVkeGdrWTFDNFFoZ0Y5TkNrMnlReXlObG55U2JfcmxiYllNWEM0T0xQbA?oc=5"
     },
     {
-     "source": "Sahi",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONXVJeUhWbVFMVzdTRWRQTEdfYTdoSXhSRlZpdTFFcjlRM2VoZEZ5UW5maHRGOXl1V0o5Xy1NcWt2M19ld2ZNeDVVUE01UEdwNjF4aTY0VHBVbzVsMVBwcFhsUFBkUlYxbDh2MF9JeDB1WFhYeExNNlBST0Fqend4Yi1qdk1PRGRTcmhoWE1DZ2ZsYnBZT1RpUFJ3UQ?oc=5"
-    },
-    {
-     "source": "NewsBytes",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMWd0RW4wWHhvbDZoWVNBZmRRZ0ltUkN4bmZVQUhjVjRMRTlYbklpM1VYLXlBUm8wN1Vwd194NWppeE5Zc0JHb1hJZjY2SnBKcU1LV1RLQ1dDZnlvTHN6azl2VmZ1bTdqU3h4bm5yX1BxSnk5UWtNSUZXZVItWjFzTlU3NTdFX0lHNWhXbXVYQVRwWG9lbDBQNXo0R0M?oc=5"
-    },
-    {
-     "source": "The Tribune",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT2Y0Vy01M3RIRTJrMlRPVk9xU25ZSzd0TmxuZHZXZy1veTJUem9mQVhxMUsxSW5WMjNOT0d2V3VZeTNnSFlrVTZ3bFlvMVctNHBiemkxbFhacm5GNXJTNTcxZ1dVSWxPbUlabzFPQTBMdjBma3hMaUNTODRkbHlUSjU2UWcyX3BuS0hFRHBadzd6WVZUZnQ3RlRPMTZRcmtaVUxvZE1oMNIBpwFBVV95cUxQT2Y0Vy01M3RIRTJrMlRPVk9xU25ZSzd0TmxuZHZXZy1veTJUem9mQVhxMUsxSW5WMjNOT0d2V3VZeTNnSFlrVTZ3bFlvMVctNHBiemkxbFhacm5GNXJTNTcxZ1dVSWxPbUlabzFPQTBMdjBma3hMaUNTODRkbHlUSjU2UWcyX3BuS0hFRHBadzd6WVZUZnQ3RlRPMTZRcmtaVUxvZE1oMA?oc=5"
+     "source": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMUFJdFVueHF3Y2tZNlZvbnE2dVNsQnVpS05yOWdvaXV4UjJrX1R6VW1ZbUhjWTJueDhmNjB5b2IxU3FhcFp2dFYyWnpXblhndTVjTjM5aGVma3B6VVlCR3hmb1gyMXUySDJzLXBNOE9fbUhDQjVST3QtTjFSeDJpMEwwYXhrQXl4QTY3UjUxbGxpR0xkRUJZV19oUUhpc1RuR09RSFJjSHpWR1BxTnc?oc=5"
     }
    ]
   },
   {
-   "id": "66138cd57ab4",
-   "company": "group",
-   "what": "Opposition parties and the Dharavi Bachao Andolan held a protest march in Mumbai against the Adani-led Dharavi Redevelopment Project on 28 November 2026. Protesters cited claims that the Maharashtra government and BMC handed over nearly 1,200 acres of land to the group.",
-   "why": "Public opposition and political friction pose potential execution and reputational challenges for one of the group's flagship urban development initiatives.",
+   "id": "ec73c1ff6043",
+   "company": "defence",
+   "what": "Adani Group is evaluating five to six nuclear energy projects across four states, targeting 10,000 MW of generation capacity by 2035 with a total planned investment exceeding ₹2.5-lakh crore.",
+   "why": "Establishing a nuclear energy footprint diversifies Adani's power portfolio alongside its existing thermal and renewable assets.",
    "brief": {
-    "happened": "Congress leader Varsha Gaikwad, Shiv Sena (UBT) leader Aaditya Thackeray, and the Dharavi Bachao Andolan led a protest rally dubbed 'Dhadak Morcha' on 28 November 2026. The march proceeded from Mukund Nagar to the Dharavi Experience Centre, opposing the Adani Group-led redevelopment project.",
-    "background": "The Dharavi Redevelopment Project is a marquee urban renewal scheme in central Mumbai awarded to Adani Group, which has faced sustained scrutiny from political opposition groups.",
-    "next": "State authorities and the redevelopment authority are expected to manage ongoing local resistance as project groundwork advances.",
+    "happened": "Adani Group is evaluating five to six nuclear power projects across Gujarat, Rajasthan, Maharashtra, and Madhya Pradesh. Land acquisition is currently underway in these states. The conglomerate is assessing both domestic and international nuclear technologies to reach a target of 10,000 MW of capacity by 2035.",
+    "background": "Private investment in nuclear generation is facilitated by the newly introduced SHANTI Act rules.",
+    "next": "Publication of the final regulatory rules under the SHANTI Act.",
     "numbers": [
-     "1,200 acres of land in Mumbai allegedly handed over according to Shiv Sena (UBT)"
+     "₹2.5-lakh crore planned investment",
+     "10,000 MW generation capacity target",
+     "2035 target completion year",
+     "4 states targeted for land acquisition"
     ],
     "views": [
-     "The Hindu reports opposition leaders and local groups marched from Mukund Nagar to the Dharavi Experience Centre",
-     "Shiv Sena (UBT) claims state authorities and BMC improperly allocated 1,200 acres to Adani Group"
+     "Gautam Adani says project rollouts will begin once the final SHANTI Act rules are published"
     ]
    },
    "evidence": "independent",
-   "watch": "Local municipal clearance updates and further political mobilization in Mumbai",
-   "terms": [],
+   "watch": "Release of final SHANTI Act operational guidelines by the government.",
+   "terms": [
+    "SHANTI Act",
+    "MW"
+   ],
+   "title": "Adani plans ₹2.5 lakh cr nuclear investment across four States",
+   "url": "https://www.thehindubusinessline.com/companies/adani-plans-25-lakh-cr-nuclear-investment-across-four-states/article71751814.ece",
+   "source": "The Hindu BusinessLine",
+   "coverage": 2,
+   "also": [
+    {
+     "source": "BusinessLine",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOW9HRTU5ZUo5b1dOUjBSZkFRNzJHVTRKaFpIb1dUVTFYN0M3WEtmLXhud1VoY3BiT0xtU1hFNnJweTlaaTRSTVlDZnJEVzBJZ3ZvX04yX2dyOXZkbGZ3bE9MM3FZT0ViaHJBUEVmQUhTcWUxX1BHV29DRDd1WF8yUFlfS09QZ1hoVjRUZENQVTMxcVA4eW9hNVl3Xy0tTFZRUmRnOFdINFlZR1cySFRuem15SndXZFJKMEt4MnBfS3ZWdzJoaWfSAcwBQVVfeXFMUENfN00tMWN4S05iZ3lScUZaRUthdkg5YUpiTXRZYzNlVGZPSjNtV05RcC0zVG5OeTB5aWxwaWl2X0JIOXJVSFY4ZGlIOWQ2TEZhV24tcTVYU3dIazNHZ2NEMlhHTGxXeWM0X1lrRFlnYUdRVUdCbG1kTjk0YzkyRUhyN3R1eHpfdy1NWXZzamY1aGtDZExFaEVJVl9oVmlveHdEMkJxSVpuaEFaLW5kRndzQWVWVjdnMzBmbkZhLUc1Slh4eERsazcxb2ZK?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "25a4eeae9c58",
+   "company": "group",
+   "what": "Adani Group's capital expenditure for FY27 is projected to rise by over 41% to ₹2.2 lakh crore, according to Group CFO Jugeshinder Singh.",
+   "why": "Demonstrates aggressive capital deployment across infrastructure verticals despite operational and execution constraints.",
+   "brief": {
+    "happened": "Group CFO Jugeshinder Singh announced that Adani Group's annual capital spending will reach ₹2.2 lakh crore in fiscal year 2026-27. This represents a 41% increase over previous baseline levels, even as execution constraints remain a key consideration.",
+    "background": "The capex surge aligns with the group's broader commitment to invest ₹12-lakh crore over the next five to six years.",
+    "next": "Execution tracking across ongoing infrastructure and energy buildouts.",
+    "numbers": [
+     "₹2.2 lakh crore FY27 capex target",
+     "41% year-on-year increase"
+    ],
+    "views": [
+     "Group CFO Jugeshinder Singh notes execution challenges constrain project pacing"
+    ]
+   },
+   "evidence": "independent",
+   "watch": "Quarterly capex execution updates for FY27.",
+   "terms": [
+    "capex"
+   ],
+   "title": "Adani group's FY27 capex to jump 41 pc to Rs 2.2 lakh cr, constrained by execution challenges: CFO",
+   "url": "https://cfo.economictimes.indiatimes.com/news/strategy-operations/adani-groups-fy27-capex-to-jump-41-pc-to-rs-2-2-lakh-cr-constrained-by-execution-challenges-cfo/136237504",
+   "source": "cfo.economictimes.indiatimes.com",
+   "coverage": 1,
+   "also": []
+  },
+  {
+   "id": "66138cd57ab4",
+   "company": "group",
+   "what": "Opposition political parties and the Dharavi Bachao Andolan staged the 'Dhadak Morcha' protest rally against the Adani-led Dharavi Redevelopment Project on November 28, 2026.",
+   "why": "Political opposition and local protests present execution and social risk for Adani's flagship urban redevelopment effort in Mumbai.",
+   "brief": {
+    "happened": "Opposition political parties, including Shiv Sena (UBT) led by Aaditya Thackeray and Congress led by Varsha Gaikwad, joined the Dharavi Bachao Andolan to hold a protest rally titled 'Dhadak Morcha' in Mumbai on November 28, 2026. Demonstrators voiced opposition to the terms of the Adani-led Dharavi Redevelopment Project.",
+    "background": "The multi-billion dollar project aims to redevelop Mumbai's Dharavi slum district, but faces pushback from local groups and political opposition.",
+    "next": "Further political debates and community consultations regarding project terms.",
+    "views": [
+     "Protest organizers oppose the current execution framework of the redevelopment project"
+    ]
+   },
+   "evidence": "independent",
+   "watch": "State government response to opposition demands regarding Dharavi.",
+   "terms": [
+    "redevelopment"
+   ],
    "title": "Shiv Sena (UBT), Congress join protest rally against Adani-led Dharavi redevelopment project",
    "url": "https://www.thehindu.com/news/cities/mumbai/shiv-sena-ubt-congress-join-protest-rally-against-adani-led-dharavi-redevelopment-project/article71755664.ece/amp/",
    "source": "The Hindu",
@@ -81,90 +163,97 @@
    "also": []
   },
   {
-   "id": "33c3412380bb",
-   "company": "legal",
-   "what": "The Delhi High Court summoned Rohit Chhabra, Senior Vice President of Indian Oil Adani Gas, to appear in court on 10 December 2026. The court is probing how the firm obtained an unfiled regulatory affidavit from the Petroleum and Natural Gas Regulatory Board.",
-   "why": "Judicial scrutiny concerning procedural propriety and early access to regulator documents creates compliance and legal risk.",
+   "id": "a77f740864e2",
+   "company": "defence",
+   "what": "Adani Defence & Aerospace successfully test-fired four Bagheera AT1 vehicle-mounted anti-tank guided missiles at the Pokhran Field Firing Ranges in Rajasthan.",
+   "why": "Validates the technical capabilities of Adani's domestic defense platforms in line with India's indigenous military manufacturing push.",
    "brief": {
-    "happened": "A Division Bench of Justices Prathiba M. Singh and Dinesh Bhatt summoned Rohit Chhabra, Senior VP of Finance and Accounts at Indian Oil Adani Gas Private Ltd., to appear on 10 December 2026. The bench termed it 'surprising' that the company obtained an unfiled Petroleum and Natural Gas Regulatory Board reply affidavit and attached it to its own impleadment plea.",
-    "background": "The proceeding stems from a 2014 writ petition, Great Eastern Energy Corporation Limited v. Union of India & Anr., to which Indian Oil Adani Gas was not originally an official party.",
-    "next": "Rohit Chhabra must appear before the Delhi High Court on 10 December 2026 to explain document access.",
+    "happened": "Adani Defence & Aerospace conducted trials of its Bagheera AT1 missile system at the Pokhran Field Firing Ranges in Rajasthan. The test involved firing four vehicle-mounted anti-tank guided missiles to demonstrate operational readiness and indigenous manufacturing capabilities.",
+    "background": "Adani Defence has been expanding its portfolio of land and aerospace military hardware to supply Indian defense forces.",
+    "next": "Further field trials and evaluation by Indian defense procurement agencies.",
     "numbers": [
-     "10 December 2026 court appearance date",
-     "2 November 2026 date of the Division Bench summons order"
-    ],
-    "views": [
-     "Delhi High Court Division Bench called the unauthorized access to the case record and unfiled affidavit 'surprising'",
-     "LawChakra reports the official must explain how non-public regulator documents were acquired"
+     "4 anti-tank missiles test-fired"
     ]
    },
    "evidence": "other",
-   "watch": "High Court proceedings on 10 December 2026 regarding regulatory document leak concerns",
+   "watch": "Potential induction or trial evaluations by the Indian Armed Forces.",
    "terms": [
-    "impleadment",
-    "writ petition"
+    "anti-tank guided missile"
    ],
-   "title": "Delhi High Court Summons Indian Oil Adani Gas Official Over Access To Unfiled PNGRB Affidavit",
-   "url": "https://lawchakra.in/high-court/delhi-high-court/indian-oil-adani-gas/",
-   "source": "LawChakra",
+   "title": "Adani Defence Fires Four Anti-Tank Missiles At Pokhran, Is Bagheera AT1 The Beginning Of A Much Bigger Defence Manufacturing Ambition?",
+   "url": "https://www.inventiva.co.in/trends/adani-defence-fires-four-anti-tank-missiles-at-pokhran-is-bagheera-at1-the-beginning-of-a-much-bigger-defence-manufacturing-ambition/",
+   "source": "Inventiva",
    "coverage": 1,
    "also": []
   },
   {
-   "id": "cf736fd9bfad",
+   "id": "6ebefbe9ef73",
    "company": "group",
-   "what": "Adani Group Chairman Gautam Adani met Nationalist Congress Party founder Sharad Pawar at Mumbai's Breach Candy Hospital for nearly two hours on 28 November 2026. The hospital visit coincided with national political debate surrounding the proposed Delimitation Bill.",
-   "why": "High-level political engagements draw public attention and reflect the sensitive socio-political environment in which large Indian conglomerates operate.",
+   "what": "Adani Ports and Special Economic Zone MD Karan Adani announced plans to bid for major infrastructure projects in West Bengal, including ropeways, power projects, and a ring road, as part of a ₹1 lakh crore state investment roadmap by 2035.",
+   "why": "Aligns with the group's strategic shift to expand its logistics and infrastructure footprint across eastern India.",
    "brief": {
-    "happened": "Gautam Adani visited NCP (SP) chief Sharad Pawar on 28 November 2026 at Mumbai's Breach Candy Hospital, arriving at 11 am and staying for roughly two hours. Media outlets reported that discussion details were not disclosed, noting this was Adani's second recent visit to Pawar.",
-    "background": "The meeting occurred amid national debate over the BJP-led NDA government's plan to introduce the Delimitation Bill in the Lok Sabha during a special parliamentary session.",
-    "next": "Parliament's special session opens Monday where the Delimitation Bill is expected to be introduced.",
+    "happened": "APSEZ Managing Director Karan Adani detailed plans to bid for major infrastructure initiatives in West Bengal. Key targeted assets include ropeway networks, local power developments, and a ring road project, forming part of a proposed ₹1 lakh crore capital commitment to the state through 2035.",
+    "background": "The Group is prioritizing investment expansion in northern and eastern states.",
+    "next": "Bidding and tender announcements by West Bengal state authorities.",
     "numbers": [
-     "2 hours approximate duration of the meeting",
-     "28 November 2026 date of the meeting"
+     "₹1 lakh crore investment target in West Bengal by 2035"
     ],
     "views": [
-     "Hindustan Times reports Mr Adani enquired about Pawar's health while discussions remained private",
-     "Deccan Chronicle reports the meeting took place amid speculation on opposition stances regarding the Delimitation Bill"
+     "Karan Adani expressed interest in bidding for key state infrastructure projects"
+    ]
+   },
+   "evidence": "other",
+   "watch": "Submission of formal bids for West Bengal state infrastructure contracts.",
+   "terms": [
+    "APSEZ"
+   ],
+   "title": "Adani Group Will Build Ropeways, Power Projects, Ring Road In West Bengal",
+   "url": "https://trak.in/stories/adani-group-will-build-ropeways-power-projects-ring-road-in-west-bengal/",
+   "source": "Trak.in",
+   "coverage": 1,
+   "also": []
+  },
+  {
+   "id": "b233900076f2",
+   "company": "agel",
+   "what": "Adani Green Energy stock is scheduled for passive fund adjustments on Monday, November 30, 2026, driven by MSCI Global Standard Index rebalancing.",
+   "why": "Index rebalancing triggers institutional equity inflows and outflows, driving short-term trading liquidity for group entities.",
+   "brief": {
+    "happened": "MSCI's November 2026 review changes take effect on Monday, November 30, impacting several Indian listed equities including Adani Green Energy. The index rebalancing is expected to generate active trading volumes from exchange-traded funds and passive institutional capital.",
+    "background": "MSCI index reviews occur periodically, altering the weightings of global emerging market constituents.",
+    "next": "Trading volume and net institutional flow tracking at market close.",
+    "views": [
+     "Livemint reports expected buying and selling activity from passive funds"
     ]
    },
    "evidence": "independent",
-   "watch": "Parliamentary debate and opposition positioning on upcoming legislative bills",
-   "terms": [],
-   "title": "Adani calls on Pawar at hosp amid oppn debate over delimitation | Mumbai news",
-   "url": "https://www.deccanchronicle.com/nation/gautam-adani-meets-sharad-pawar-2008872",
-   "source": "Hindustan Times",
-   "coverage": 4,
-   "also": [
-    {
-     "source": "Deccan Chronicle",
-     "url": "https://www.deccanchronicle.com/nation/gautam-adani-meets-sharad-pawar-2008872"
-    },
-    {
-     "source": "Rediff.com",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZ2lXQnQwdGlJcDdkaEJHNEVBdC1vX3dzVzNCWWVIcGxhZHNxRkxGajZ1cmRIS0RsbU9NOE5yVjhSV2Y5Uk5ZMnhQQ0p1cDhrQ2I5V3lEeEtoN0NmcjBNNHJENVZMVDE2QkRIZHJfZXFRRUIwMWtpM1VSdUdxRXdtR3gxZTlZNTRUN1JydzRnNnhzS2pZN2FlTGk5TnVob1dlU0F0cE41NURKbXJYUDVGd3RSRFhZc0V1Q1NSNU5xbTZBdF9wRzBBb2xvbURJQllzblBOcjdn?oc=5"
-    },
-    {
-     "source": "Hindusthan Samachar English",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbGF5dG52V0x2cHoxdU52c1ZzSExkTkVHd3JFNXNaY0NsNTlPWUlDU1VTVmg5OWJmTktRajROZmZxSFQ2a3dfMy1hb282NFpNM3M1dXdaZEVlaW41MWRSQmhUTEpTLTZkUjJjZDVpaDJ2SjU1RFV3WElJYjlDNU5hWkpQV2s3RkJ1SHhGcEFubmJxSTg?oc=5"
-    }
-   ]
+   "watch": "Trading volume and closing share price impact on November 30.",
+   "terms": [
+    "MSCI",
+    "ETF",
+    "rebalancing"
+   ],
+   "title": "MSCI Rejig Alert: Adani Green, Coforge, Groww, NTPC, LIC among stocks to see action on Monday, November 30 | Check list",
+   "url": "https://www.livemint.com/market/stock-market-news/msci-rejig-alert-adani-green-coforge-groww-ntpc-lic-among-stocks-to-see-action-on-monday-november-30-check-list-11795928001522.html",
+   "source": "Livemint",
+   "coverage": 1,
+   "also": []
   }
  ],
  "concept": {
-  "term": "Vertical Integration Cap",
-  "explain": "A vertical integration cap is a regulatory restriction that limits how much ownership an infrastructure operator can hold in companies that use its facilities. In aviation, India's airport concession agreements currently restrict airport operators from owning more than 10% of an airline to prevent anti-competitive favouritism on slots, fees, and gates. Adani Group's request to ease this rule illustrates how infrastructure players seek vertical expansion, while regulators balance market efficiency against conflict-of-interest risks."
+  "term": "Conflict of Interest / Ownership Cap",
+  "explain": "A regulatory restriction preventing a company operating in one part of a supply chain from controlling competing or client assets in another. In infrastructure, airport operators are often restricted from holding major equity in airlines to stop them from favoring their own carriers over competitors in gate allocations and landing fees. Today's news highlights Adani seeking an exemption from India's 10% equity cap to fund domestic airline expansion."
  },
  "question": {
-  "q": "Why would Adani Group seek regulatory approval to invest in domestic airlines despite airport concession agreements capping airline ownership at 10%?",
-  "a": "Adani Group is attempting to unlock vertical synergies across its aviation ecosystem by coupling its network of eight airports, including Mumbai, with direct carrier capacity. However, overcoming the 10% cap requires formal regulatory exemptions to address competition concerns regarding preferential access to airport slots and ground handling."
+  "q": "Why is the Adani Group seeking an exemption to invest in airlines despite existing regulations capping airport operators at 10% equity?",
+  "a": "Adani Group views India's market as severely underserved, projecting potential demand for up to 30,000 daily flights compared to around 3,300 today. By investing via funds or minority stakes, Adani aims to catalyze airline capacity to feed traffic into its airport infrastructure network, though it must resolve potential regulatory conflict-of-interest concerns first."
  },
- "script": "Good morning, Aashish. Here is your Adani briefing for Sunday, 29 November. We begin with major strategic announcements from the group's financial leadership. Adani Group Chief Financial Officer Jugeshinder Robbie Singh announced at the India Debt Capital Market Summit that the conglomerate is planning an enormous capital expenditure of 2.2 trillion rupees in fiscal year 2027. Crucially, Singh publicly confirmed that the group has approached the central government seeking permission to invest in the airline sector. Under current airport concession agreements, airport operators are restricted from holding more than a 10 percent equity stake in domestic scheduled airlines to prevent anti-competitive conflicts of interest. The group, which operates eight airports across India including Mumbai, argued that the country needs a significant expansion in daily flight capacity to serve millions of underserved passengers. Alongside this airline ambition, Singh outlined that the digital infrastructure business aims to deploy up to 10 billion dollars in data centres over the next four years via AdaniConneX, powered by group green energy. Singh also indicated that Adani Airport Holdings could be ready for public listing or demerger by calendar year 2027, with group-level borrowings projected at 1.3 to 1.4 lakh crore rupees in fiscal 2027 and fiscal 2028. Turning to Mumbai, the group's marquee urban transformation initiative faces renewed political pushback. On Saturday, opposition leaders, including Congress leader Varsha Gaikwad and Shiv Sena Uddhav Balasaheb Thackeray leader Aaditya Thackeray, joined the Dharavi Bachao Andolan in a protest march known as the Dhadak Morcha. The rally marched from Mukund Nagar to the Dharavi Experience Centre, protesting against the Adani-led Dharavi Redevelopment Project following claims regarding land allotments in the Mumbai metropolitan region. In legal news, the Delhi High Court has summoned Rohit Chhabra, Senior Vice President of Finance and Accounts at Indian Oil Adani Gas. A division bench of Justices Prathiba M. Singh and Dinesh Bhatt directed Chhabra to appear in person on 10 December 2026. The court expressed surprise after Indian Oil Adani Gas attached an unfiled reply affidavit from the Petroleum and Natural Gas Regulatory Board to its own impleadment application in a 2014 writ petition where the company was not originally a party. Finally, on the corporate-political front, Group Chairman Gautam Adani visited Nationalist Congress Party founder Sharad Pawar at Mumbai's Breach Candy Hospital on Saturday morning, spending nearly two hours inquiring after his health amid broader national political developments. Today's concept of the day is the Vertical Integration Cap, a statutory threshold preventing infrastructure managers from owning customer businesses to prevent market distortion, precisely like the 10 percent airline equity restriction Adani is currently challenging. As you head into your meetings, consider this question: Why would Adani Group seek regulatory approval to invest in domestic airlines despite airport concession agreements capping ownership at 10 percent? The answer lies in capturing end-to-end aviation traffic value, though it demands navigating stringent anti-trust scrutiny. Have a productive day ahead.",
- "_model": "gemini-3.7-flash",
- "date": "2026-11-29",
- "generated": "2026-11-29T07:48:46.586984+05:30",
+ "script": "Good morning, Aashish. Here is your Adani briefing for Monday, 30 November. Today's top story spans the group's aviation ambitions. Adani Group has formally requested government permission to invest in India's airline sector. Group Chief Financial Officer Jugeshinder Robbie Singh confirmed an exemption request was submitted to lift the current 10% equity cap placed on airport operators. The group plans to invest through an airline fund or by backing existing carriers to help scale domestic flight infrastructure, rather than building its own airline from scratch. Remaining in energy, Chairman Gautam Adani announced plans to deploy over 2.5 lakh crore rupees in nuclear power across four states, targeting 10,000 megawatts of generation capacity by 2035 under the new S-H-A-N-T-I Act framework. The chairman also highlighted a manufacturing partnership with Brazil's Embraer to build 140-seater commercial aircraft in Dholera, Gujarat, alongside a broader strategic push into northern and eastern states. Looking at annual capital commitments, the group CFO revealed that capital expenditure for fiscal year 2027 will rise 41 percent to 2.2 lakh crore rupees, though execution challenges remain a constraint. In local infrastructure developments, A-P-S-E-Z, Adani Ports and Special Economic Zone, Managing Director Karan Adani shared plans to bid for West Bengal projects, including ropeways and ring roads, under a 1 lakh crore rupee commitment by 2035. On the defense front, Adani Defence successfully test-fired four Bagheera A-T 1 anti-tank guided missiles at Pokhran. Meanwhile, in Mumbai, opposition parties staged the Dhadak Morcha protest rally against the Dharavi redevelopment project. Finally, watch trading activity today in A-G-E-L, Adani Green Energy, as M-S-C-I index rebalancing takes effect. Today's concept of the day is regulatory ownership caps, designed to prevent conflicts of interest between airport operators and airlines. The key question for you: how does Adani's push into airline investment complement its airport operating strategy, and what regulatory safeguards will be required?",
+ "_model": "gemini-3.6-flash",
+ "date": "2026-11-30",
+ "generated": "2026-11-30T07:57:00.797646+05:30",
  "counts": {
-  "fresh": 43,
-  "archive": 199
+  "fresh": 39,
+  "archive": 224
  }
 }

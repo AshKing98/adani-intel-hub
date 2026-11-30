@@ -11,7 +11,16 @@
  ],
  "hasdeo": [],
  "carmichael": [],
- "khavda": [],
+ "khavda": [
+  {
+   "id": "3a3d5174d94f",
+   "title": "Inside the Khavda power grid scare: When 17 lines tripped in 16 seconds",
+   "source": "Business Standard",
+   "tier": "independent",
+   "date": "2026-11-29T23:18:12+05:30",
+   "url": "https://www.business-standard.com/industry/news/inside-the-khavda-power-grid-scare-when-17-lines-tripped-in-16-seconds-126112900853_1.html"
+  }
+ ],
  "hindenburg-sebi": [],
  "us-cases": [],
  "kenya": [],
@@ -53,6 +62,14 @@
   }
  ],
  "debt-funding": [
+  {
+   "id": "ec73c1ff6043",
+   "title": "Adani plans ₹2.5 lakh cr nuclear investment across four States",
+   "source": "The Hindu BusinessLine",
+   "tier": "independent",
+   "date": "2026-11-29T12:31:00+05:30",
+   "url": "https://www.thehindubusinessline.com/companies/adani-plans-25-lakh-cr-nuclear-investment-across-four-states/article71751814.ece"
+  },
   {
    "id": "ef0141b9481f",
    "title": "Adani Group capex: ₹2.2 lakh crore investment planned for FY27",
