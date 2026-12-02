@@ -1,288 +1,279 @@
 {
- "headline": "Adani charts ₹2.5 lakh crore nuclear foray, battery sales, and airline entry ambitions",
- "summary": "Gautam Adani announced plans for an over ₹2.5 lakh crore foray into nuclear power across four states, while Adani Green Energy executed major battery storage power sale agreements. Concurrently, the group is seeking government permission to invest directly in commercial airlines and managing regional transmission land disputes.",
+ "headline": "Adani expands energy, tech, and hospitality while facing airport regulatory friction.",
+ "summary": "Adani Green Energy signed intra-group power sale agreements for 10,258 MWh of battery storage capacity, while the group announced a new AI data center project with Microsoft in Gujarat. Concurrently, Adani Airports faces opposition from IATA over proposed capacity cuts at Mumbai airport and public scrutiny regarding parking changes.",
  "stories": [
   {
-   "id": "e5580a29460d",
-   "company": "group",
-   "what": "Adani Group plans to invest over ₹2.5 lakh crore across five to six nuclear energy projects spanning Gujarat, Rajasthan, Maharashtra, and Madhya Pradesh. Chairman Gautam Adani confirmed that land acquisition is underway as the sector opens to private investment.",
-   "why": "It positions the conglomerate at the forefront of India's newly liberalised civil nuclear sector, creating a massive long-term base-load power portfolio.",
-   "brief": {
-    "happened": "Adani Group is planning to enter the civil nuclear energy sector by investing more than ₹2.5 lakh crore across five to six projects. According to Chairman Gautam Adani, the projects will be situated across Gujarat, Rajasthan, Maharashtra, and Madhya Pradesh. The conglomerate is currently acquiring land across these states and evaluating specific project blueprints as India prepares to open nuclear power generation to private sector participation under new statutory provisions.",
-    "background": "The group's nuclear entry is tied to the opening of the sector under the Sustainable Harnessing and Advancement of Nuclear Energy for Transforming India (SHANTI) Act, 2025. Private participation was previously restricted.",
-    "next": "The conglomerate is awaiting the notification of final operational rules under the SHANTI Act, 2025 to formally launch project development.",
-    "numbers": [
-     "Over ₹2.5 lakh crore cumulative planned investment",
-     "5 to 6 evaluated nuclear projects",
-     "4 target states: Gujarat, Rajasthan, Maharashtra, Madhya Pradesh"
-    ],
-    "views": [
-     "Chairman Gautam Adani says the group is evaluating five-six projects and awaiting final SHANTI Act rules before play begins",
-     "BusinessLine reports land acquisition is already underway across four identified states"
-    ]
-   },
-   "evidence": "independent",
-   "watch": "Notification of the final SHANTI Act, 2025 administrative rules by the government.",
-   "terms": [
-    "SHANTI Act",
-    "Base-load power"
-   ],
-   "title": "Adani plans to foray into nuclear energy sector, invest over ₹2.5 lakh crore across four states: Report",
-   "url": "https://www.businesstoday.in/latest/corporate/story/adani-plans-to-foray-into-nuclear-energy-sector-invest-over-rs-2-5-lakh-crore-across-four-states-report-570179-2026-11-30",
-   "source": "Business Today",
-   "coverage": 7,
-   "also": [
-    {
-     "source": "The Hindu BusinessLine",
-     "url": "https://www.thehindubusinessline.com/companies/adani-plans-25-lakh-cr-nuclear-investment-across-four-states/article71751814.ece"
-    },
-    {
-     "source": "BusinessLine",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOW9HRTU5ZUo5b1dOUjBSZkFRNzJHVTRKaFpIb1dUVTFYN0M3WEtmLXhud1VoY3BiT0xtU1hFNnJweTlaaTRSTVlDZnJEVzBJZ3ZvX04yX2dyOXZkbGZ3bE9MM3FZT0ViaHJBUEVmQUhTcWUxX1BHV29DRDd1WF8yUFlfS09QZ1hoVjRUZENQVTMxcVA4eW9hNVl3Xy0tTFZRUmRnOFdINFlZR1cySFRuem15SndXZFJKMEt4MnBfS3ZWdzJoaWfSAcwBQVVfeXFMUENfN00tMWN4S05iZ3lScUZaRUthdkg5YUpiTXRZYzNlVGZPSjNtV05RcC0zVG5OeTB5aWxwaWl2X0JIOXJVSFY4ZGlIOWQ2TEZhV24tcTVYU3dIazNHZ2NEMlhHTGxXeWM0X1lrRFlnYUdRVUdCbG1kTjk0YzkyRUhyN3R1eHpfdy1NWXZzamY1aGtDZExFaEVJVl9oVmlveHdEMkJxSVpuaEFaLW5kRndzQWVWVjdnMzBmbkZhLUc1Slh4eERsazcxb2ZK?oc=5"
-    },
-    {
-     "source": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN18yN182RExmellQc2x5N1JPeXNhdVhSX21CLUc5WGlVd2J1MC1KSjI0MzJPdWEwaHJBczNfeGwxVVVmdmtpdkZ0OFd0cnZiSnZzMEtiYmJIbHIwci1GSmMxS3BEMG9oa0JsOU5nNW1HRGVwYUY1bUxIVTZGRGtMbE5udEMwNjRDSDBrbG1nY2FGU2pmV28xOFE4MERaVEEzQkM3LXMtc21pa0cyVGREUDNGbHN2VFEyMEE?oc=5"
-    },
-    {
-     "source": "FlipItMoney",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOGRRNHpla0dwZklJSl95WUN5TmZrNlR4X1JLWVY2bExaQ2hJaFdQVlUySjRIc0JHRHQwU1h3TDQ3WEFRMkRScTVUTXZYZmNaRERMdWxySUlZaUJVcmttXzF2QjlUbURqdE9WYm9EUzIwQ2lnTUE1NTVqdnp1T1R2M0dpY2dycWNwbVJOUl8xdHpNQjdVZFVHTklCQjBxUHlFVE9hMGxxQXp6UQ?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "0c2ad182f50e",
+   "id": "8a40398fa991",
    "company": "agel",
-   "what": "Step-down subsidiaries of Adani Green Energy signed Power Sale Agreements to sell 10,258 MWh of power from Battery Energy Storage Systems to Powerpulse Trading Solutions. The agreed tariff is fixed at ₹4.94 per kWh plus charging costs.",
-   "why": "This commercialises AGEL's large-scale energy storage capacity through an intra-group power trading structure, establishing predictable cash flows for utility-scale battery deployments.",
+   "what": "Adani Energy Solutions subsidiary PTSL executed power sale agreements with step-down subsidiaries of Adani Green Energy for 10,258 MWh of battery energy storage system capacity. The contracted capacity spans six projects with a tariff set at ₹4.94 per kWh plus charging costs.",
+   "why": "Demonstrates internal group synergies between renewable generation and grid transmission, securing long-term power purchase commitments for large-scale storage infrastructure.",
    "brief": {
-    "happened": "Step-down subsidiaries of Adani Green Energy Limited executed Power Sale Agreements on November 30, 2026, at 10:30 AM with Powerpulse Trading Solutions Limited, a wholly owned subsidiary of Adani Energy Solutions Limited. The contracts cover projects with a total contracted PSA capacity of 10,258 MWh and an aggregate installed capacity of 11,348 MWh. Power will be supplied at a base tariff of ₹4.94 per kWh, with the cost of charging power billed separately.",
-    "background": "The battery systems are housed under various special purpose vehicles, including Adani Renewable Energy Forty Four Limited, to supply firm and dispatchable renewable storage.",
-    "next": "Operational integration and scheduling of dispatches under the signed BESS power supply contracts.",
+    "happened": "Powerpulse Trading Solutions Limited (PTSL), a wholly owned subsidiary of Adani Energy Solutions Limited (AESL), signed power sale agreements (PSAs) on the morning of 30 November 2026 with multiple step-down subsidiaries of Adani Green Energy Limited (AGEL). Under the agreements, PTSL will procure 10,258 MWh of battery energy storage system (BESS) capacity across six individual projects ranging from 758 MWh to 2,211 MWh. The installed capacity totals 11,348 MWh. The agreed tariff is set at ₹4.94 per kWh, excluding the underlying cost of charging power.",
+    "background": "The transaction reflects routine business operations between Adani's renewable power generation unit and its energy trading and transmission arms to commercialize utility-scale storage.",
+    "next": "Developing and commissioning the BESS facilities under the respective special purpose vehicles to begin power supply to PTSL.",
     "numbers": [
-     "10,258 MWh total contracted PSA capacity",
-     "11,348 MWh aggregate installed capacity",
-     "₹4.94 per kWh tariff plus charging costs"
+     "10,258 MWh contracted BESS capacity",
+     "11,348 MWh total installed capacity",
+     "₹4.94 per kWh tariff plus charging costs",
+     "6 project locations under special purpose vehicles"
     ],
     "views": [
-     "Adani Energy Solutions Limited says agreements were executed in the ordinary course of business",
-     "Regulatory filings confirm Powerpulse Trading Solutions will purchase power from AGEL subsidiaries"
+     "Company regulatory filing states the agreements signify a strategic move within the ordinary course of business",
+     "Powerline Magazine reports projects are housed under AGEL step-down subsidiaries like Adani Renewable Energy Forty Four Limited",
+     "Economic Times reports execution was finalized at 10.30 a.m. on 30 November 2026"
     ]
    },
    "evidence": "independent",
-   "watch": "Commercial delivery schedules and off-taker integration of the battery assets.",
+   "watch": "Execution timelines for BESS facility construction across the six subsidiary sites.",
    "terms": [
     "BESS",
     "PSA",
-    "MWh"
+    "Tariff"
    ],
-   "title": "Adani Green Energy signs agreements to sell 10,258 MWh of stored power",
-   "url": "https://www.equitybulls.com/news/379829/adani-energy-solutions-subsidiary-signs-power-sale",
-   "source": "Business Standard",
+   "title": "Adani Energy Solutions arm signs PSAs for 10,258 MWh of BESS capacity",
+   "url": "https://powerline.net.in/news/adani-energy-solutions-arm-signs-psas-for-10258-mwh-of-bess-capacity-12855372",
+   "source": "Powerline Magazine",
    "coverage": 7,
    "also": [
     {
-     "source": "EquityBulls",
-     "url": "https://www.equitybulls.com/news/379829/adani-energy-solutions-subsidiary-signs-power-sale"
+     "source": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYi02SDhMdU1YMU85NHhDSXljaFZGc19wa3d2dW5MMmU5LUplRWotc0stX1FUTGJ5QVN2TEt6UWJiblIzX3VkUllPenNNaXRveHBrVnUxYzZXZGVDTC0tLVlCaHVVTkVfQVJ5WEpSTDd5QjJNS1JvSWxvbWdmeHlWaWJCRkNQREJSRXlVWG5Xb0k1UlZRSEgzalNwUzFjMmdrNWNMeXBKZGJBVXZfOGRVaERRWG5mLXlqVG1LT2lMVTFLWnpubVRqNGppMV9DTDNxMExlaWhiT0RlaG_SAdsBQVVfeXFMT2ItNkg4THVNWDFPOTR4Q0l5Y2hWRnNfcGt3dnVuTDJlOS1KZUVqLXNLLV9RVExieUFTdkxLelFiYm5SM191ZFJZT3pzTWl0b3hwa1Z1MWM2V2RlQ0wtLS1ZQmh1VU5FX0FSeVhKUkw3eUIyTUtSb0lsb21nZnh5VmliQkZDUERCUkV5VVhuV29JNVJWUUhIM2pTcFMxYzJnazVjTHlwSmRiQVV2XzhkVWhEUVhuZi15alRtS09pTFUxS1p6bm1UajRqaTFfQ0wzcTBMZWloYk9EZWhv?oc=5"
     },
     {
-     "source": "PSU Connect",
-     "url": "https://www.psuconnect.in/power-sector-news/adani-green-energy-signs-psas-for-10-258-mwh-battery-storage-capacity"
+     "source": "Saur Energy",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUlFOZjV4aXdhUnkzcUQ3Ql9VMHRYUUt0dk5mdUtHNFhlWFM0eFNmN1UzaTdWbGQ3UjFsZ3BhbkZBb2pBMkJhcTVseXRKRUsySHdzNUZScGRqT2xfcnE0YkVWRGtMMGdhTXRqODVUMFJySXp5Y3UxSVk0OEkzMy04b0FjaW0yQWJhQ0h4LTZ5ZlNQUFZsRThiN2VwV3J4WTJuQnVfcDJFdlY4ZVNBVDB5WS1ISHRTbmZvMVVfZg?oc=5"
     },
     {
-     "source": "Urban Acres",
-     "url": "https://urbanacres.in/adani-green-signs-deal-for-1-ua38d2a7920af7bb13/"
+     "source": "Power Magazine India",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRkJQU0RYNmtMdmJsSEx6Tkwwa1lDSjVqNFVMU2NzZDJaVC00WlJ6LVBfLUFncXhYRVdtb3oxVF9pU202bG92a2d6TDMwbHVXR0JBdzlLOHlqcGRJT0gzRUItVk1lb1AyVVRhZFJxek96R1VsSVZ0WFY1MkxfMzBzZ0N4eHkxRlNldXhvSkxXMm03b1JBTFZhTF9RM09EQVNUbFlBTnN4bVpGMEk?oc=5"
     },
     {
-     "source": "Rediff Money",
-     "url": "https://money.rediff.com/news/market/adani-green-energy-sells-10-258-mwh-power-from-storage-projects/59058820261130"
+     "source": "ET EnergyWorld",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQN2M5dGJNeEx3NjNhQ3pLZ2lTbU1fXzZzM2RLUFVhMk9EMGFJWEl0dmhzNi1uWVdjb1J1RVdQTUdMVXE5RV8zYzU0MHNBcExBdWRBaXpxTG8zUlUyUUJjTzdvYjJZWWhtZEFRenJPWkFkTHppYXhGMU10QUFmRzVwc3FIOEdpX05fMW9KcWY3bmozSjZCa21LUXVROXVPbTBob0tJaFFQa3ozOTNIc1ZfbGtlUTcyQlpwcVNxS2ZGSm9WMTBPN3RYMGd2eWfSAdIBQVVfeXFMUHFoTUQ2cnN2VXNEVzJwNmJvM2J5OHFMYzA2NFdDeVA5Ykg4MmFJRnlvVEtxVXVmTWktMlM1aXVuTVA2a25ZUGhrY2NTVjFZMlN6ZWZGMXk4dHpQVUdCVmZxbkQ4VHM4U2hYQXB1Q0J1M0Z6R1JkM1BGbFZBODFkT3h5OG9PSGlEUi1GN2pNLTBCa1UzU3hNdzlUUGxiRlQ1VUtBZW9jM3dNWC13dFVNMTRaaGhDdlhBOU1qVnZZUWhRMzQ1VFJva3g3MEUyN1prTTNB?oc=5"
     }
    ]
   },
   {
-   "id": "cbcc8ec4c935",
-   "company": "airports",
-   "what": "Adani Group confirmed it is seeking central government approval to invest in domestic commercial airlines, having requested an exemption from rules capping airport operators at 10% equity in carriers. Following CFO Jugeshinder Singh's remarks, shares of InterGlobe Aviation (IndiGo) fell over 2%.",
-   "why": "Securing cross-ownership between airports and airlines would disrupt the aviation value chain, allowing Adani to vertically integrate passenger and route management across its airport network.",
+   "id": "f5f367f522b3",
+   "company": "dc",
+   "what": "Adani Group announced a partnership with Microsoft to establish a major artificial intelligence data center infrastructure project in Dholera, Gujarat. The project expands on Adani's existing technology partnerships with Google and Amazon across India.",
+   "why": "Positions Adani as a key infrastructure provider for global hyper-scalers, competing directly with major Indian conglomerates in the expanding AI compute market.",
    "brief": {
-    "happened": "Group CFO Jugeshinder (Robbie) Singh stated that Adani Group hopes the central government will allow it to invest directly in the airline sector. The group previously submitted an exemption request in June to bypass regulatory limits that restrict airport operators to holding a maximum of 10 percent equity in scheduled airlines. Singh argued that India needs to expand its flight capacity from 3,300 to 30,000 aircraft. Market reaction saw InterGlobe Aviation shares slide by more than 2 percent.",
-    "background": "Current civil aviation regulations bar airport developers from owning significant equity stakes in scheduled passenger airlines to prevent anti-competitive practices and preferential slot allocation.",
-    "next": "Ministry of Civil Aviation review and regulatory determination on the group's equity exemption petition.",
+    "happened": "Adani Group Chairman Gautam Adani confirmed in an interview that the group is undertaking a new artificial intelligence infrastructure project at Dholera in Gujarat in partnership with Microsoft. The development adds to Adani's portfolio of hyperscale AI data centers being constructed across India. The group has already established major tech alliances, including a previously announced joint AI hub project with Google located in Visakhapatnam, Andhra Pradesh.",
+    "background": "India's top conglomerates—Adani, Reliance Industries, and Tata Group—have significantly escalated investments in data center and AI compute capacity over the past year.",
+    "next": "Official joint corporate announcement specifying capacity, capital expenditure, and construction timelines for the Dholera site.",
     "numbers": [
-     "10% current statutory equity limit for airport operators in airlines",
-     "2% drop in IndiGo (InterGlobe Aviation) shares following remarks",
-     "30,000 target fleet capacity cited by CFO versus 3,300 existing"
+     "1 new AI data center project announced in Dholera",
+     "3 global tech partners cited: Microsoft, Google, Amazon"
     ],
     "views": [
-     "CFO Jugeshinder Singh says India should aim to boost domestic flight capacity nearly tenfold",
-     "TheWire.in reports a formal exemption request was submitted in June to bypass cross-holding restrictions"
+     "Gautam Adani says a new project is being undertaken with Microsoft in Dholera and will be announced soon",
+     "The Morning Context reports Adani appears to be the frontrunner among Indian conglomerates in the AI data center race"
     ]
    },
    "evidence": "independent",
-   "watch": "Policy announcements or draft amendments from the Ministry of Civil Aviation regarding airport-airline cross-holding limits.",
+   "watch": "Formal announcement of capacity figures and power allocation for the Dholera data center.",
    "terms": [
-    "Cross-holding",
-    "Scheduled carrier"
+    "Hyperscale",
+    "AI Infrastructure"
    ],
-   "title": "Adani wants to invest in airlines, says CFO; IndiGo shares fall over 2%",
-   "url": "https://www.moneycontrol.com/news/business/markets/adani-wants-to-invest-in-airlines-says-cfo-indigo-shares-fall-over-2-14091742.html",
-   "source": "Moneycontrol",
-   "coverage": 6,
+   "title": "Adani, Microsoft plan AI Data Centre project at Dholera",
+   "url": "https://www.thehindubusinessline.com/companies/adani-microsoft-plan-ai-data-centre-project-at-dholera/article71764280.ece",
+   "source": "The Hindu BusinessLine",
+   "coverage": 8,
    "also": [
     {
-     "source": "Moneycontrol.com",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdlBPNk0zUkhYaE8zM3BFYTRQaXJ6R2F5eDNEY2tYSjNJSVNQMy1WR3k1cTZUUXV5d1NqM2IwaTY5N2N4WFZPN04xRjFHYU9qd2Znblk1N1JxaEpjWmU2dDB4dVVMa1Bxb3hSSE05UnVQOXYyTFY1cUtkYkpNY1g5dVZHVHpOLWhHZWdLTjhzSWVWZE5LSGJvVmdlMzBMemF3b3BQZVRmVGR2SUkyLVpDRFZCWUxyWFN1bkdMck8xZkFNcWRVRDE1TEVzUkhJUdIB0wFBVV95cUxPTEw4SS1qQ3huQVpLdWJMSHJfNDZpWnNQaERUbXEwMXcyc1EzbTB5dG5iSWZUMDdTSzEyZDBKSlNUUEFXaFhNbFJuZG51NUFCUVBITXIwTzlFX2N2N01PS1NTQ2xCdGpBSDhtelh0VGdNaVprV3Nyd1prYWYtOWNLYVVrN0ZBRHp5aVdFZlhGaGp0cklrZUg0ZEdQRGpWV3RvdkRHelZPdWozLXViQlhLc0x0bXpld0EybXVFV1pScnFIWVZldXp0ZElnYmViOGNqZXlV?oc=5"
+     "source": "BusinessLine",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTnlJcVNPRFQteTkwRjk1NG8yRzd1OFJGc25OSlA3UVhQcHdSVXlmMTZmaTlRYTlNTWZPYmpUa2V5QWJNOTVRejdqYkt0OVBjdndhQjVGdk5KZHE0ck9TQ3B4NTZmY1VmQ1hMaWpsRERxM2pBbkx4WEY4aDlnT1FmSDNGOW9LckpHTHRYSW9uSGlHdnJmU2plUWR1UENXbzRFZU9ZU1hBVndyWXlPa09FZ2pmTFBPcjhPTk1PcmhB0gHEAUFVX3lxTE5BTFhvZzc5VWRxVC04QkN0WkVRTVlQRllxSFI5V2RJZm9RakJEQ2QyY1JfMkVOQUdLY0oyeFpoRnBvY3pNX2xVd2loTGRWUjBGN1NDbmtDczZEbFM5ZUdTX0tQYkJmMko5VENCNGRZTzMtdk1CLTd5NnJ5ZHNTaUdKdExieUozd1R3SFljTDZJWVA0UmlUV3BBZ3FTYU9FcWZTdGZYZ2xuaEw3XzMwV3U3Y0w3d1ltdUNGeXhVWnZKV0hqSmg?oc=5"
     },
-    {
-     "source": "Billionaires.Africa",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSXFDdkFJVVJsM2V5YUZrZ2NnRFBHREVZN19xREhMTmVaRG43N2tSZlQ4cTJNaV9vOEI2VWF4TFFtcFNjRFVIdTFDcjFWMzRJUWtUTzRlSDduOE1wam9vay1jTUNWXzJ0OWdlVGtTcFBLckxvbThLako2blFxczY3bjlXTnJ0OU5WeGxoUlBZVkhIN1JJVng4Rm8yS3JscWlJNDN0dlZsNXZpS0JDTDE4MFdLaEJHVWNvWTh1UEdQbmgtSTg?oc=5"
-    },
-    {
-     "source": "FlipItMoney",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVjNoVzJ2YXhnZGhKc1dWaXA1U1ZGcUF4bHBiV0RIekd4UHI5cmZ5T2pGcGNhaktXN3AzMkc2Vl9FclVHQVNrdWdoNjUzTUJ5c2hxbWZ4VFJ3NnhpZEVFOFFPOUtRdXRUbXhtOVZDZG1FUFRwYk5ZVXJMcENOaE4wMWx3U2I1ZmcwR1k3RXNkemtCcXlodjF5UFJYZmRVWjlj?oc=5"
-    },
-    {
-     "source": "Kotak Neo",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNXVKdmFFdG9ZbXd3MHJ2c2FYb1Byd2pCVFRmQ3UxcU0xLTE5U0tJcFhWU2pGTHhpWEZPMmowVTZBbnQ0M2N2N0VlbkFLaHlmNEpoT0V3NmdKejlaeEJvQlFGcC0xVmo4ampvWURIRTQ2azJiREt6VmtBZTBuVGpSTS1BUWdaLURrUnVuZEl3b1JUc3JfcFRtWW9oUmdYWnpaWU5VbmNlUjRaYThlc3J1el9KbHdRZw?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "0747c7d1a276",
-   "company": "group",
-   "what": "Construction of a power transmission line linked to the Adani Group was halted in Jind, Haryana, following clashes between local farmers and police over land compensation rates. Work stopped after the administration agreed to review payouts.",
-   "why": "Right-of-way disputes and compensation parity claims present execution risks and potential cost escalations for regional power transmission infrastructure delivery.",
-   "brief": {
-    "happened": "Construction work on a transmission line linked to the Adani Group was suspended following violent clashes between local farmers and police in Haryana. The freeze was negotiated during a meeting between the Deputy Commissioner and a 12-member farmers' committee, where officials agreed to review compensation payouts. Protesting farmers agreed to leave existing tower pits unfilled. The project involves erecting 26 towers across four villages in Jind—Dhanda Kheri, Barsola, Khatkar, and Jajwan—to connect Siwani in Bhiwani to the Khatkar power grid.",
-    "background": "Farmers in Jind allege compensation discrimination, noting they are offered ₹50 lakh per acre while landholders in neighbouring Hisar reportedly received ₹1.26 crore per acre, demanding parity with National Capital Region compensation packages.",
-    "next": "Review of land compensation rates by the district administration and the 12-member farmers' committee.",
-    "numbers": [
-     "26 transmission towers planned across 4 Jind villages",
-     "₹50 lakh per acre currently offered to Jind landholders",
-     "₹1.26 crore per acre reportedly granted in neighbouring Hisar"
-    ],
-    "views": [
-     "Farmers accuse authorities of discrimination between districts and demand NCR-level parity",
-     "The Times of India reports the administration agreed to re-evaluate the compensation amount"
-    ]
-   },
-   "evidence": "independent",
-   "watch": "District administration compensation verdict and resumption of tower construction.",
-   "terms": [
-    "Right-of-way",
-    "Grid transmission"
-   ],
-   "title": "Work on project linked to Adani group halted after farmers clash with police",
-   "url": "https://www.tribuneindia.com/news/haryana/sirsa-farmers-breach-barricades-over-adani-project-work-halted/",
-   "source": "The Times of India",
-   "coverage": 2,
-   "also": [
-    {
-     "source": "The Tribune",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ2g1S0ZOMF9LbFJoSUx6RHZZM2N1TGJUalpzV0JNUF8ySW9OX1RhNVB6LXRkX3c1MGpma2xwelczOE1QUFA5NmJUT3BVVmZBYWtBMDNxRmlNaEtmdDRVb0tjZGx6SVNkeEtNNDZoZkNvcnJ5eHFuRkk5QU5zaHVpMUFDOFlOdTlRblhXMGN0UEliM2hkcVlEeXBUTmVyZURaY3YwWG5UZFPSAawBQVVfeXFMTW1GOUYzT0c3Y3JHZFVsZkxuNWhhUVV5cG1TTHN6c01SajV2TlZaZkRDbDJNbnQ3SEJ3bVpHeGJod2duTlpzd2JQZXg0QzFQaWZ6TU1BYUdnY3RBc3M2MGNTM0VBY0xQVXlGWGkwZWo3enJyeVVhUFFMTUZjOUlLQ01GejFTaDM5V2NxdDc1SjhxcURkaDJHd29HR1lLWkJRRHdTR2huYjlJTVZRTQ?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "5d0048c14351",
-   "company": "group",
-   "what": "Bangladesh's Power Minister warned that the country faces a 1,200 MW electricity deficit if supplies from Adani Power are interrupted. The statement explains why Dhaka is constrained from pursuing an aggressive stance on contract revisions.",
-   "why": "Cross-border power purchase agreements carry geopolitical leverage but also sovereign counterparty risks, impacting thermal off-take security and cash collections.",
-   "brief": {
-    "happened": "Bangladesh Power Minister Iqbal Hassan Mahmood Tuku stated publicly that the country risks an immediate 1,200 MW power shortage if cross-border supplies from India's Adani Power are curtailed. Addressing domestic pressure over bilateral agreements, the minister clarified that the threat of deepened load-shedding prevents the interim government from taking a harder unilateral line against the supply contract. Adani Power currently exports roughly 1,200 MW of base-load power into Bangladesh's national grid.",
-    "background": "Adani Power dedicated capacity from its Godda thermal plant to supply power across the border under an export agreement negotiated under earlier bilateral frameworks.",
-    "next": "Ongoing bilateral discussions over power trade logistics and outstanding electricity payments.",
-    "numbers": [
-     "1,200 MW power supply volume at risk of shortfall"
-    ],
-    "views": [
-     "Power Minister Iqbal Hassan Mahmood Tuku says the country cannot risk deeper load-shedding disruptions",
-     "The Financial Express reports Bangladesh's vulnerability limits aggressive contract revisions"
-    ]
-   },
-   "evidence": "independent",
-   "watch": "Payment clearing timelines and continuous dispatch volumes to the Bangladesh grid.",
-   "terms": [
-    "Cross-border PPA",
-    "Load-shedding"
-   ],
-   "title": "Bangladesh faces 1,200MW shortfall if Adani halts supplies: Power Minister",
-   "url": "https://thefinancialexpress.com.bd/trade/bangladesh-faces-1200mw-shortfall-if-adani-halts-supplies-power-minister",
-   "source": "The Financial Express",
-   "coverage": 1,
-   "also": []
-  },
-  {
-   "id": "11511c634b73",
-   "company": "airports",
-   "what": "Nine international cargo airlines, including Emirates and Lufthansa, temporarily suspended freighter operations at Navi Mumbai International Airport due to cargo-handling limitations, infrastructure gaps, and manpower shortages. The halt disrupts approximately 1,000 tonnes of daily air freight.",
-   "why": "Operational bottlenecks at newly developed flagship greenfield airports create initial revenue drag and challenge Adani's aviation logistics timelines.",
-   "brief": {
-    "happened": "Nine global carriers, notably Emirates and Lufthansa, have suspended freighter flights at the newly commissioned Navi Mumbai International Airport. Operations were paused following structural issues with ground infrastructure, cargo processing capacity shortfalls, and a lack of skilled ground personnel. According to initial assessments, the unexpected suspension interrupts an estimated 1,000 tonnes of air freight handled daily, diverting volume to surrounding transport nodes.",
-    "background": "Navi Mumbai International Airport is Adani Airports' high-profile greenfield development intended to alleviate congestion at Mumbai's Chhatrapati Shivaji Maharaj International Airport.",
-    "next": "Rectification of ground cargo handling equipment and ramp-up of trained logistics personnel at the terminal.",
-    "numbers": [
-     "9 international carriers suspending freight services",
-     "1,000 tonnes of daily air cargo affected by the suspension"
-    ],
-    "views": [
-     "The Times of India reports infrastructure gaps and manpower shortages forced airline suspensions",
-     "Livemint reports disruptions impact major global carriers including Emirates and Lufthansa"
-    ]
-   },
-   "evidence": "independent",
-   "watch": "Formal re-commencement dates for international freighter operations at NMIA.",
-   "terms": [
-    "Greenfield airport",
-    "Freighter operations"
-   ],
-   "title": "Navi Mumbai airport faces crisis? Lufthansa, Emirates among 9 airlines halt cargo flights, says report – here's why",
-   "url": "https://www.livemint.com/industry/infrastructure/navi-mumbai-airport-faces-crisis-lufthansa-emirates-among-9-airlines-halt-cargo-flights-says-report-heres-why-11795946467340.html",
-   "source": "Livemint",
-   "coverage": 5,
-   "also": [
     {
      "source": "NewsBytes",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSzNEek1rUi1XeTJvN0pHOG5JX1hQVFk0ejZwcG9RV2oxZ2JmWkxqZ3dLRnZYQUNHMnJtRFlNRzRSNHh6dldiMUdzRGRrWE1HOHRXSzdnVTYxVTdiczlPRXhnSmgyMHJPeW9DQVZCSWhMb2kxVUZEVmF3SDZoQUtJY2k2Z0FXa1FNclZnYWlpN0g5VlFJbUo1aGV3cThETVBmMjFYSzlpMGEtT3pPOEdCUXN5Z0xxbEQwSnZmWnRpcW91eVU?oc=5"
+     "url": "https://www.newsbytesapp.com/news/business/adani-group-microsoft-to-develop-ai-infrastructure-in-gujarat/story"
     },
     {
-     "source": "Aviation A2Z",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMnIwMzFrRUdPcHdYLU5leEdmdkFKOGxIVUJ6Z1NsWlkyR2VaQ0dUWlhWcEQwRGp6YVFLRV8tdFBnbzJFUjJSZHl3azRnYnA3S0pOTl9ISkhWT2FOVk1iZm5JQjFwU2FiRE9CTnA2VjFyRk1iTmt2Wks4TTExcHAyZHl2d0I2NzdMcG1Ga0dOVmZ2ZGIyQ0Z2dGxiS2dDUjZrVmJfX2dxVHRJdGQzem5yQ2lUR2d1LWsz?oc=5"
+     "source": "DeshGujarat",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc3J6ODNYS0Q4MG1zMzFYREEtNzY4TUM0Vk0tdkotQ3F6T3Uzb08tSXBsMkhTQU55Tzg1aFN2YnNBeng0M19rUnZMLVZWQ01kalRNQUJraGFRMVJhOEdVc1Z6QmVqalhLYXpOT0ZEZXdEREJoN1M3YXNOalpRYlRRMDRCUngtQVhNcnZYVnlyMjdILUs1RzJ3WklVcEJ6RVNsNWxtaXUzZjdvbUlXTVpfZmhRQjk0QW9yNXVPWHVRYW1qZw?oc=5"
     },
+    {
+     "source": "theopenpress.in",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYmFqVUlnVUFVMWcxZ0hmZnJIN3Y5QmtDN2xPT0VhMnZjeDZJb1NsSFRDQ0t2eHNSdE5aUEpSRmR0c1pPeGZfa3NqLTBKTDdKRnF2Zm4wSUhlN1lXbzRiTVIxMXpHR1Uta2NycjVGazFKRTBpMFMwUHZqSDNTNTJNeUpBdERCUVhhWEF3aTBB?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "f821eb39bf00",
+   "company": "airports",
+   "what": "The International Air Transport Association submitted a letter to India's Civil Aviation Ministry challenging Adani Airport's plan to cut annual passenger capacity at Mumbai airport by 5 million. Separately, passengers raised concerns over revised parking and cab pickup rules at Terminal 2.",
+   "why": "Regulatory and public friction at flagship city airports can impact non-aeronautical yields, airline relations, and overall slot allocation strategy.",
+   "brief": {
+    "happened": "Global airline body International Air Transport Association (IATA) sent a formal letter to the Ministry of Civil Aviation seeking intervention against Adani Airport's plan to reduce annual passenger capacity at Mumbai airport by 5 million. IATA alleged the plan unfairly affects established carriers. Concurrently, operations at Mumbai Airport's Terminal 2 faced passenger complaints following revisions to parking arrangements, VIP spaces, and Uber cab pickup zones aimed at managing wait times.",
+    "background": "Adani Airports operates primary metropolitan aviation hubs in India, where capacity constraints and land limitations require careful balancing between operational efficiency and carrier access.",
+    "next": "Ministry of Civil Aviation review and response to IATA's representation regarding Mumbai airport capacity.",
+    "numbers": [
+     "5 million passenger annual capacity reduction proposed at Mumbai airport"
+    ],
+    "views": [
+     "IATA alleges Adani Airport cannot pick winners and losers in Mumbai skies",
+     "Financial Express reports Mumbai Airport revised rules at Terminal 2 to improve passenger convenience amid wait-time complaints"
+    ]
+   },
+   "evidence": "independent",
+   "watch": "Civil Aviation Ministry response to IATA's formal complaint.",
+   "terms": [
+    "Capacity Allocation",
+    "Slot Management"
+   ],
+   "title": "Adani Airport can't pick winners and losers in Mumbai skies, says IATA in letter to Civil Aviation Min",
+   "url": "https://www.livemint.com/companies/news/adani-airport-cant-pick-winners-and-losers-in-mumbai-skies-says-iata-in-letter-to-union-civil-aviation-ministry/amp-11796034148159.html",
+   "source": "Livemint",
+   "coverage": 3,
+   "also": [
     {
      "source": "LiveLawBiz",
      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNHBGYWFyb3FDSXl6MWNycjZ3M1g4RVMtcy1EWVNNTGgwNmdVRjF4MFFuanQ3eHI3VnB0Ml91RFYwSjBVd0FqaU1yckJkNGVFYndNc3U3VlNlRHFiN3dIQzNCN3VUQ2xYUlRIdXA3QVVQMm9kSkp1TG5aRzdpOUU3cGFHSUxnRFZlcE05d0M3U1M3UU9Xa3ozNGVQTGd4ZjA2VEJ0MnFUQWV0aUtKQ0RlN2ZUY201WE9DUnJpZzVKZnVNMUZFTFF6UG1xLVJHQdIBzgFBVV95cUxPNHBGYWFyb3FDSXl6MWNycjZ3M1g4RVMtcy1EWVNNTGgwNmdVRjF4MFFuanQ3eHI3VnB0Ml91RFYwSjBVd0FqaU1yckJkNGVFYndNc3U3VlNlRHFiN3dIQzNCN3VUQ2xYUlRIdXA3QVVQMm9kSkp1TG5aRzdpOUU3cGFHSUxnRFZlcE05d0M3U1M3UU9Xa3ozNGVQTGd4ZjA2VEJ0MnFUQWV0aUtKQ0RlN2ZUY201WE9DUnJpZzVKZnVNMUZFTFF6UG1xLVJHQQ?oc=5"
     },
     {
-     "source": "Logistics Insider",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0ySUZjYUhwLWt1cWdzYUJPYUphNUd6bGR4c3FXZGJmVXQzLWZWWkc2VU5XQkFXRnlrYkNjd3JYbnVmUW5Ec1JRZF9CbzJIckdud1lqSDY0Q2JnV243U1k1SHlWWVo4YTJJeXpzUWMwODdadw?oc=5"
+     "source": "Hotelier Buzz",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPM082OW9EbGJmSlQ4aTZjTkNDNVg1b1NZTGhjUm1iZF8tVElWRFc2ejAtWEJrQXVDWWZDazkxRzNsdjVqU1R4R0pxeG95VTFaWnd6eDhxS2ZQQk1jQXo0bTdQTVNKYVZWM3NYWDU2WF9kSmItMFYzeDBPWno4a055VUFkZVRLbW5LbjRfQkU4ck5yekhvaWNTenhBSlRaaU4xaks4enJEOXMwbDdVa3lFU0lneHdHVndOc2I1dWNUYk1rOTA5U2NyVlZR?oc=5"
     }
    ]
   },
   {
-   "id": "d49bf649e497",
-   "company": "agel",
-   "what": "Adani Green Energy saw an estimated $300 million in passive institutional inflows as the semi-annual MSCI November index rebalancing took effect on November 30. The wider rebalancing also drove heavy inflows across other Indian large-caps.",
-   "why": "Passive benchmark inclusions enhance stock liquidity, expand international institutional ownership, and support group valuation stability.",
+   "id": "0539a91259bb",
+   "company": "group",
+   "what": "Adani Realty entered into a strategic management agreement with global hospitality group Accor to take over management of four operational Jaypee hotels adding over 695 rooms. The transition took effect on 30 November 2026 across properties in Delhi, Agra, and Mussoorie.",
+   "why": "Unlocks asset value from real estate holdings through asset-light international brand partnerships without bearing direct operational burdens.",
    "brief": {
-    "happened": "Adani Green Energy Limited's shares witnessed strong institutional activity on November 30 as MSCI's November index rebalancing became effective. According to projections by Nuvama Alternative and Quantitative Research, AGEL attracted approximately $300 million in passive foreign institutional inflows. Other prominent Indian corporations benefiting from the index reweighting included Coforge at $653 million, Life Insurance Corporation of India at $498 million, and Meesho at $254 million.",
-    "background": "MSCI indices are tracked by global exchange-traded funds and passive mutual funds, which automatically adjust component weightings during scheduled semi-annual reviews.",
-    "next": "Settlement and absorption of passive index-related volumes across benchmark constituents.",
+    "happened": "Adani Realty signed a strategic management deal with hospitality major Accor, effective 30 November 2026, transferring management of four operational luxury and premium hotel properties. The deal adds over 695 rooms to Accor's regional footprint. The transferred properties comprise Jaypee Vasant Continental and Jaypee Siddharth in New Delhi, Jaypee Palace Hotel & Convention Centre in Agra, and Jaypee Residency Manor in Mussoorie. Rebranding enhancements are currently underway.",
+    "background": "Adani Realty acquired the hotel assets previously owned by the Jaypee Group, opting to partner with global operators to manage operations.",
+    "next": "Disclosure of new brand identities and completion of physical property renovations.",
     "numbers": [
-     "$300 million in passive inflows into Adani Green Energy",
-     "$653 million in inflows recorded for Coforge",
-     "$498 million in inflows tracked for LIC"
+     "4 luxury and premium operational hotels transferred",
+     "695+ total hotel rooms added to Accor management portfolio",
+     "3 cities involved: New Delhi, Agra, Mussoorie"
     ],
     "views": [
-     "Nuvama Alternative & Quantitative Research estimates AGEL to attract $300 million in passive capital",
-     "The Hindu BusinessLine reports strong market focus across newly weighted equities"
+     "Business Standard reports the agreement supports Accor's target of 300 operational hotels in India by 2030",
+     "Company press release states transition includes brand-led enhancements with new brand identities disclosed later"
     ]
    },
    "evidence": "independent",
-   "watch": "Post-rebalance shareholding patterns and foreign institutional holding percentages.",
+   "watch": "Unveiling of the updated Accor brand identities for the four properties.",
    "terms": [
-    "MSCI rebalancing",
-    "Passive inflows"
+    "Management Agreement",
+    "Asset-Light"
+   ],
+   "title": "Accor Takes Over Four Jaypee Hotels In Deal With Adani Realty",
+   "url": "https://www.businessworld.in/article/accor-takes-over-four-jaypee-hotels-in-deal-with-adani-realty-636068",
+   "source": "BW Businessworld",
+   "coverage": 18,
+   "also": [
+    {
+     "source": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/news/real-estate/accor-and-adani-realty-enter-into-strategic-management-agreement-encompassing-four-hotels/article71763681.ece"
+    },
+    {
+     "source": "Business Standard",
+     "url": "https://www.business-standard.com/industry/news/accor-adani-realty-ink-agreement-to-manage-four-jaypee-hotels-properties-126120101003_1.html"
+    },
+    {
+     "source": "BusinessLine",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPMW9fU3UzSnpBak1PQkhkSXVyZjdvNHNSTGc3c2NPNUtRLUt6VEFaZm10RnByY1JtSVluQnJUZVpoMDlKYXlwSW1oeVQ4WW90bUdNN3lmUVFtbFU3QjM2ZDhoRGJNTmo0Z0JPbmdBTVV2UTNjNDZuU3U4YmlLQ0lObV8tcGZ5VnVCWkNaZ3ZSakZ3SjVzeDRNeFR3Z0xIVDhUcTJJRDFoX2lsalk2c29XSUVmVEJaWmlrLVZiY2RMQzFqTzdTMEdOM2VMM2tfRm56NzFkVjNkeTdJTmlzX1VOYTU3MUFrcVFWT0FCRTVzRzA2dnJ0Y1HSAfwBQVVfeXFMTTZ5TkhhbDlCelJTWllkTml4YXIwVEl1a0pjbm5QZkY1WDZDdWU2UXpFV2d1RkFVdXZTWXhKbDZ0VzQ3MFhHMElpbGMyUW9MaExScFpoNEtRNlNyejZiRWN0ZzVBQ2ozaS1hdlViZUNXS3Y2M3M3UGxMMm9ZMkpYNHc3a1BDS3JjOTdzUlUyWDNrb1U2MmJPOVJSLVJ2bVJTMVY1dzFsTjM4ZS1Fa0lJLUVNd3BPY1ZNcDNFVmFyTkV5Q2FKSEwwcjAzZHktNzczaDFPYVFEeHBwYmx6bEc0MkhNbkREUTNmSHJtUk5NRUdCTUplazdHb1BadS15?oc=5"
+    },
+    {
+     "source": "Livemint",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRlcxMThtVXZvUkJoWktlOHlZTHRWS3JERmpqZzNCZmc4MFZYMkk4aF80b3JGWVRjUEJuZ3VRODgwOV9UQk1ZSHpmX3M1S3NFb3ctN25Iajhhd3VPY3duank3ZWRDVE56c05iSWN6UDcxcDY1YmNnak5qaXg1YWxLOFhuNW9kb1NpemZsWkttNzdQNktwWGxweU1sc21QRlp4VExBRkxUZUVtRGJk0gGyAUFVX3lxTE5BenRKaDRKbllxb25DbU1hQVlZYk9DN0RjNW9vVDlIQVlJc2hoVDJrV21MX1EyZ3lPYXFXUHdkT2tEX05QV2pzN3IwazJZZjZQOFBkNC15OWRlWVVLTzRRcXpxTGNvOUtTa0gtd3loTGg0QXRZcUxlaDdnQ1NySVZMTDFFdHZTMmk3enlYT19UQ05Da182c2psQlNic2tOWEhYc04yNE5BTmFlY0VZYUlwYnc?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "ef08be21cb25",
+   "company": "apsez",
+   "what": "Mitsubishi UFJ Financial Group initiated syndication of its loan commitments supporting Adani Ports' €2.56 billion acquisition of European terminal operator Evos B V. MUFG is approaching at least 16 banks to distribute the credit risk.",
+   "why": "Successful global debt syndication validates institutional banking confidence in Adani's international logistics strategy and cross-border M&A financing.",
+   "brief": {
+    "happened": "Japanese financial services group Mitsubishi UFJ Financial Group (MUFG) has begun syndicating loan commitments tied to Adani Ports and Special Economic Zone Limited's acquisition of Evos B V. The target transaction is valued at €2.56 billion. MUFG has reached out to a minimum of 16 international banking institutions to syndicate the debt and manage overall balance sheet exposure.",
+    "background": "APSEZ is expanding its global liquid storage and port footprint through targeted international acquisitions financed via global investment bank debt facilities.",
+    "next": "Finalization of syndicate membership and closing of loan syndication agreements.",
+    "numbers": [
+     "€2.56 billion total transaction value for Evos B V buy",
+     "16+ target banks reached out to for loan syndication"
+    ],
+    "views": [
+     "Economic Times reports MUFG aims to minimize its risk concentration through multi-bank syndication"
+    ]
+   },
+   "evidence": "independent",
+   "watch": "Final syndicate bank commitments and overall borrowing costs for the deal financing.",
+   "terms": [
+    "Loan Syndication",
+    "Cross-border M&A"
+   ],
+   "title": "MUFG looks to syndicate Adani loan for Evos B V buy",
+   "url": "https://www.newsbytesapp.com/news/business/mufg-seeks-16-banks-for-eur28bn-adani-ports-evos-bv/tldr",
+   "source": "The Economic Times",
+   "coverage": 2,
+   "also": [
+    {
+     "source": "NewsBytes",
+     "url": "https://www.newsbytesapp.com/news/business/mufg-seeks-16-banks-for-eur28bn-adani-ports-evos-bv/tldr"
+    }
+   ]
+  },
+  {
+   "id": "f3a5cd4eb8dd",
+   "company": "group",
+   "what": "Group CFO Jugeshinder Singh expressed interest in potential airline investments, highlighting a target market of 60 crore potential flyers. The CFO advocated for relaxing the regulatory rule capping airport operators' ownership in airlines at 10%.",
+   "why": "Indicates prospective interest in vertical integration across aviation, though current regulatory rules prohibit majority cross-ownership between airports and airlines.",
+   "brief": {
+    "happened": "Adani Group Chief Financial Officer Jugeshinder Singh publicly discussed plans regarding potential investments in the commercial airline sector. Pointing to a addressable market of 60 crore potential domestic flyers, the CFO advocated for expanding India's commercial fleet to support 30,000 daily flights. He explicitly called for regulatory changes, specifically relaxing the existing rule that caps an airport operator's cross-ownership in airlines at 10%. Following these comments, shares of market leader IndiGo declined over 2%.",
+    "background": "Indian aviation regulations restrict airport concessionaires from holding major equity stakes in commercial airlines to prevent conflicts of interest.",
+    "next": "Any formal petition or policy discussion with the Ministry of Civil Aviation regarding cross-ownership norms.",
+    "numbers": [
+     "60 crore projected potential new flyers targeted",
+     "30,000 daily flights cited as long-term market requirement",
+     "10% maximum statutory airport-airline cross-ownership cap highlighted"
+    ],
+    "views": [
+     "Adani CFO Jugeshinder Singh calls for relaxation of the 10% airport cross-ownership rule",
+     "Moneycontrol reports IndiGo shares fell over 2% following the CFO's comments"
+    ]
+   },
+   "evidence": "independent",
+   "watch": "Formal policy feedback or regulatory statements regarding airport cross-ownership laws.",
+   "terms": [
+    "Cross-Ownership",
+    "Duopoly"
+   ],
+   "title": "End Of Aviation Duopoly Or Unfair Advantage? Inside Adani’s Airline Ambitions",
+   "url": "https://www.businesstoday.in/bt-tv/whats-hot/video/end-of-aviation-duopoly-or-unfair-advantage-inside-adanis-airline-ambitions-570192-2026-11-30",
+   "source": "Business Today",
+   "coverage": 3,
+   "also": []
+  },
+  {
+   "id": "d49bf649e497",
+   "company": "agel",
+   "what": "Adani Green Energy was projected to receive approximately $300 million in passive capital inflows as index rebalancing adjustments under the MSCI November index review took effect on 30 November 2026.",
+   "why": "MSCI rebalancing drives non-discretionary foreign institutional investment flows, providing liquidity support and altering institutional ownership share.",
+   "brief": {
+    "happened": "The global index provider MSCI's November index rebalancing took effect on 30 November 2026, impacting several major Indian equities. Quantitative estimates published by Nuvama Alternative & Quantitative Research projected that Adani Green Energy Limited would attract approximately $300 million in passive capital inflows as a result of the index weighting adjustments. Other Indian corporations seeing rebalancing inflows included Coforge with $653 million and LIC with $498 million.",
+    "background": "Inclusion or weight increases in MSCI global benchmark indices mandate foreign passive funds and ETFs tracking the benchmark to purchase underlying shares.",
+    "next": "Subsequent quarterly portfolio holding disclosures tracking institutional holding adjustments.",
+    "numbers": [
+     "$300 million projected passive equity inflow for Adani Green Energy",
+     "$653 million projected inflow for Coforge"
+    ],
+    "views": [
+     "Nuvama Alternative & Quantitative Research provided estimated passive inflow figures for the review",
+     "BusinessLine reports trading volume and focus surged across affected stocks as rebalancing took effect"
+    ]
+   },
+   "evidence": "independent",
+   "watch": "Shareholding pattern filing for Q3 to verify passive institutional inflows.",
+   "terms": [
+    "MSCI Index",
+    "Passive Inflows"
    ],
    "title": "Meesho, Coforge, LIC, Adani Green Energy shares in focus as MSCI November rejig takes effect",
    "url": "https://www.thehindubusinessline.com/markets/meesho-coforge-lic-adani-green-energy-shares-in-focus-as-msci-november-rejig-takes-effect/article71760128.ece",
@@ -308,65 +299,56 @@
    ]
   },
   {
-   "id": "ce67b0d15349",
+   "id": "0747c7d1a276",
    "company": "group",
-   "what": "Adani Realty entered into a strategic hotel management agreement with Accor to operate four hospitality properties. The portfolio includes Jaypee Vasant Continental, Jaypee Siddharth in New Delhi, and the Jaypee Palace Hotel and Convention Centre in Agra.",
-   "why": "The partnership marks an asset-light operating model to monetize commercial hospitality assets acquired via real estate consolidation.",
+   "what": "Construction on a power transmission line connected to an Adani project was halted in Haryana following clashes between local farmers and police over land compensation rates. Authorities agreed to review compensation figures during a meeting with a 12-member farm committee.",
+   "why": "Right-of-way disputes and compensation parity claims pose operational delay risks for linear power transmission infrastructure developments.",
    "brief": {
-    "happened": "Adani Realty signed a strategic management agreement with global hospitality operator Accor to manage four major hotel assets. The properties covered under this operational deal include Jaypee Vasant Continental in New Delhi, Jaypee Siddharth in New Delhi, and the Jaypee Palace Hotel and Convention Centre located in Agra. Under the arrangement, Accor will oversee management, customer operations, and branding for the properties.",
-    "background": "Adani Realty has expanded its commercial and mixed-use footprint through asset acquisitions, bringing in global hospitality managers rather than managing hotel chains in-house.",
-    "next": "Transition of hotel operations, systems, and hospitality branding under Accor's operational control.",
+    "happened": "Construction work on a power transmission line linked to the Adani Group was suspended following clashes between protesting farmers and local police in Jind district, Haryana. The line connects Siwani in Bhiwani district to the Khatkar power grid in Jind, requiring 26 towers across four villages: Dhanda Kheri, Barsola, Khatkar, and Jajwan. Following a meeting between the Deputy Commissioner and a 12-member farmers' committee, both sides agreed to temporarily stop work and review compensation amounts.",
+    "background": "Farmers in Jind demanded compensation aligned with National Capital Region rates, alleging local discrimination over payout discrepancies.",
+    "next": "Administrative review meeting to finalize revised land compensation rates.",
     "numbers": [
-     "4 hotel properties under strategic agreement"
+     "26 power transmission towers planned across 4 Jind villages",
+     "₹50 lakh per acre offered in Jind versus reported ₹1.26 crore per acre paid in Hisar",
+     "12 members on the negotiating farmers' committee"
     ],
     "views": [
-     "NDTV reports strategic management agreement executed between Accor and Adani Realty"
+     "Times of India reports farmers demand compensation on par with NCR rates and accuse authorities of discrimination",
+     "Local administration agreed to formal review of payout rates while farmers agreed not to fill dug tower pits"
     ]
    },
    "evidence": "independent",
-   "watch": "Operational re-branding timelines and capital expenditure programs for property upgrades.",
+   "watch": "Outcome of the district administration's compensation review meeting.",
    "terms": [
-    "Strategic management agreement",
-    "Asset-light"
+    "Right-of-Way",
+    "Transmission Line"
    ],
-   "title": "Accor, Adani Realty Enter Into Strategic Management Agreement For 4 Hotels",
-   "url": "https://www.ndtv.com/india-news/accor-adani-realty-enter-into-strategic-management-agreement-for-4-hotels-12398738",
-   "source": "NDTV",
-   "coverage": 6,
+   "title": "Work on project linked to Adani group halted after farmers clash with police",
+   "url": "https://www.tribuneindia.com/news/haryana/sirsa-farmers-breach-barricades-over-adani-project-work-halted/",
+   "source": "The Times of India",
+   "coverage": 3,
    "also": [
     {
-     "source": "The Hawk",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUENTMm9aeE9lNE41c2xzMHJ1dlcxejV4OVltWHNnRjRxRHAtb1BlMnUyOVpjQURhT3ZqNW1Rd29ZajVpWlE5dk5OWkY2c0NNX3g1eklsQmlNbDNuOEdPM3hma05CNjJNQ3Y2eFBxNHc1V18yUWxvWS1uYjVKMDBhRi1LQ3NXRTV2TjJrdmtkQlZCaF83TFlzRXhvN3RYNl9HenpzZFFiTzZIMTRsYVpKLVBiSEMzdW1pZkFabzB3QjZNQlV0SWV4LUVRTDI1OFI2ZzFKYmtiYUE?oc=5"
-    },
-    {
-     "source": "NDTV Profit",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTUtMZmtQaVJ5V1hYRmVRd0ZsM0doaWZncm5za1RZNG91RUc0RzNNbTlJZG1CR3U3cEIwMzRwdlRzV01ZQVlfcFV5ek1JVEFGN1JwX0hfWEp2ejlGMWJ6NGNaYjltajVkSGdPY0JhWWhYOHAwNVdheF9GaG9ZMmx3SGo4T0ZVRUhlUjJWandvM2N1NE1KYTI0UXBVYllKVHF3eUNfMk9faDRCaHp5OWZWZ1I4MEhveXVJQktwWHdMeWVDTXVkLVFqeGxB0gHSAUFVX3lxTFBqUkFsbnUzZkNzbk1lUngyUm5qR1RSRm9GQzdmSkZhSkNIOTJMLTFWMFN4TTY3RHo5VHBMeHE4c2hEdjFnYXJ2ejZyaEdVWVZ2WDlxOUYySkswQ0ZjOFc1Q3l3OElTYkowRzZmX0JIRFJ0aWtxamJTaFpCdFkydVMxdzM0RlRpcDZqSW96TzhSTW9LT3RnYmpwOFdKdUdpWVFBTWRESUJ3blNXbkVRMW0yY21Ia2thd254QTlPSllocmJOdnJqR216RmFnaF9tdG1oUQ?oc=5"
-    },
-    {
-     "source": "شبكة تواصل الإخبارية",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9MZWxzc241bXhfbWw2aGtBQkVKTTRRQmI2S2FGZDljeUQwTFlvLTRYOHZyaWdIWDZuRENTWkpPYjAwNlhucHR6dXNpbjllOURaaEhz?oc=5"
-    },
-    {
-     "source": "ANI News",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZTRsMG5naTdDdmpFUndmbXB1TDRGNENNWDBVNTJEaG9GaXFWMHcwdVZJNDhvSDdDUjgtSklaanNwQ00wUE4zQ2hqd2NaeWQyV1RCdTlYd1JHWDVvVGV4VEdOVTdtS1ZYTzJqdXhIbWo1M0JldWNQQ1k5b0Q5VExfRXRGZGc5VEVWNUFqQ3AtUVBEUkp3VFkyYjNNWDJ2ZW1OWVhYd1JPVXRXdkxuUnZMOU5WdVVOUGJJWjdqZjNpSDNGOEhsV2pmbXF4UFF1em5fcmJTRF9xWQ?oc=5"
+     "source": "The Tribune",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ2g1S0ZOMF9LbFJoSUx6RHZZM2N1TGJUalpzV0JNUF8ySW9OX1RhNVB6LXRkX3c1MGpma2xwelczOE1QUFA5NmJUT3BVVmZBYWtBMDNxRmlNaEtmdDRVb0tjZGx6SVNkeEtNNDZoZkNvcnJ5eHFuRkk5QU5zaHVpMUFDOFlOdTlRblhXMGN0UEliM2hkcVlEeXBUTmVyZURaY3YwWG5UZFPSAawBQVVfeXFMTW1GOUYzT0c3Y3JHZFVsZkxuNWhhUVV5cG1TTHN6c01SajV2TlZaZkRDbDJNbnQ3SEJ3bVpHeGJod2duTlpzd2JQZXg0QzFQaWZ6TU1BYUdnY3RBc3M2MGNTM0VBY0xQVXlGWGkwZWo3enJyeVVhUFFMTUZjOUlLQ01GejFTaDM5V2NxdDc1SjhxcURkaDJHd29HR1lLWkJRRHdTR2huYjlJTVZRTQ?oc=5"
     }
    ]
   }
  ],
  "concept": {
-  "term": "Cross-Ownership and Vertical Foreclosure",
-  "explain": "Cross-ownership occurs when a single conglomerate holds substantial equity in adjacent segments of an industry value chain, such as owning airport infrastructure while also operating an airline. In aviation, regulators strictly restrict this structure to prevent vertical foreclosure, where an airport owner might offer its own airline preferential runway slots, discounted parking, or lower landing charges at the expense of rival carriers. Adani's bid to bypass the 10 percent equity cap illustrates a deliberate strategy to achieve end-to-end integration across passenger terminals and flight operations."
+  "term": "Cross-Ownership",
+  "explain": "Cross-ownership occurs when a company operating in one sector of a supply chain holds equity stakes in businesses operating in an adjacent or complementary sector. In infrastructure and aviation, regulations frequently limit cross-ownership—such as capping an airport concessionaire's ownership of an airline at 10%—to prevent anti-competitive behavior, self-dealing, or biased allocation of shared assets like airport landing slots."
  },
  "question": {
-  "q": "Why would the Adani Group seek regulatory approval to invest directly in commercial airlines despite operating major airports?",
-  "a": "The group aims to capture synergistic value across the aviation stack by matching terminal hub capacity directly with route expansion and fleet growth. However, doing so requires relaxing civil aviation rules designed to prevent cross-ownership and preferential slot allocation, which is why existing market leaders like IndiGo saw immediate market share apprehension."
+  "q": "How do internal Power Sale Agreements between Adani Green and Adani Energy Solutions create value for the broader Group?",
+  "a": "Internal Power Sale Agreements enable Adani Green to lock in guaranteed off-take tariffs (such as ₹4.94/kWh for BESS) without relying solely on state discom tenders. Simultaneously, Adani Energy Solutions secures predictable energy flows and grid management fees for its trading arm PTSL. This inter-segment coordination optimizes revenue visibility and balance sheet bankability across both infrastructure verticals."
  },
- "script": "Good morning, Aashish. Here is your Adani briefing for Tuesday, 01 December. We start today with major strategic moves across the group's energy, aviation, and infrastructure businesses. First, Chairman Gautam Adani has announced an ambitious foray into civil nuclear energy, planning investments exceeding two point five lakh crore rupees across five to six projects. Speaking to The Hindu BusinessLine, the Chairman outlined that project evaluations and land acquisition are actively underway across Gujarat, Rajasthan, Maharashtra, and Madhya Pradesh. The conglomerate is positioning itself early to capitalize on the Sustainable Harnessing and Advancement of Nuclear Energy for Transforming India, or SHANTI Act, 2025, and is waiting for the government to notify final administrative rules before formally launching operations. In renewables, Adani Green Energy Limited, AGEL, has locked in a massive commercial storage arrangement. AGEL’s step-down subsidiaries signed Power Sale Agreements with Powerpulse Trading Solutions, a wholly owned subsidiary of Adani Energy Solutions Limited. The contract covers a total contracted capacity of ten thousand two hundred and fifty-eight megawatt-hours across six battery energy storage system projects, alongside installed capacity of eleven thousand three hundred and forty-eight megawatt-hours. The contracted tariff is pegged at four rupees ninety-four paise per kilowatt-hour plus power charging costs. Turning to aviation, Group Chief Financial Officer Jugeshinder Robbie Singh confirmed the group's aspiration to enter commercial airline operations, noting ambitions to expand India’s commercial fleet from thirty-three hundred to thirty thousand aircraft. The group requested a formal exemption in June to bypass regulations that currently restrict airport operators from holding more than ten percent equity in scheduled carriers. The news stirred the market immediately, sending shares of InterGlobe Aviation down over two percent. On the ground in Haryana, land acquisition disputes have surfaced. Work on a regional power transmission line linked to the group was halted in Jind following clashes between farmers and local police. Following talks between the Deputy Commissioner and a twelve-member farmer committee, authorities agreed to review compensation payouts. Protesting farmers are demanding rates equivalent to National Capital Region norms, pointing out that their fifty lakh rupees per acre offer falls well short of the one point two six crore rupees per acre reportedly paid in neighboring Hisar. Overseas, Bangladesh's Power Minister Iqbal Hassan Mahmood Tuku stated that his country faces an immediate twelve hundred megawatt deficit if supplies from Adani Power are disrupted. The minister indicated this severe dependency explains why Dhaka cannot take a rigid stance on renegotiating current purchase contracts. Meanwhile, operational hurdles have hit Navi Mumbai International Airport. Nine international airlines, including Emirates and Lufthansa, have temporarily suspended freighter services over cargo handling bottlenecks and staffing gaps, impacting roughly one thousand tonnes of daily air freight. In capital markets, AGEL attracted an estimated three hundred million dollars in passive inflows yesterday as MSCI’s November index rebalancing took effect. Finally, in real estate, Adani Realty has signed a strategic management agreement with Accor to manage four hotels, including the Jaypee Vasant Continental and Jaypee Siddharth in New Delhi, and the Jaypee Palace Hotel in Agra. Today's concept is Cross-Ownership and Vertical Foreclosure, which refers to controlling both critical infrastructure and the operators using it. Regulators restrict airport-airline cross-ownership to prevent unfair advantages in terminal fees or gate slots. A sharp question to think about today: How would securing an exemption to invest in domestic airlines alter the group's competitive leverage against incumbent carriers across Adani-operated airport hubs?",
- "_model": "gemini-3.8-flash",
- "date": "2026-12-01",
- "generated": "2026-12-01T08:48:32.731921+05:30",
+ "script": "Good morning, Aashish. Here is your Adani briefing for Wednesday, 02 December. Today we cover strategic power storage deals, high-tech infrastructure expansions, airport regulatory friction, hospitality portfolio moves, and global debt syndications. We start with renewable energy and storage. Powerpulse Trading Solutions Limited, a wholly owned subsidiary of Adani Energy Solutions Limited, signed power sale agreements with step-down subsidiaries of Adani Green Energy Limited. Under these agreements, Adani Energy Solutions will procure 10,258 megawatt-hours of battery energy storage system capacity across six individual projects. The agreed tariff is set at 4 rupees and 94 paise per kilowatt-hour, plus charging costs. The total installed capacity across these sites reaches 11,348 megawatt-hours. This internal contract secures long-term revenue visibility for Adani Green's utility-scale storage rollout while reinforcing energy trading scale for Adani Energy Solutions. In technology and data centers, Adani Group Chairman Gautam Adani confirmed a new artificial intelligence infrastructure partnership with Microsoft located at Dholera in Gujarat. This new installation builds on Adani's existing data center expansion strategies alongside global hyper-scalers like Google and Amazon. Analysts note that Adani continues to advance its physical positioning in the competitive Indian AI compute and server infrastructure market. Over at Adani Airports, the group faces regulatory and operational friction. Global airline body IATA, the International Air Transport Association, sent a formal letter to India's Civil Aviation Ministry challenging Adani Airport's plan to reduce annual passenger capacity at Mumbai airport by 5 million passengers. IATA argues the reduction unfairly impacts established air carriers. Meanwhile, Mumbai Airport's Terminal 2 implemented revisions to VIP parking, Uber pickup zones, and commercial vehicle lanes to manage passenger crowding, sparking public discussions regarding wait times. In real estate and hospitality, Adani Realty completed a major strategic deal with international hotel operator Accor, effective 30 November. Accor has taken over operational management of four luxury and premium Jaypee hotel properties owned by Adani, adding over 695 rooms across New Delhi, Agra, and Mussoorie. This asset-light partnership allows Adani Realty to leverage global hospitality brands while retaining core real estate ownership. Turning to international transport and port finance, Japanese bank Mitsubishi U-F-J Financial Group, or M-U-F-J, has begun syndicating its loan commitments supporting A-P-S-E-Z, Adani Ports and Special Economic Zone. The loan finances Adani Ports' 2.56 billion euro acquisition of European liquid storage provider Evos B V. M-U-F-J is engaging at least 16 international banks to distribute debt exposure across the banking syndicate. In aviation strategy, Group CFO Jugeshinder Singh publicly highlighted potential interest in airline sector investments, citing 60 crore prospective flyers. Crucially, the CFO advocated for relaxing current regulatory rules that limit airport operators to a maximum 10 percent cross-ownership stake in commercial airlines. Following his remarks, shares of major carrier IndiGo dipped over 2 percent. In market flows, index provider MSCI's November rebalancing took effect on 30 November. Adani Green Energy Limited was estimated by market analysts to receive approximately 300 million dollars in passive institutional equity inflows. Finally, in linear infrastructure execution, construction on a power transmission line connected to an Adani project was temporarily halted in Jind, Haryana, following farmer protests regarding land compensation. District authorities agreed to hold formal review meetings regarding compensation rates for 26 planned transmission towers. Today's key business concept is Cross-Ownership. This refers to holding equity stakes across different steps of a supply chain, such as an airport concessionaire owning an airline. Regulators often cap cross-ownership to maintain fair market competition. For your meeting preparation today, consider this question: How do internal Power Sale Agreements between Adani Green and Adani Energy Solutions create value for the broader Group? The answer lies in guaranteed off-take security. By fixing tariffs internally, Adani Green secures bankable revenues for new battery storage projects while Adani Energy Solutions expands its energy trading volume and grid balancing capabilities. That concludes your briefing for today. Good luck with your orientation.",
+ "_model": "gemini-3.6-flash",
+ "date": "2026-12-02",
+ "generated": "2026-12-02T08:58:52.556932+05:30",
  "counts": {
-  "fresh": 54,
-  "archive": 267
+  "fresh": 49,
+  "archive": 291
  }
 }
