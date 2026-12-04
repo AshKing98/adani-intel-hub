@@ -1,10 +1,51 @@
 {
  "headline": "Top Adani headlines",
- "summary": "38 unique Adani stories in the last 48 hours. The AI briefing was unavailable on this run, so these are the headlines only.",
+ "summary": "33 unique Adani stories in the last 48 hours. The AI briefing was unavailable on this run, so these are the headlines only.",
  "stories": [
   {
+   "id": "3143f0cd52b3",
+   "company": "ael",
+   "what": "Karnataka High Court quashes a fresh FIR against Adani Enterprises over alleged illegal iron ore storage at Belekeri Port, citing the doctrine of sameness. - M/s. Adani Enterprises Limited v. State of Karnataka & Anr.",
+   "why": "",
+   "evidence": "regulator",
+   "watch": "",
+   "brief": null,
+   "title": "Karnataka High Court Quashes Fresh FIR Against Adani Enterprises in 16-Year-Old Belekeri Iron Ore Case",
+   "url": "https://courtbook.in/posts/karnataka-high-court-quashes-fresh-fir-against-adani-enterprises-in-16-year-old-belekeri-iron-ore-case",
+   "source": "Court Book",
+   "coverage": 4,
+   "also": [
+    {
+     "source": "Bar and Bench",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMzh0TXRQRGRLRWhjN2M1LUpjMWdBZnZBU19yVWZ0dlNzY2ZzdDlXTWRLVHB5Zy1UdWN5aDE4MUZOUEJ2VjdvZkV5bGlUNVRVdXJxcFFtYVdpSGlMWExra3ZURV9Zd292UmNBQzdxVmVFRVAySUdGaHV5T09ObnBONU95LUtFcjBGYU5OLU9vaklzNjhuSVpnUDZWUDgxU3VZLUxTTGZadVZNUnh2eUpqZTg3U1FqQdIBwwFBVV95cUxQQzZ6RGlSRmdhblBtTUNaSzkxaDNwcmJmTVdmVkt3YkROMVV5UGdqNDFHRFgzVE9CTlhmaHBqQTNndm0ycjBKZzlLaWtWMDFyaGhmZnhRcjJoeFNsejZ1djRuR3h2OUNyMUhxQTZTU083ZGh2N3BNcGFydXBQYWE1MS1xbXJhNEdDdkJvTnVvcE1kVnUwdjNFaWxmM2lBc2ZZY2RCd2xoMXdVOW1ya3RPbEZwbXczRllTdUZuNkZLZ2J3S0k?oc=5"
+    },
+    {
+     "source": "LawChakra",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUGlkWDJTdHQtUm1iY2RCYWRmY1ZjbXBjSnpGYlBjQ2xveUY2U0lrUEtHeU1vWlVpZTN2Y1h6SF9mUElaeUZKOXcyUm5oU042c2liMFBrenNKSmtlTFljMEExdGsyU0RNbDI3MGJjbVpfY192WWMyamR6ODFDejE1eGln?oc=5"
+    },
+    {
+     "source": "LiveLawBiz",
+     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNc1A3eU5wQlZqYUYwemJTbUdmVnBjR25oNU9WWUk3bExDNGs4WVEyMUJqU2dwS1ZWVkcyOHNpRVQzRDFLbGp0VVkwU2NSNUxMU0FwRkhwOXhveXQ5dzlWX3hsbExvNEExbnRlQ3pkNVNmd2ZlRzU4Zkc3b2F6QnFjRzJqbjNyQVBtRUVqQldIYTMwRVZtVzg1dDlkWGd6RURtM1dMU0xnVTh6dzdabEN3cE9uRU15ZlVtbUhSbGUtZXdIZkZtck5nVVRNdDBuN0VDcFZXRUhTTVBkb0s5a0pZRERpdkkxLUFDOXg4ZG4zRnN6NzJlTW9MSDdiLVlObmdhcFB6NXFsTVRHZ9IBigJBVV95cUxNc1A3eU5wQlZqYUYwemJTbUdmVnBjR25oNU9WWUk3bExDNGs4WVEyMUJqU2dwS1ZWVkcyOHNpRVQzRDFLbGp0VVkwU2NSNUxMU0FwRkhwOXhveXQ5dzlWX3hsbExvNEExbnRlQ3pkNVNmd2ZlRzU4Zkc3b2F6QnFjRzJqbjNyQVBtRUVqQldIYTMwRVZtVzg1dDlkWGd6RURtM1dMU0xnVTh6dzdabEN3cE9uRU15ZlVtbUhSbGUtZXdIZkZtck5nVVRNdDBuN0VDcFZXRUhTTVBkb0s5a0pZRERpdkkxLUFDOXg4ZG4zRnN6NzJlTW9MSDdiLVlObmdhcFB6NXFsTVRHZw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "41e7f240d416",
+   "company": "group",
+   "what": "Sayaji Shinde leads Pune rally opposing Adani’s Tarali and Torrent’s Saidongar-I pumped storage projects, urging forest and river protection in Sahyadri.",
+   "why": "",
+   "evidence": "independent",
+   "watch": "",
+   "brief": null,
+   "title": "Actor Sayaji Shinde leads Pune rally against Adani-led power storage project in Sahyadri region",
+   "url": "https://www.thehindu.com/incoming/actor-sayaji-shinde-leads-pune-rally-against-adani-led-power-storage-project-in-sahyadri-region/article71773599.ece",
+   "source": "The Hindu",
+   "coverage": 1,
+   "also": []
+  },
+  {
    "id": "0ca1ca9eace6",
-   "company": "aesl",
+   "company": "group",
    "what": "Diamond Power Infrastructure has signed a ₹2,314.38-crore MoU with Adani Energy Solutions for the supply of transmission conductors and electrical equipment over three years, taking its total outstanding order book to ₹7,564.38 crore.",
    "why": "",
    "evidence": "independent",
@@ -19,7 +60,7 @@
    "title": "Diamond Power bags ₹2,314 crore MoU from Adani Energy; order book rises to ₹7,564 crore",
    "url": "https://www.cnbctv18.com/market/stocks/diamond-power-share-price-gets-rs-2314-crore-boost-from-adani-energy-conductor-deal-20046489.htm",
    "source": "The Financial Express",
-   "coverage": 14,
+   "coverage": 15,
    "also": [
     {
      "source": "CNBCTV18",
@@ -40,199 +81,123 @@
    ]
   },
   {
-   "id": "9cd965e305ca",
+   "id": "f3512cc242cc",
    "company": "apsez",
-   "what": "Adani Ports handles 50 million tonnes of port cargo in November 2026, marking a 22 per cent increase from the corresponding period last year",
+   "what": "APSEZ handled 50 million tonnes (MMT) of port cargo in November 2026, registering a 22 percent increase from the corresponding period of the last financial year.",
    "why": "",
    "evidence": "independent",
    "watch": "",
    "brief": null,
-   "title": "Adani Ports Shares Gain 2% As November Cargo Volumes Rise 22%",
-   "url": "https://www.businessworld.in/article/adani-ports-shares-gain-2-as-november-cargo-volumes-rise-22-636268",
-   "source": "BW Businessworld",
-   "coverage": 13,
+   "title": "Adani Ports shares gain 2.5% as November cargo volumes rise 22% YoY",
+   "url": "https://www.moneycontrol.com/news/business/markets/adani-ports-shares-gain-2-5-as-november-cargo-volumes-rise-22-yoy-14093769.html",
+   "source": "Moneycontrol.com",
+   "coverage": 14,
    "also": [
     {
-     "source": "Moneycontrol.com",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUFVGbkN1SzVyeFVlalczRmJpTk5nMDI0a3duY1pua3JoWlRlOXFwNkRTenNIWG1Ic1JseEVVSWowZTRmbGVNNlk0SE04bWtNNjB0UXpLOGpPTFhZVWdiMldTLXRFQUE0VTBTR3NaREg5OXZyRnNMcGtjQWptZjlJVHp5dHVjcktDazlTN1hkNW5udGtXR3hZZGtLSVI0bUUzSklLTUdTRFp3WXdFQVdyNDBZWXNhN3Vydl95d0FKWkppTldyZF9mRDZB0gHPAUFVX3lxTE50NnEwR2c1clVGV2tkdjNxRDJNSTB4ai1UUzlBOExfeHVoVWJUdXdxcWllYmJ4N2hTQi0wMnlaVnRFTm52c1RKZmxYZTl4TzNRVk5udDVnUngwM2E1SVZ1cXRJODMxMUNvT3VGNExVWnpWREJGeDdMQWxTVzdOeExfSU1CbEE5N3RYRzRmYWoteTdkSnJkRl9rMzhWQjhTdzBXUWlSRlFiQlBQdUc0cnh1VGc0UFgxTmo3UmpFWmhnaXhHTzNFTzBlLW1hMEp4TQ?oc=5"
+     "source": "BW Businessworld",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObjAwUnF3RzdOV2lYejlsRWNPQmpNUGUyLVFWN3lJVlE3b3psU1Z3Q2Vfd3EyUmFnUTI3YjdOU1U3VjBzcHRWTl9VQTNSZGtUX1pDRVNPZlB1enFDNGVoMWZlQ08xOTkxdzV3OS11ZlBGUjhRZm5PZmlKOGFQQ3hYZUsyOFVXdjhjdkRJa0RYYko3WUtrR3hnVWtVTmdESFJ1U1FabFh3?oc=5"
+    },
+    {
+     "source": "Business Today",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOak12QUJnS3V1MXViYjl4LVJlTWw2S2NKbXlNRFVYbHAtUjFWVHhCRkhjci15Z1YxdXJ0QjFBMW5qLWtPU0ZlSmhGZmVOdTFHVFJlcDJHYVdCMnRoZG1QbThybFkteW9oTDRkSnFWYmlYTVZwNmZhX0ctSnNSSXRscHRpQWZuM01RWWliZnVSRi1RaTdyWFZHMEZhYm5zZVdwd0UtRnB5UXVKWE9mdzdDRUNfRVhpN1ptN0F2MnRnMjQwUnh4Tm9aaDNNUW15TUlrV2p4dnpxbUg4eDNYSDFXdjFmc25idXljNXp30gHwAUFVX3lxTE1Lc0EwTDNKdzlEdHpVQU9fMVNabWh3d21MbjJ4MXZSQXdNejYtaUgtQ0FNWWtJcy1GcUJ4WkQyOFh6QlBKODZQUnVLRC1vYkQydnkyMU92T1VRcG5sdl9kOHViUGJMb3diT2ZvNG5tT1gwb3g1X3VkM1JXcDhNYS1HNkswaEo3RWtMX0FqLU9CbERnUkY0NFFsclJjWkptQTJGYUJqSU5JOG1PLWNOdk1teG03ZWljVC11MU9veDVaVmlSdUMyaFUtb1Z6WVpQWE51c2hBMC12MG1tLThUd2hOazdNb2N1dmxBQWRXQ1BiRA?oc=5"
+    },
+    {
+     "source": "Livemint",
+     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOdVJuakFqVG1vZHFlOThrandWLTVPRXI1akpTQnVhU25JVzRMN1U2aVhkUWgxWm1mNmdTQTNSMUhCZEtNZDF1dUpUY01LNnBSNG9WZV9EN3ZxSWpvWmMxWXBoUmRTZWJ0LUloNlZmU2JFVzNaUWRXbWtyUmNxMkN1aFYxN1hQbzFpMXd5WXM4MkZSSzFsalpzZGZhWnMtRDl4U2Q3M3Bwem9jeGJmWE9RMWhIWnhiVEhQRjhJSlI1c3A0UU44NDZkdVJkdVE5aUJSNm9oMVBlLTQ3N2lkbGRZbnR3X0tkSUhIMF9QUEdqcjJtSWdob09KeFMzcDJTcWh6UGRqVTZWUzRjU2lHNVRzYlp30gGXAkFVX3lxTFBWUTZWdXIxZGFKbVFxMG85SXZJTTZwa2RpN21LVjNIMk03MEJJLTNlMHluZWpqYUdESkszQUJCSWdSNE9WSnNhcE96LVAxTF9mNGRBVC1JTDdwbnBnand3ak1MVjhhSm85NG5scFpKTjZJSlJJUGxtbHhhWWQ2NTc5ZDQ0azA1cnRfQjVOQ0pVSllyMExlUV9zSmM0YXFFTkhSVktTbWR3SGVFR0UxY1B4VXl1QUQ2UGtpRWF2bmJrV1NWMlN5enB4NkI1S3FtWDh4MlBodmw5Zjktdk9DbkdmT29HeXEyUDFlQmkxMDNrNlJNQ0tLazY4VGpRbHF5b1hLZ3dzb1oxbXRmM1JGeXF4SnBqX2pWSQ?oc=5"
     },
     {
      "source": "NewsBytes",
      "url": "https://www.newsbytesapp.com/news/business/adani-ports-shares-rise-as-november-cargo-volumes-surge/tldr"
-    },
-    {
-     "source": "Business Upturn",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVTh4VjlVblNSUU4wNEJMSjktR2h2SFJZMll6YlozOHFFMmpQc1V3MW96ZUY5d2hOTTNHelg1Y3ZsQXNjLUxzcTJ5c1ZQckhEdkpDNDUwRGhRTzBvaWkyb2t4VG9XNHhtTTdjZnczdkkydTlBS1Zyb0JicjNWSk9DT2ZfVjA5Q2ppWUR6RDNOR3lodDJCVTgyOXVHdHNuc0pmcFZ3S2R4SFEzbkxfcnI5V0F6dnY1Y2MzTktCMGQzY1htYmRaMm4tYTF1NUQ?oc=5"
-    },
-    {
-     "source": "Sahi",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYkJzNHpIR0ZQX1N3SUZRSkZaLWdpZkY4N0ZobUhxRFk0dVF0Z2hGX1c1Zmg2a3ZWQXZ3TTZfWjEyTTNxanNZV282eUFTWC1jalZsX0huYm5VQVlLS2I3eUJLVEFYcnh5UVRTdXM5cGtodFptYkJzRkpJX3c1QzhpM2FwLXhKWnRlT2tzWExpclVRVThjemxMX0k5bG5CRXNnRkxN?oc=5"
     }
    ]
   },
   {
-   "id": "9e2a2603a7c5",
-   "company": "apsez",
-   "what": "After a bruising start to 2026, Indian equities staged a sharp November comeback, with the Nifty recovering most of its losses and bluechip stocks leading the charge. Improving corporate earnings, returning foreign investors and relatively attractive large-cap valuations have raised hopes for 2027, though inflation, interest rates and valuation risks remain.",
-   "why": "",
-   "evidence": "independent",
-   "watch": "",
-   "brief": null,
-   "title": "Eternal, Adani Ports, ICICI Bank lead Nifty pack with up to 33% gains. Will 2027 be bigger and better for",
-   "url": "https://m.economictimes.com/markets/stocks/news/eternal-adani-ports-icici-bank-lead-nifty-pack-with-up-to-33-gains-will-2027-be-bigger-and-better-for-bluechip-companies/articleshow/136359800.cms",
-   "source": "The Economic Times",
-   "coverage": 3,
-   "also": [
-    {
-     "source": "Business Standard",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMmNTOUtRaXI0Q3NLVEJWaFd3WkViSVZXMFJReEhiZm90YWdTeEwwWE9ZLU9ZVHJUYVhVVEswZEhydFlrUHdIbnRRQlRxRElsRzRqX1JEdVdsU1FzV3JfSC1iSEwzeUhMQm9JMDNNMVJRc0NpWXZqZDU2NU5wdl9vampVc3owdnBIWGpOSzV6NHpvUGJJMTNsWHo1Y0dSREt2a2d3c2F4QXRQblJWLXF2dGNzc282ampFWnkxZllsUElFcHJHZEJGZE5SNXlVczJYNEtNNUlB0gHbAUFVX3lxTE9ZSmVXVXNVbU43a1cydUhKVWhTMG9ISzB3MFRwcTZIenN0MXNnRjlLa1NTY0cxMWZVc2ZQeXZxOVpNX0hqc2FLQ3dMTXZiZWotdTJsNVczWldHdHN2M05LTVkxYkFmVG9wU2FLTFIzRnFBcUlobnpOLXQydzl1ZFVtOGNtNkpuY016RTRmaVh4NXB2UGJreTk3Z0xDbzl0LVlrSlFVaS03blhfOXptZmk4YjVmenVDZTFrbjRWb0FOVzlud2hKOFRBQWM5aGJNOWUtNnJvbmlvTUZ6WQ?oc=5"
-    },
-    {
-     "source": "FlipItMoney",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZU1adWoyWUNGdnBxRHNuRHNBT0dtaU5wdktZb2hjRUp1eXNWdXlVQlBHZ2NNU1JnZ21NSEVWTDRYb09mSEd6dmZpQlE0NUF1UlAtdzRoZGhkVGZjWGRKVmdoUGpfRXUxcTlacXpJU0NNNEtjM05NNjBWbzZPczVpdnE0ZWd6WHkwdUFZUU1XNGtsVWpYMTlJMDVSS2ZheDhheVUw?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "0001f2dbc6b3",
-   "company": "ael",
-   "what": "Adani Enterprises shares will remain in focus in Thursday's trading session after US-based foreign institutional investor GQG Partners trimmed its stake in the Gautam Adani led conglomerate.",
-   "why": "",
-   "evidence": "independent",
-   "watch": "",
-   "brief": null,
-   "title": "US-based FPI GQG Partners trims stake in Adani Enterprises to 3.35% by offloading 2,674,700 company shares. Details here",
-   "url": "https://www.livemint.com/market/stock-market-news/usbased-fpi-gqg-partners-trims-stake-in-adani-enterprises-to-3-35-by-offloading-2-674-700-company-shares-details-here-11796210739792.html",
-   "source": "Mint",
-   "coverage": 3,
-   "also": [
-    {
-     "source": "Livemint",
-     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOV1JTa0w1dFlmTmY4WTZ5VmpQM2JpM0UtSlpaYnkyRldrd0s4TW1TYVFuV3JGbG81M29HRGtrdGpHbEZDN2s2NG1GT2NMM2ZnbmU5WVk1UEtYQ2h1RV9KQXpBYjR1aHNVaFBoN0hpYUtrTUs4YUdsd0tadlVDQnJ5ZFlOSTZVVEtFRExzNU9NZHRwNU5VR0tGcWNFcWdDMzBndFNMcnlxNk04ZTI1QWJBcm9kWmd3TnVqRFRuZ1NfM1JkU1JYVUFRQVV4UjRxU0F0ekZ2cWl6NzR3cjl3cjdodEVkVVhFWi1CSURXdGdsWTF6OEFBSXRBX0QwRy1kU2dEQzB4N2QxZUNEVnNLcFA0eTRTaU15Z9IBmwJBVV95cUxORHlicjB0VUlQSlhSQmVnWlBYNWVXRkkxWGZoTjIxWDRneDk5eFFSOGFaUnlNMmNhUEg5MFZxaVZheURMVFdLMkxfdGZuejhuOG9SZVA3SHNYTnFUN0FnTmxZdTZob2pVX2Jadi1BNVBrMGxaekY0SlNmdGdvR1F0MFNaU3Z5Vi02SndlU3VWTVZVWTNCZndpR19Nbk5NcUxxRmtDOUJIMGdKb1VIRl9vMmFrdEFwOXV0MDZNUHdRTV84SWFmcExMZ250YUZrbUlqLUFTczYtQ1BnNEo0MkJ2bzZEOUsyNUNkd0xQOVBmbWJBamR3cU1WeHhhSFc2X2FlWERwLUZMeXZ0MllvWExPTExlZWhRWER6Q2lV?oc=5"
-    },
-    {
-     "source": "PSU Connect",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVWd0SEpJRXlxVUdLazlrQWYtbEJkRVl2ZWJncjloSGZtSzdEemhwM3BUSnE0c0JFWnoxSGxJUVBMVEJKdGw0YUVabGp1VTFNU1BiYkdmWGdJWnN0aGgwRkRaWGpONnNuWHoxblNhZ05tVVZlLXFfb2dkRkZNWlE4Y20xY2ZSZU5zaXZUTzh6b20?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "12d83843a94c",
-   "company": "group",
-   "what": "Vikas Srivastava has joined Adani Group as Chief Strategy Officer for the Education vertical, aiming to drive growth and value in the sector with over 26 years of experience.",
+   "id": "2795c895b0e1",
+   "company": "cement",
+   "what": "Experts highlighted that weak post-festive demand, labour shortages and delayed project execution have impacted the outlook for the Cement sector. Next year, the key focus will remain on El Niño and ...",
    "why": "",
    "evidence": "other",
    "watch": "",
    "brief": null,
-   "title": "Vikas Srivastava joins Adani Group as Chief Strategy Officer – Education vertical",
-   "url": "https://www.exchange4media.com/people-movement-news/vikas-srivastava-joins-adani-group-as-chief-strategy-officer-education-vertical-160884.html",
-   "source": "Exchange4Media",
+   "title": "NIFTY Cement falls 4.8% in 3 days: India Cements, UltraTech, Ambuja, others tumble over 5%; near-term pressure ahead?",
+   "url": "https://upstox.com/news/market-news/stocks/nifty-cement-falls-4-8-in-3-days-india-cements-ultra-tech-ambuja-others-tumble-over-5-near-term-pressure-ahead/article-204410/",
+   "source": "Upstox",
    "coverage": 4,
    "also": [
     {
-     "source": "Marksmen Daily",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOWRqcmRHc2o2bmUtNnBEa1dhcWt1bWFOQjUwTS0wcWtjb0pnMzhYMGY5U3lyNlg5bFVlNUdaNDgwbHBzZnE0MkJkRGRoZF9sNHVpbE1saDJ5dS1BenM0WnFWM1M1ek1uRTBnWmptYTZvZmE4Q3kzQjNaWnkycmtiQ19SSGd6Nm5Cc2hXSXEwNmFNWFNIV2dKcHQxUE82aHpiYUM1dTR5QlY?oc=5"
+     "source": "Business Upturn",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTE4yTWx4MW05MVViXzlGbGo3TlZGOC1sQUV1ZFlpUkp1Q0FmcEo4NlRrSnhjRWZLSFdMc1MtTFdVWWF4SU9KWVJVd0VRbkh0NGlCSWUyaGRRaVpEZmhaTVhFUW41WVBKLWhfNFFValBod2FmRHdiN3JYb0JuZXBwU3g2c3NLXzk3V3EtVVJSTWJtcnF2cmMtUkIwMDhleWVyb05uUi1TQVV5Tm96MTZKNThGbU95RzJDM1k5YlNBcw?oc=5"
     },
     {
-     "source": "afaqs!",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa0U5NGtQMjlLbEp4WW1BTEhXZG5jZ0hCel9GQ1VqZWNfT1FROExfb01qUjE1Mkd3d2ZuZGFLZnRJeXFCYTVYQUk4bkFWbjFDb19sdGVjdmQwOUtoalR0X3NjMV9TSndfOGNNQ3lnM2JDM212V2Z4YUFCeUthRVJycHVyMVdrU0lGejhpMHVGbFI0MzRhN3ZCdndQZVRoazd2ZDRtTmphRjE3UlNyOUNYbG9SaU9hN3NO?oc=5"
+     "source": "Univest",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVENGeFYzVmlsV2FrZnVrRE5mQUpnY3lNYTVKX1IwcVZLaTItenRURHd3Tm9CcHJnLXNPaVFhUldHdGIxUFMxQUZmTnlmeTFDRmVHM0R0ZjdhQjI4VjdhLU5MeFE0c0FyNi1MRE9uMXFJaXNpT3dUek5sbXB4azY3TGZCdw?oc=5"
     },
     {
-     "source": "https://hrtoday.in/",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTzk5MU85Ynd3Q1FndHcyeWwwVi1nNWRIdmZaYW9QZEJLb01XQUdabE9sdlVrbVFURFZTQmtFTHVWMmlxUW0wb3JuU1lzNkFRRVJkNzVLZ3hjUExZdnI4ZkhoSWpmbmUwNUlqdFJuSGE1REtmQzAya2ZQOW51aURaSXJ2c2o1VnJOMHpFdnVxQUlKQnN5UFJDd2E0dVRXeDVu?oc=5"
+     "source": "Dailyhunt",
+     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOb3VBQ19zM2hESHJpOVhuSTNwdlRSa0d3SjIzY20zbGZCbk96TW9KdHo2S0NMbXV0czgtZk83ZnVaVGRHMlJxa3hOazVMeEJEZWFqT3FuSkp2UFhtSWFuaWlEX0hpTlRVUm5ZbFdadE82ZWp6dVVtWTYyUS11eWgzN2dpSkg4bDdVeGNxQjZLbnhZeWNncDhITTNDZnA5ZHBWV0o2TGZTdzdGMDZQSFRRSXpyUGJVY1NxOWRRcVIwR2U2VFM5UGhUbEhhUTdyQ0NnQTBMZzlGaDVsUjBwTHczWFIwQUFwNlNhaUI0MUNOaURIMnZkUTZBN01NRmszTXk3UVBiZGx5eUJfRl9ueEtnNWp4bWpDQQ?oc=5"
     }
    ]
   },
   {
-   "id": "ef08be21cb25",
+   "id": "3f579b18eef0",
    "company": "apsez",
-   "what": "Mitsubishi UFJ Financial Group is seeking to syndicate its loan commitments to minimize risk in financing. The Japanese lender is reaching out to at least 16 banks for participation in the deal. Adani Ports agreed to acquire Evos B V for €2.56 billion, with full funding through debt.",
+   "what": "E To E Transportation Infrastructure Secures ₹52.85 Crore Order from Adani Group’s Dhamra Port",
    "why": "",
-   "evidence": "independent",
+   "evidence": "other",
    "watch": "",
    "brief": null,
-   "title": "MUFG looks to syndicate Adani loan for Evos B V buy",
-   "url": "https://www.newsbytesapp.com/news/business/mufg-seeks-16-banks-for-eur28bn-adani-ports-evos-bv/tldr",
-   "source": "The Economic Times",
-   "coverage": 4,
+   "title": "E To E Transportation Infrastructure Secures ₹52.85 Crore Order from Adani Group’s Dhamra Port",
+   "url": "https://smallcapspotlight.in/news/e-to-e-transportation-infrastructure-secures-%E2%82%B952-85-crore-order-from-adani-groups-dhamra-port/",
+   "source": "https://smallcapspotlight.in/",
+   "coverage": 3,
    "also": [
     {
-     "source": "NewsBytes",
-     "url": "https://www.newsbytesapp.com/news/business/mufg-seeks-16-banks-for-eur28bn-adani-ports-evos-bv/tldr"
+     "source": "Rediff MoneyWiz",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUDllU2puUTlLNWFheVA3NWhXRG5Bd0c2bmlJQUVkZTZUZlZQaXJGYVExR215eGREWVJmUVZvbUU0cXlvTUpqWUw2M3ZOMU1WU2hsbmpuRkprM3ZKdUJwaEtzdjhYXy0zUjR1WGxXdGN1MlgxZno0dHo1dEtYbVI1b0VObXZMRzNFRlJWWExQUE5ub3gxeW9Fc1RCeFotUzdydlpfQ2tNSVh5SGJuMUJFQdIBtgFBVV95cUxOSXNvRWVQNmt6QXpVdnlrMDJVaHpZS3c5NTJ0dDJPOS14bnV2RUZEWGFiR01OYXFlOFdZZXNTcmxsRDcwZEt3Mm9FV3VFc1FTdnZ0Q0VWTUhXR1lmSGprMVNFY0lQTGdXTXhheHlSMnFzRXpVSXhYZEw5SWZxd2ZzS0FfT3RXa1NTQXcybDJ3TlpPbldWRVI5NWFXSXZ5V3h3ZXNUTmktaHBTNk5xbE5kQS1vR1VCQQ?oc=5"
+    },
+    {
+     "source": "Urban Acres",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9aVTFSNjdXcU5yeVVXRVVWTERKVno1TVhxYW5VRUNhdm9xNnRyWno1VlBBSGMtNk1XUXdrU0J1RHdPcFA5ZGtmdWVLU0VJQTlTcHc5NGtmeVIzZDdyNFRKMUJHY3J0TW9VRVdLeEZ5bFhDeVp4M2lLdEt3?oc=5"
     }
    ]
   },
   {
-   "id": "8a40398fa991",
-   "company": "agel",
-   "what": "Powerpulse Trading Solutions Limited (PTSL), a wholly owned subsidiary of Adani Energy Solutions Limited, has signed power sale agreements (PSAs) with various step-down subsidiaries of Adani Green ...",
-   "why": "",
-   "evidence": "independent",
-   "watch": "",
-   "brief": null,
-   "title": "Adani Energy Solutions arm signs PSAs for 10,258 MWh of BESS capacity",
-   "url": "https://powerline.net.in/news/adani-energy-solutions-arm-signs-psas-for-10258-mwh-of-bess-capacity-12855372",
-   "source": "Powerline Magazine",
-   "coverage": 8,
-   "also": [
-    {
-     "source": "Business Standard",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYi02SDhMdU1YMU85NHhDSXljaFZGc19wa3d2dW5MMmU5LUplRWotc0stX1FUTGJ5QVN2TEt6UWJiblIzX3VkUllPenNNaXRveHBrVnUxYzZXZGVDTC0tLVlCaHVVTkVfQVJ5WEpSTDd5QjJNS1JvSWxvbWdmeHlWaWJCRkNQREJSRXlVWG5Xb0k1UlZRSEgzalNwUzFjMmdrNWNMeXBKZGJBVXZfOGRVaERRWG5mLXlqVG1LT2lMVTFLWnpubVRqNGppMV9DTDNxMExlaWhiT0RlaG_SAdsBQVVfeXFMT2ItNkg4THVNWDFPOTR4Q0l5Y2hWRnNfcGt3dnVuTDJlOS1KZUVqLXNLLV9RVExieUFTdkxLelFiYm5SM191ZFJZT3pzTWl0b3hwa1Z1MWM2V2RlQ0wtLS1ZQmh1VU5FX0FSeVhKUkw3eUIyTUtSb0lsb21nZnh5VmliQkZDUERCUkV5VVhuV29JNVJWUUhIM2pTcFMxYzJnazVjTHlwSmRiQVV2XzhkVWhEUVhuZi15alRtS09pTFUxS1p6bm1UajRqaTFfQ0wzcTBMZWloYk9EZWhv?oc=5"
-    },
-    {
-     "source": "Saur Energy",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUlFOZjV4aXdhUnkzcUQ3Ql9VMHRYUUt0dk5mdUtHNFhlWFM0eFNmN1UzaTdWbGQ3UjFsZ3BhbkZBb2pBMkJhcTVseXRKRUsySHdzNUZScGRqT2xfcnE0YkVWRGtMMGdhTXRqODVUMFJySXp5Y3UxSVk0OEkzMy04b0FjaW0yQWJhQ0h4LTZ5ZlNQUFZsRThiN2VwV3J4WTJuQnVfcDJFdlY4ZVNBVDB5WS1ISHRTbmZvMVVfZg?oc=5"
-    },
-    {
-     "source": "Power Magazine India",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRkJQU0RYNmtMdmJsSEx6Tkwwa1lDSjVqNFVMU2NzZDJaVC00WlJ6LVBfLUFncXhYRVdtb3oxVF9pU202bG92a2d6TDMwbHVXR0JBdzlLOHlqcGRJT0gzRUItVk1lb1AyVVRhZFJxek96R1VsSVZ0WFY1MkxfMzBzZ0N4eHkxRlNldXhvSkxXMm03b1JBTFZhTF9RM09EQVNUbFlBTnN4bVpGMEk?oc=5"
-    },
-    {
-     "source": "ET EnergyWorld",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQN2M5dGJNeEx3NjNhQ3pLZ2lTbU1fXzZzM2RLUFVhMk9EMGFJWEl0dmhzNi1uWVdjb1J1RVdQTUdMVXE5RV8zYzU0MHNBcExBdWRBaXpxTG8zUlUyUUJjTzdvYjJZWWhtZEFRenJPWkFkTHppYXhGMU10QUFmRzVwc3FIOEdpX05fMW9KcWY3bmozSjZCa21LUXVROXVPbTBob0tJaFFQa3ozOTNIc1ZfbGtlUTcyQlpwcVNxS2ZGSm9WMTBPN3RYMGd2eWfSAdIBQVVfeXFMUHFoTUQ2cnN2VXNEVzJwNmJvM2J5OHFMYzA2NFdDeVA5Ykg4MmFJRnlvVEtxVXVmTWktMlM1aXVuTVA2a25ZUGhrY2NTVjFZMlN6ZWZGMXk4dHpQVUdCVmZxbkQ4VHM4U2hYQXB1Q0J1M0Z6R1JkM1BGbFZBODFkT3h5OG9PSGlEUi1GN2pNLTBCa1UzU3hNdzlUUGxiRlQ1VUtBZW9jM3dNWC13dFVNMTRaaGhDdlhBOU1qVnZZUWhRMzQ1VFJva3g3MEUyN1prTTNB?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "bd842745f828",
+   "id": "a1b9e26d2663",
    "company": "group",
-   "what": "Accor and Adani Realty announce a strategic management deal for four hotels, expanding Accor’s India portfolio with 695+ rooms.",
+   "what": "Jindal vs Adani: two bets on how to store India’s sunshine",
    "why": "",
    "evidence": "independent",
    "watch": "",
    "brief": null,
-   "title": "Accor and Adani Realty enter into strategic management agreement encompassing four hotels",
-   "url": "https://www.thehindubusinessline.com/news/real-estate/accor-and-adani-realty-enter-into-strategic-management-agreement-encompassing-four-hotels/article71763681.ece",
-   "source": "BusinessLine",
-   "coverage": 16,
-   "also": [
-    {
-     "source": "The Economic Times",
-     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNdXpyeUNOT29fM3dXaVdFbU12SmQwbkpEZ2xnTlVVOF90M2JJV3RlaFB6c2U3OEwwOU55V0VGUmdQdW9JY29WbjhOeTFNcDB5V0g5MXo5b1lxWUlkMm9NX2RTb2VBbEp6ZnBYT2IzcFpiVDEzR3o3Tk1qa0J2Y2JGMVl3aWprUWxmVDVXLVUyMm0zWHEtaGlWMzJ5LU4tRVZYNU5yaTNTMkRHNWxIWDU0Mm0zdVJfb3hPSUVZalQ1Mkwtek56bm1uS1U2bkl6VEl4NTJ1WlllZjF4RlVNMU0tVUpjdTg2RUt4cEFWbmI2eGozZXJXdTcwZmdBeWtfM0xDMFA4QVo2Q3B3by15SXJjNWVWWnN0aHlBeUFLWnhYVdIBpAJBVV95cUxNVmRzUG0wRFpSRHluck1fVXMtYW04dUZzVEc3aU5RY1ZTUWhGTjV1V21aei1rRXJnaWdkSEYtRVlRYndfQThJQlp5SjFqa3JONXQ1RFVKMHcxRnZwTDI2MWktZmUwd1JFWEc1eGd2RGhxeHktWkVIUUFzb0dNMC1id0xQb2oyV0g5ODJnZTdFZTA5dDdsYnFWaEFRQVd1WTRHUXlmN3ZBazNFZGVsZWFkdnRIWldGcGdaRDZWOU83eWdGalJvQkVRSFNuLUstYlVPdXBWUC1jOWItTUN0ZDZ5ZXVwWnFraXV0OWVBVy10alpNeTdHVlIzWllYV1BtbVFxdTdhVXN3YlRhMTRaM3lQM3V5RlJTcHRkVEYwVU5uVTJLbW82?oc=5"
-    },
-    {
-     "source": "Livemint",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRlcxMThtVXZvUkJoWktlOHlZTHRWS3JERmpqZzNCZmc4MFZYMkk4aF80b3JGWVRjUEJuZ3VRODgwOV9UQk1ZSHpmX3M1S3NFb3ctN25Iajhhd3VPY3duank3ZWRDVE56c05iSWN6UDcxcDY1YmNnak5qaXg1YWxLOFhuNW9kb1NpemZsWkttNzdQNktwWGxweU1sc21QRlp4VExBRkxUZUVtRGJk0gGyAUFVX3lxTE5BenRKaDRKbllxb25DbU1hQVlZYk9DN0RjNW9vVDlIQVlJc2hoVDJrV21MX1EyZ3lPYXFXUHdkT2tEX05QV2pzN3IwazJZZjZQOFBkNC15OWRlWVVLTzRRcXpxTGNvOUtTa0gtd3loTGg0QXRZcUxlaDdnQ1NySVZMTDFFdHZTMmk3enlYT19UQ05Da182c2psQlNic2tOWEhYc04yNE5BTmFlY0VZYUlwYnc?oc=5"
-    },
-    {
-     "source": "Business Standard",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUTQ3eFhLQ29JV0pYQkM2amp0c0ZZb0VhWloyLS02SUhqb3JsVmpDUmJZWUt3YzR2UjVxWHVObnJDQmEtbnI5YjREOEZuTUR0eENROHhTTklrclhEZUxOeEZwMGJXTzJWWTFnY1Mya25KZzRsMVNhcGlsVHg0Z01QUEF2SWRsWjhQemdsMjduQUNrdEgtSVExMVBCQUJBdjFGNjFiNUJVR3BhNmZMaFdtNTI4R3Y5SW9ZSS1JQ052VTVTaktUTnY4bTBkQnQ1eURWMDNYajNQY9IB3AFBVV95cUxQaWN0ZGlTc2xpY2RPWHBiX21wZEhUbkNxSkNOZmJ2TGtkSnUwSnNMYW5jUDFjajJ3cTQydG5OS1RYVWJqdWJ1M1F1S2pDQm9rLWlsSC1aQTdSN3Y3M1JMRzNLYXZ0OWladDhGVW5ZeU15clJRbDBFSXdFLUZPelg2UGgwMU1tLXlQS2E2aDdjRGg3VDh5MUl4Ym9iVW11WlR1emc2aEc2dFdDRDBEcXJsRENsakgzNXVxYkhjTm94TVVrZFZvNUluOEdhcmVjR2hLVjg0dmlYRkdnT2c3?oc=5"
-    },
-    {
-     "source": "ET HospitalityWorld",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdXNWdk0wM0FqdXpFWm5fZUVITUc5cGpJazNXczRobTlNTER6LTlVei1hZ0k0QjdrdVc4ZXl1T2xZS1RDY3JOWGlLNkItMXV0MElNMWRYNGdHd2JFclVOcVM2UlFPZ0lYRlFZWWstS2pGenpKVWM4eFN6SHlHcXA1MDBlQkRkdE9UR0dCWUFuSUpHNEFZUnotMnhfeEJLbmFVQm9FeUZVdmRhTmhHUGY3a01zdTEyejVlTVdjU2hqM1FwYWpWb2JLdWlERlFBVzdHQXFCa3luZGk2TW50T29aZEItcXB3TF9LR3NF0gHrAUFVX3lxTFB1c1Z2TTAzQWp1ekVabl9lRUhNRzlwaklrM1dzNGhtOU1MRHotOVV6LWFnSTRCN2t1VzhleXVPbFlLVENjck5YaUs2Qi0xdXQwSU0xZFg0Z0d3YkVyVU5xUzZSUU9nSVhGUVlZay1LakZ6ekpVYzh4U3pIeUdxcDUwMGVCRGR0T1RHR0JZQW5JSkc0QVlSei0yeF94QktuYVVCb0V5RlV2ZGFOaEdQZjdrTXN1MTJ6NWVNV2NTaGozUXBhalZvYkt1aURGUUFXN0dBcUJreW5kaTZNbnRPb1pkQi1xcHdMX0tHc0U?oc=5"
-    }
-   ]
+   "title": "Jindal vs Adani: two bets on how to store India’s sunshine",
+   "url": "https://the-ken.com/story/jindal-vs-adani-two-bets-on-how-to-store-indias-sunshine/",
+   "source": "The Ken",
+   "coverage": 1,
+   "also": []
+  },
+  {
+   "id": "2ab24c76e18c",
+   "company": "ael",
+   "what": "Stock Picks Today: Bank of Baroda, BPCL, NHPC, Adani Enterprises, And More On Brokerages' Radar",
+   "why": "",
+   "evidence": "affiliated",
+   "watch": "",
+   "brief": null,
+   "title": "Stock Picks Today: Bank of Baroda, BPCL, NHPC, Adani Enterprises, And More On Brokerages' Radar",
+   "url": "https://www.ndtvprofit.com/markets/stock-picks-today-bank-of-baroda-bpcl-nhpc-adani-enterprises-jio-platforms-reliance-industries-bse-mcx-and-more-on-brokerages-radar-12414966",
+   "source": "NDTV Profit",
+   "coverage": 1,
+   "also": []
   }
  ],
  "concept": null,
  "question": null,
- "script": "Good morning, Aashish. Here is your Adani briefing for Thursday, 03 December. The AI summary was unavailable today, so these are the top headlines. Story 1, Adani Energy Solutions. Diamond Power bags ₹2,314 crore MoU from Adani Energy; order book rises to ₹7,564 crore. Source: The Financial Express. Story 2, Adani Ports & SEZ. Adani Ports Shares Gain 2% As November Cargo Volumes Rise 22%. Source: BW Businessworld. Story 3, Adani Ports & SEZ. Eternal, Adani Ports, ICICI Bank lead Nifty pack with up to 33% gains. Will 2027 be bigger and better for. Source: The Economic Times. Story 4, Adani Enterprises. US-based FPI GQG Partners trims stake in Adani Enterprises to 3.35% by offloading 2,674,700 company shares. Details here. Source: Mint. Story 5, Adani Group. Vikas Srivastava joins Adani Group as Chief Strategy Officer – Education vertical. Source: Exchange4Media. Story 6, Adani Ports & SEZ. MUFG looks to syndicate Adani loan for Evos B V buy. Source: The Economic Times. Story 7, Adani Green Energy. Adani Energy Solutions arm signs PSAs for 10,258 MWh of BESS capacity. Source: Powerline Magazine. Story 8, Adani Group. Accor and Adani Realty enter into strategic management agreement encompassing four hotels. Source: BusinessLine. Open the app to read the full stories. That's all for today.",
+ "script": "Good morning, Aashish. Here is your Adani briefing for Friday, 04 December. The AI summary was unavailable today, so these are the top headlines. Story 1, Adani Enterprises. Karnataka High Court Quashes Fresh FIR Against Adani Enterprises in 16-Year-Old Belekeri Iron Ore Case. Source: Court Book. Story 2, Adani Group. Actor Sayaji Shinde leads Pune rally against Adani-led power storage project in Sahyadri region. Source: The Hindu. Story 3, Adani Group. Diamond Power bags ₹2,314 crore MoU from Adani Energy; order book rises to ₹7,564 crore. Source: The Financial Express. Story 4, Adani Ports & SEZ. Adani Ports shares gain 2.5% as November cargo volumes rise 22% YoY. Source: Moneycontrol.com. Story 5, Ambuja / ACC / Orient. NIFTY Cement falls 4.8% in 3 days: India Cements, UltraTech, Ambuja, others tumble over 5%; near-term pressure ahead?. Source: Upstox. Story 6, Adani Ports & SEZ. E To E Transportation Infrastructure Secures ₹52.85 Crore Order from Adani Group’s Dhamra Port. Source: https://smallcapspotlight.in/. Story 7, Adani Group. Jindal vs Adani: two bets on how to store India’s sunshine. Source: The Ken. Story 8, Adani Enterprises. Stock Picks Today: Bank of Baroda, BPCL, NHPC, Adani Enterprises, And More On Brokerages' Radar. Source: NDTV Profit. Open the app to read the full stories. That's all for today.",
  "_model": "fallback",
- "date": "2026-12-03",
- "generated": "2026-12-03T09:12:57.448679+05:30",
+ "date": "2026-12-04",
+ "generated": "2026-12-04T08:36:00.227430+05:30",
  "counts": {
-  "fresh": 38,
-  "archive": 313
+  "fresh": 33,
+  "archive": 337
  }
 }
