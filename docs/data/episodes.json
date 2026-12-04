@@ -1,18 +1,81 @@
 [
  {
+  "date": "2026-12-04",
+  "kind": "daily",
+  "title": "Top Adani headlines",
+  "file": "audio/daily/2026-12-04.mp3",
+  "words": 211,
+  "secs": 133
+ },
+ {
+  "date": "2026-12-03",
+  "kind": "daily",
+  "title": "Top Adani headlines",
+  "file": "audio/daily/2026-12-03.mp3",
+  "words": 211,
+  "secs": 141
+ },
+ {
+  "date": "2026-12-02",
+  "kind": "daily",
+  "title": "Adani expands energy, tech, and hospitality while facing airport regulatory friction.",
+  "file": "audio/daily/2026-12-02.mp3",
+  "words": 641,
+  "secs": 360
+ },
+ {
+  "date": "2026-12-01",
+  "kind": "daily",
+  "title": "Adani charts ₹2.5 lakh crore nuclear foray, battery sales, and airline entry ambitions",
+  "file": "audio/daily/2026-12-01.mp3",
+  "words": 565,
+  "secs": 293
+ },
+ {
+  "date": "2026-11-29",
+  "kind": "weekly",
+  "title": "Week in review",
+  "file": "audio/weekly/2026-11-29.mp3",
+  "secs": 492
+ },
+ {
+  "date": "2026-11-29",
+  "kind": "daily",
+  "title": "Adani Group plans ₹2.2 trillion FY27 capex and seeks approval for airline investments",
+  "file": "audio/daily/2026-11-29.mp3",
+  "words": 483,
+  "secs": 245
+ },
+ {
+  "date": "2026-11-28",
+  "kind": "daily",
+  "title": "Adani charts major aviation expansion, ₹2.2 trillion FY27 capex, and bond offerings",
+  "file": "audio/daily/2026-11-28.mp3",
+  "words": 546,
+  "secs": 285
+ },
+ {
+  "date": "2026-11-27",
+  "kind": "daily",
+  "title": "Adani plans bond sales, secures power deals, and expands cement footprint.",
+  "file": "audio/daily/2026-11-27.mp3",
+  "words": 573,
+  "secs": 305
+ },
+ {
   "date": "2026-11-26",
   "kind": "weekly",
   "title": "Week in review",
   "file": "audio/weekly/2026-11-26.mp3",
-  "secs": 140
+  "secs": 474
  },
  {
   "date": "2026-11-26",
   "kind": "daily",
-  "title": "Top Adani headlines",
+  "title": "Adani Portfolio Advances Debt, Capacity Expansion, and International Logistics Deals",
   "file": "audio/daily/2026-11-26.mp3",
-  "words": 191,
-  "secs": 123
+  "words": 390,
+  "secs": 198
  },
  {
   "date": "2026-11-25",

@@ -1,278 +1,203 @@
 {
  "headline": "Top Adani headlines",
- "summary": "56 unique Adani stories in the last 48 hours. Add a Gemini key for an AI briefing with the why-it-matters for each.",
+ "summary": "33 unique Adani stories in the last 48 hours. The AI briefing was unavailable on this run, so these are the headlines only.",
  "stories": [
   {
-   "id": "3bf0a558abf8",
-   "company": "group",
-   "what": "The Adani Ahmedabad Marathon is gearing up to commemorate its 10th edition on November 29, with prominent institutional partners.",
+   "id": "3143f0cd52b3",
+   "company": "ael",
+   "what": "Karnataka High Court quashes a fresh FIR against Adani Enterprises over alleged illegal iron ore storage at Belekeri Port, citing the doctrine of sameness. - M/s. Adani Enterprises Limited v. State of Karnataka & Anr.",
    "why": "",
-   "evidence": "independent",
+   "evidence": "regulator",
    "watch": "",
    "brief": null,
-   "title": "10th Adani Ahmedabad Marathon Brings Together Leading Brands Across Multiple Categories",
-   "url": "https://sportsmintmedia.com/10th-adani-ahmedabad-marathon-brings-together-leading-brands-across-multiple-categories/",
-   "source": "SportsMint Media",
-   "coverage": 10,
-   "also": [
-    {
-     "source": "Mediabrief",
-     "url": "https://mediabrief.com/adani-ahmedabad-marathon-names-adani-ports-ambuja-cement-as-partners-for-10th-edition/"
-    },
-    {
-     "source": "Indian Television Dot Com",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWElWLWdtdkd3dXFSYkMtc1VfbzdRZTVqeXVfZDM5bE1QbmZwczF6T0tUV3FsaU9NRjlLU3NEQzRqVWtORTNlNFNnY0FHc3dXejlPXzBwUzZ3ZzJEeXVXN2VRbW43R0NBWVg4LVNGREdOVTJwV3BhQnBzWk5pXzQ5a0Q0ZWo5ZmJtWC1oVHJ3Qm9SUUF6U0Z1U1BILXVyOGpBQlpF?oc=5"
-    },
-    {
-     "source": "NDTV Sports",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPOUhMUHZnazF3b2tGd29XUnlfSDdfeWFsaGI5RTJ0dWRGa1YtY0JmYkJNOVBlenZ1S3lwM3l4QzZINzU5V0JITXJrTWlNVl91RjdRMXJMd3JwaTRNcGNlSGpLdHk1RUdkaEs2M2lTX0ZlZFdXU3ZxT2ZUbWI5WVJBMENXVTZSRHFCZ0I5Y3RrZFVMdkkzQS1yZ3pObkxsS0RjdVdUaDg4OUpyNE9BaUVQTmxtQ2hBSDRhaU1LbU1mM3JSX1lzSFBEQTFBaER0Tnhtckw0OGtYOVJIUGJjNEE?oc=5"
-    },
-    {
-     "source": "Social News XYZ",
-     "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxOTUd4alg3RVNXQ1RmT3A0MzVLMThia3ZQZDVoOFhyM0dpemZkdDJBaDBKc0VYczNmeTZVNWVSTm4ya3kyRkhfS0ViZEV3QmVYOEpvMTB6SU9Ja3lPa2dRRmdfVk9XbzVackNFNEQtUE43QlJtdkRaTHNQbU14QlI4aVpEZERSVmdnMDc4R1MzNDhCdXNIOTZQcTFaVjNBc1Y0MC10ZU9rS3pnTUpEM3lOMlF4eFZhSGo2UWpISlBzdEN4M29qUlhtYU5QQ1I3UG80ZnJwMkh6Q3J4QlMxeS16MHNzQ3ZjQUhSbWdLMW5XYnk4ejVfLUpiM2RNaFRLdGF4aVpsUWhTUXNiLW5vaFJrcFhfc1hvUHZFTFFBSjdrWDF0aVNHYnR6SHBucElJYWRfb1FzWjJfbzM3ZFktRXNHRVZWdzRvV3lOYjctbFE2MTVUQmpFNzU5MWhmWFJaaVJVUnJ3QzJPNEI2bmZ0cjJtNlFxcGVXa2lzUzB4eHZuZ29MQWtBUTlheXNLZ2p0bVBnYlBJdklCTEN0MEHSAZsDQVVfeXFMTk1HeGpYN0VTV0NUZk9wNDM1SzE4Ymt2UGQ1aDhYcjNHaXpmZHQyQWgwSnNFWHMzZnk2VTVlUk5uMmt5MkZIX0tFYmRFd0JlWDhKbzEweklPSWt5T2tnUUZnX1ZPV281WnJDRTRELVBON0JSbXZEWkxzUG1NeEJSOGlaRGREUlZnZzA3OEdTMzQ4QnVzSDk2UHExWlYzQXNWNDAtdGVPa0t6Z01KRDN5TjJReHhWYUhqNlFqSEpQc3RDeDNvalJYbWFOUENSN1BvNGZycDJIekNyeEJTMXktejBzc0N2Y0FIUm1nSzFuV2J5OHo1Xy1KYjNkTWhUS3RheGlabFFoU1FzYi1ub2hSa3BYX3NYb1B2RUxRQUo3a1gxdGlTR2J0ekhwbnBJSWFkX29Rc1oyX28zN2RZLUVzR0VWVnc0b1d5TmI3LWxRNjE1VEJqRTc1OTFoZlhSWmlSVVJyd0MyTzRCNm5mdHIybTZRcXBlV2tpc1MweHh2bmdvTEFrQVE5YXlzS2dqdG1QZ2JQSXZJQkxDdDBB?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "685e708fc54c",
-   "company": "ael",
-   "what": "Public offerings account for only a fraction of India’s corporate bond sales, which are dominated by private placements.",
-   "why": "",
-   "evidence": "independent",
-   "watch": "",
-   "brief": {
-    "views": [
-     "Moneycontrol reports: 15 Start --> Start --> Start --> Start --> Start --> Start --> Start --> Start --> Start --> --> Trending Topics --> Trending Topics Sensex Today Kalyan Krishnamurthy Monomark Engineering IPO Shapoor Mistry Gold and Silver Price Today --> Adani firms plan public bond sale to rais"
-    ],
-    "extractive": true
-   },
-   "title": "Adani Enterprises, Adani Power planning public bond sale to raise ₹2,000 cr",
-   "url": "https://www.moneycontrol.com/news/business/adani-firms-plan-public-bond-sale-to-raise-at-least-220-million-14089399.html",
-   "source": "Business Standard",
-   "coverage": 13,
-   "also": [
-    {
-     "source": "Moneycontrol",
-     "url": "https://www.moneycontrol.com/news/business/adani-firms-plan-public-bond-sale-to-raise-at-least-220-million-14089399.html"
-    },
-    {
-     "source": "Bloomberg.com",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR2ZJdmYtYjc2UFM0QzY3Sldoamk2TzVYb0VPMXRPSkpiaDF0a1NSSlBVNXpQZ1lWR3I4YzRBeWs5Yk05UmRlTVQ4d2VYV1MxYXBFVl9WR084RGpoc3NrZkhMUnl0bjYyZjFoMWR4elowMTBia2lYTExLQlR5RUNxLV84em1GTDVfdmNENW5iRl9QbFpEZ2w3a3djcWI3TDdlLWpZdWw0dlVYVUhMR2FVODRhNnY?oc=5"
-    },
-    {
-     "source": "The Economic Times",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWUNwTkhqay1HakF2VzdORFpwNHkxSGFQYVRLbVQ5Z2prNUs4bTV3YU1OTzJkdW9GajBEUkVHTnhLWXEtUFI4TEdlWjZnUHpHTVlVanR2Q1U5UFJWcmtKdzhQQzMyalVRQjQ1alRBeGw3TEdtNmw5eWdfX0lkME1mNDd6TW81cUx4Uk41c0tlU21YdjlmX010dzdJa25vWmE3eXI0a3NfVzVuWXlJakRMQ3ptYVlaQVZQVXJ2NmRyalBkQ0JrMEs0VFFBWDZnNjU30gHQAUFVX3lxTE9ZQ3BOSGprLUdqQXZXN05EWnA0eTFIYVBhVEttVDlnams1SzhtNXdhTU5PMmR1b0ZqMERSRUdOeEtZcS1QUjhMR2VaNmdQekdNWVVqdHZDVTlQUlZya0p3OFBDMzJqVVFCNDVqVEF4bDdMR202bDl5Z19fSWQwTWY0N3pNbzVxTHhSTjVzS2VTbVh2OWZfTXR3N0lrbm9aYTd5cjRrc19XNW5ZeUlqRExDem1hWVpBVlBVcnY2ZHJqUGRDQmswSzRUUUFYNmc2NTc?oc=5"
-    },
-    {
-     "source": "tradersunion",
-     "url": "https://tradersunion.com/news/companies/show/4424096-adani-enterprises-public-bond-india/"
-    },
-    {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbFRZanhYeGM2UmlOMkhCR3IzZW1KMnZ3X05ISlFYdmJUSHFxN0dWWnZraXZYTU95bjdKd2hoeE5PZnh4bEp3UXZxQjhzR1J6X2R5ZjdaWWFmSTB1cHF3MklYaVk2Si1KZEVsV3NZOGtwOUJXeEpOSFRiNGtLQWd1MEtMYzRHRUJ6RnRCcDJXZmctVk1pRmFmUnZUX0dsemFJa3htenVkUzIwd3VzclJlQnI2OE1lZ3Nx?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "c298f28e40a7",
-   "company": "cement",
-   "what": "Ambuja Cements firms up its next growth phase with ~30 MTPA expansion",
-   "why": "",
-   "evidence": "independent",
-   "watch": "",
-   "brief": {
-    "views": [
-     "World Cement reports: Ambuja Cements Limited, part of the Adani Portfolio and one of India's leading building materials solutions providers, has firmed up its next phase of expansion, with new greenfield and brownfield projects planned to add ~30 MTPA of cement capacity across key markets. The program",
-     "Global Cement reports: Australia: Calix says it is progressing its partnership with the Adani Group’s Ambuja Cements to develop a commercial-scale demonstration project at the Sanghi cement plant in Gujarat, India. It made the statement at its 2026 Annual General Meeting (AGM) on Monday, 23 November. A"
-    ],
-    "extractive": true
-   },
-   "title": "India: Calix advances carbon capture demonstration project with Ambuja Cements at Sanghi plant",
-   "url": "https://www.worldcement.com/indian-subcontinent/25112026/ambuja-cements-firms-up-its-next-growth-phase-with-30-mtpa-expansion/",
-   "source": "BigMint",
+   "title": "Karnataka High Court Quashes Fresh FIR Against Adani Enterprises in 16-Year-Old Belekeri Iron Ore Case",
+   "url": "https://courtbook.in/posts/karnataka-high-court-quashes-fresh-fir-against-adani-enterprises-in-16-year-old-belekeri-iron-ore-case",
+   "source": "Court Book",
    "coverage": 4,
    "also": [
     {
-     "source": "World Cement",
-     "url": "https://www.worldcement.com/indian-subcontinent/25112026/ambuja-cements-firms-up-its-next-growth-phase-with-30-mtpa-expansion/"
+     "source": "Bar and Bench",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMzh0TXRQRGRLRWhjN2M1LUpjMWdBZnZBU19yVWZ0dlNzY2ZzdDlXTWRLVHB5Zy1UdWN5aDE4MUZOUEJ2VjdvZkV5bGlUNVRVdXJxcFFtYVdpSGlMWExra3ZURV9Zd292UmNBQzdxVmVFRVAySUdGaHV5T09ObnBONU95LUtFcjBGYU5OLU9vaklzNjhuSVpnUDZWUDgxU3VZLUxTTGZadVZNUnh2eUpqZTg3U1FqQdIBwwFBVV95cUxQQzZ6RGlSRmdhblBtTUNaSzkxaDNwcmJmTVdmVkt3YkROMVV5UGdqNDFHRFgzVE9CTlhmaHBqQTNndm0ycjBKZzlLaWtWMDFyaGhmZnhRcjJoeFNsejZ1djRuR3h2OUNyMUhxQTZTU083ZGh2N3BNcGFydXBQYWE1MS1xbXJhNEdDdkJvTnVvcE1kVnUwdjNFaWxmM2lBc2ZZY2RCd2xoMXdVOW1ya3RPbEZwbXczRllTdUZuNkZLZ2J3S0k?oc=5"
     },
     {
-     "source": "Global Cement",
-     "url": "https://www.globalcement.com/news/21532-calix-reports-progress-on-commercial-scale-project-with-ambuja-cements"
+     "source": "LawChakra",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUGlkWDJTdHQtUm1iY2RCYWRmY1ZjbXBjSnpGYlBjQ2xveUY2U0lrUEtHeU1vWlVpZTN2Y1h6SF9mUElaeUZKOXcyUm5oU042c2liMFBrenNKSmtlTFljMEExdGsyU0RNbDI3MGJjbVpfY192WWMyamR6ODFDejE1eGln?oc=5"
     },
     {
-     "source": "IndexBox",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWmJqX3pvVFd1aWlqMGp2U0ZMdWZJWVRWN1J2eFhoMERGUTFjVWhYLWVHd3ZNWldVZGY5RFlNOGx2ZVNTaXNTaDZ4eGozb2FEa1p1NC11NnNKbkxmUGJpSGV5Q0UtSkt5M3o1UkRONE9MN0lOc0t3djFqM0tFNTRvd3YyRmc2VUFVMGU1eHZxN21JMGJHTDJZS05qVU14a0tLbnRSaHNyTQ?oc=5"
+     "source": "LiveLawBiz",
+     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNc1A3eU5wQlZqYUYwemJTbUdmVnBjR25oNU9WWUk3bExDNGs4WVEyMUJqU2dwS1ZWVkcyOHNpRVQzRDFLbGp0VVkwU2NSNUxMU0FwRkhwOXhveXQ5dzlWX3hsbExvNEExbnRlQ3pkNVNmd2ZlRzU4Zkc3b2F6QnFjRzJqbjNyQVBtRUVqQldIYTMwRVZtVzg1dDlkWGd6RURtM1dMU0xnVTh6dzdabEN3cE9uRU15ZlVtbUhSbGUtZXdIZkZtck5nVVRNdDBuN0VDcFZXRUhTTVBkb0s5a0pZRERpdkkxLUFDOXg4ZG4zRnN6NzJlTW9MSDdiLVlObmdhcFB6NXFsTVRHZ9IBigJBVV95cUxNc1A3eU5wQlZqYUYwemJTbUdmVnBjR25oNU9WWUk3bExDNGs4WVEyMUJqU2dwS1ZWVkcyOHNpRVQzRDFLbGp0VVkwU2NSNUxMU0FwRkhwOXhveXQ5dzlWX3hsbExvNEExbnRlQ3pkNVNmd2ZlRzU4Zkc3b2F6QnFjRzJqbjNyQVBtRUVqQldIYTMwRVZtVzg1dDlkWGd6RURtM1dMU0xnVTh6dzdabEN3cE9uRU15ZlVtbUhSbGUtZXdIZkZtck5nVVRNdDBuN0VDcFZXRUhTTVBkb0s5a0pZRERpdkkxLUFDOXg4ZG4zRnN6NzJlTW9MSDdiLVlObmdhcFB6NXFsTVRHZw?oc=5"
     }
    ]
   },
   {
-   "id": "39eaaccf941d",
+   "id": "41e7f240d416",
    "company": "group",
-   "what": "Attero will supply 72,000 t of recycled anodes over 3 years Deal expected to cut Adani",
+   "what": "Sayaji Shinde leads Pune rally opposing Adani’s Tarali and Torrent’s Saidongar-I pumped storage projects, urging forest and river protection in Sahyadri.",
    "why": "",
    "evidence": "independent",
    "watch": "",
    "brief": null,
-   "title": "India: Adani signs 3-year copper supply deal with Attero",
-   "url": "https://www.bigmint.co/insights/detail/india-adani-signs-3-year-copper-supply-deal-with-attero-811928",
-   "source": "BigMint",
-   "coverage": 6,
-   "also": [
-    {
-     "source": "ad-hoc-news.de",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVGNWOE5KWVFkaHJDcVNhM0VXeUlpanFtS3JvTVBtdl84aE1Eb2lJdVF6ejM0X0RhNjFNQTJobmI5TlBRUTFaMGNocEVHdWl1enB5emY4RlRiUktpaEw0RTRIVDJycU55T1dOMmJsaTZBZFo3NVFmVGpZbDR0dXlUa3ExOTJpZmlCVVVzdHV6QV9EOFVkbmFka0FPeWh3WjdpMk84V210VVptS2RSVGZnQWtKUkZuQ3BDVFRVaE5n?oc=5"
-    },
-    {
-     "source": "Mining.com.au",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOHdCQ0pBa1YyUFJZQUpsRDYzQ19Mb09vNHp5UTRVYk9nT2NsR3pVUWgyYlI3LW1ILVVzbGtLU2tNX3ZvRE1sLVQySW5TZmFJVHpiTGhEcnMtNm9pVXR0QS1ja0cxdGtodUl4NWFEVVRMOXgxX1Z3V0Qya1paWnRJUXNoWkI?oc=5"
-    },
-    {
-     "source": "marketscreener.com",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVh3ZFV3LVRjTVlNOEhrS0gtT0tiV0tKRUk5d3hhaEhOaG1JX1E2NlhKSVZIWk91TjhVd2VZcEJxaVJQU0V3ejZTbVJEOTd2VExGSXZXTzBYc2ZqekE2ZVViTk91T0x2YlhhbUswSHE4RUN6SExzZ1poYTJtcTVoX3U0QURQSVJiSDNUWWdUMmQwSXZ2WDlubEwtZE1pTDN1aWRSUlM1eXVKai0tMGhCcWJQNVhWbUtfWTZYcDlHeEV6S3p5OEE?oc=5"
-    },
-    {
-     "source": "Times of Oman",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMUxMYWpPNzIwcHJjWmRXMXZvLXJ1TDUwMFllRE5VSlE2QUJjcDJuNnhVNGNQdjJJWjRWWGowR05Nc2NMOGxGZ0FvWklpQy16aTFsdVNpM0tia2NieW9wOVN0SjdfeF9sMjM4UDRjNkFEdDRuOVp3cE9xZHYxZ3BaZWdaZ1R3U1h3dWN3WVFnZ2Q0Y0ZKMXZZaHU2ZHZaMkhTOHktNDA3VFNwRGFaeDBRNUp1ZjYtaUs3X0E?oc=5"
-    }
-   ]
+   "title": "Actor Sayaji Shinde leads Pune rally against Adani-led power storage project in Sahyadri region",
+   "url": "https://www.thehindu.com/incoming/actor-sayaji-shinde-leads-pune-rally-against-adani-led-power-storage-project-in-sahyadri-region/article71773599.ece",
+   "source": "The Hindu",
+   "coverage": 1,
+   "also": []
   },
   {
-   "id": "31b9f4262fa2",
+   "id": "0ca1ca9eace6",
    "company": "group",
-   "what": "Mumbai Book Festival: Billionaire Gautam Adani appealed to citizens and students to read more books during his visit to the Mumbai Book Festival 2026.",
+   "what": "Diamond Power Infrastructure has signed a ₹2,314.38-crore MoU with Adani Energy Solutions for the supply of transmission conductors and electrical equipment over three years, taking its total outstanding order book to ₹7,564.38 crore.",
    "why": "",
    "evidence": "independent",
    "watch": "",
    "brief": {
     "views": [
-     "Free Press Journal reports: Mumbai: Adani Group Chairman Gautam Adani on Wednesday attended the Mumbai Book Festival 2026, being held at the University of Mumbai's Kalina campus, which has drawn thousands of book lovers.",
-     "Awaz The Voice reports: Adani Group Chairman Gautam Adani on Wednesday attended the Mumbai Book Festival 2026 and encouraged children and citizens to make the most of the books and learning resources available at the event."
+     "CNBCTV18 reports: Diamond Power Infrastructure said the agreement covers AESL's transmission projects being developed under the Tariff Based Competitive Bidding (TBCB) route, along with its other power infrastructure projects, according to the exchange filing.",
+     "ET EnergyWorld reports: Diamond Power Infrastructure Ltd has signed a significant MoU worth ₹2,314 crore with Adani Energy Solutions Ltd for conductor supply, marking a key collaboration in the power infrastructure sector."
     ],
     "extractive": true
    },
-   "title": "'Read more books, learn from them': Gautam Adani appeals to Indians at Mumbai Book Festival 2026",
-   "url": "https://www.deccanherald.com/india/maharashtra/read-more-books-learn-from-them-gautam-adani-appeals-to-indians-at-mumbai-book-festival-2026-4230944",
-   "source": "Deccan Herald",
+   "title": "Diamond Power bags ₹2,314 crore MoU from Adani Energy; order book rises to ₹7,564 crore",
+   "url": "https://www.cnbctv18.com/market/stocks/diamond-power-share-price-gets-rs-2314-crore-boost-from-adani-energy-conductor-deal-20046489.htm",
+   "source": "The Financial Express",
+   "coverage": 15,
+   "also": [
+    {
+     "source": "CNBCTV18",
+     "url": "https://www.cnbctv18.com/market/stocks/diamond-power-share-price-gets-rs-2314-crore-boost-from-adani-energy-conductor-deal-20046489.htm"
+    },
+    {
+     "source": "ET EnergyWorld",
+     "url": "https://energy.economictimes.indiatimes.com/news/power/diamond-power-signs-2314-crore-mou-with-adani-energy-solutions-for-conductor-supply/136370662"
+    },
+    {
+     "source": "Moneycontrol.com",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPc1BheWZWaXU0ZXcwZ1Y3TU80Y3JUUGNjekYxOGdpZEpzc094SGZubW9XRGVMYXA1c3JiWW5BeXNRUnI0OWRJV2g2TFVPZDBic2xXVC1fRVBxN2ZxYzU3ZnpfWkdJdmN0MEZCZ0dUQzh2N3JPSVFlRW5EeGN3YmhDNmhnOVBfRmc3S0Z0eWJzYVNwNnVBV0UwRzNocjZ4S3FOWmJUVnhzbFh5bVQ5Z19weVB5VmJpUGFyWU10ckdxWXNobF9yNTQ1dGplbWlOUk1sUmYyNVNuUVMwOC1LTGg1MzRWeTdVWTBFWGJtS251Q1BINmVVRWdXbmlRY9IBgAJBVV95cUxQR0xPWjRDVnBSRkVxMTZIVnhxbUNRcnJaZmk0b2p6eVNIdnVsbXd0SFNjOHlPYWFMVHNUWVplaElZaGt3OEtNNEdWV01rUlpyZmN3aWdpZzhzckswVGZCaFJNUlVrcHRRQkE3Vl9FbDMwMVRQXzJSSFpTRmI5YWRqYlNqeHFMRm9oMS0wc2xFUTBWcFBCOVVMeTdFVkp1T1o5a3VvNzBCSFlnaVVuZVNGQVFBOWdGenN3WUJHODJ0WVpxQkVqa3RSYkFMMTJHeVNNUzE5c0ZicWVUaUJvaWlXS1Vaa3FVdTF5OGVYNEtob0t1V2xOZlFDb2RHUDU2d1Bl?oc=5"
+    },
+    {
+     "source": "Business Today",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMjdqSFRCNktWNkw3X1FOVkFGNVRicEJnRkpUcGx2eUZJQk5udUl6RDJ6ZFlmS0JXSFpCWmdwdjJDb3NGeEhFLVd2b1BjYVdDMlV3RUNnekVmWVVqX0c0YUhaa3N6SHVDenhWVzF1cTNzQ19MU0NVM01fQTBvSW1HRnJ1bXJWVjBSenp3RmYtYlpBeUNQQXpZdXN6YkxxM2tYa2I5elY5OXlvS0pIcGpZVE42bzdFcWNqRWRDMW1aUWN0dmwwSkgwVlVHSE85YVhHcXI0WFM5dFVCQdIB3wFBVV95cUxOOWxJZ3luWjQ4S180QzVtMGRkdlNOdEVBbXZ0Q2hEOWhocHBKTUhvOVQ3ZDhydTVmSU1DNVc5SEdvY1ZVTWNaSXdUR3c1Sl9seTN1Q1IwZVg1dkNoaVJnTXFDWnU5WUJpbUhNdHZWRmVVNWlndER4M3l2YXBsYkpOYWFaaUk1aFBNdDBnWVgyVmp1ejRTTnlJZTBxNWJVZm5MZjlQcXg4NWR5OWlnR3ZQSWFqZnUxZi0xLU9iSDd6YTRTNDhPUm45b3VyQmc5dVBaZnJtX3BjaXFxVEV0VnJJ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "f3512cc242cc",
+   "company": "apsez",
+   "what": "APSEZ handled 50 million tonnes (MMT) of port cargo in November 2026, registering a 22 percent increase from the corresponding period of the last financial year.",
+   "why": "",
+   "evidence": "independent",
+   "watch": "",
+   "brief": null,
+   "title": "Adani Ports shares gain 2.5% as November cargo volumes rise 22% YoY",
+   "url": "https://www.moneycontrol.com/news/business/markets/adani-ports-shares-gain-2-5-as-november-cargo-volumes-rise-22-yoy-14093769.html",
+   "source": "Moneycontrol.com",
    "coverage": 14,
    "also": [
     {
-     "source": "Social News XYZ",
-     "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOeVhrU0RnczRocE05Tmt3RTRwWHhNc1Q2ODhVNjZfNTduN3Y4OGFCVDQyRm4xdFJYNElST29IT1dTU2x2VTZyVGlBMFpvaHJVSkZDUXptUUltc2FzSjY0ckJpbUJXa01KVU9wVElYYWt5WXpqMTNZSk4wcjhFYTAzSjZxanNFU29JVWdxRnVSem5tcUtqcUFreDlNMEFra01YZ3ZKb19vT2lpbzNHcEpKb2dkd1JhV3Y2LWJCb1RIYTZzYUdGclpaekFmbWhFcnk4dTVIRGZPMGJCMUFNTEpWQU9XbWtMSHNjaDdrcVhIMk00TXhfQjV2U01WWFB0eUZacU5CX2VlaEhWSW80LWZpZ01sal9ycFhaS1NEWFVyRlVFYXJOQ3YtLUlhUUhpaWJvTVBKZENwdk9RUU9WRkZUcGZoaFJPMGsxMTlvdENCRWN2SGJITmVhR25PZ2tEOWtiVVI3cEFDWWQyWHVsVFdYTkNXZTFnYmJNUUVGN0Z30gH-AkFVX3lxTE55WGtTRGdzNGhwTTlOa3dFNHBYeE1zVDY4OFU2Nl81N243djg4YUJUNDJGbjF0Ulg0SVJPb0hPV1NTbHZVNnJUaUEwWm9oclVKRkNRem1RSW1zYXNKNjRyQmltQldrTUpVT3BUSVhha3lZemoxM1lKTjByOEVhMDNKNnFqc0VTb0lVZ3FGdVJ6bm1xS2pxQWt4OU0wQWtrTVhndkpvX29PaWlvM0dwSkpvZ2R3UmFXdjYtYkJvVEhhNnNhR0ZyWlp6QWZtaEVyeTh1NUhEZk8wYkIxQU1MSlZBT1dta0xIc2NoN2txWEgyTTRNeF9CNXZTTVZYUHR5RlpxTkJfZWVoSFZJbzQtZmlnTWxqX3JwWFpLU0RYVXJGVUVhck5Ddi0tSWFRSGlpYm9NUEpkQ3B2T1FRT1ZGRlRwZmhoUk8wazExOW90Q0JFY3ZIYkhOZWFHbk9na0Q5a2JVUjdwQUNZZDJYdWxUV1hOQ1dlMWdiYk1RRUY3Rnc?oc=5"
+     "source": "BW Businessworld",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObjAwUnF3RzdOV2lYejlsRWNPQmpNUGUyLVFWN3lJVlE3b3psU1Z3Q2Vfd3EyUmFnUTI3YjdOU1U3VjBzcHRWTl9VQTNSZGtUX1pDRVNPZlB1enFDNGVoMWZlQ08xOTkxdzV3OS11ZlBGUjhRZm5PZmlKOGFQQ3hYZUsyOFVXdjhjdkRJa0RYYko3WUtrR3hnVWtVTmdESFJ1U1FabFh3?oc=5"
     },
     {
-     "source": "IANS LIVE",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcEtCMXVlYVQxWGJFQlZPMWl1U05QcVFhNFFiNkhmVmJiakp1OW5pQnlpQVNrMjlST3ptanhaMk1xOWNkU3BzdExIYmFDQm1GYzZPR2NPSEJYNmwxTHNpYUJxUDQtMExkQ3lhNmJ3YktaaFU4TkIyVHNGYXRlekk4QkY2elZULXlWMmZrWGdpM1BYNlFpQlQ4UGtqZ0d3RHJvX1BDX2prNWZYUHdwMXhldjFrYXJzWXh6dWFuRTR2TWh1SmRzYWc?oc=5"
+     "source": "Business Today",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOak12QUJnS3V1MXViYjl4LVJlTWw2S2NKbXlNRFVYbHAtUjFWVHhCRkhjci15Z1YxdXJ0QjFBMW5qLWtPU0ZlSmhGZmVOdTFHVFJlcDJHYVdCMnRoZG1QbThybFkteW9oTDRkSnFWYmlYTVZwNmZhX0ctSnNSSXRscHRpQWZuM01RWWliZnVSRi1RaTdyWFZHMEZhYm5zZVdwd0UtRnB5UXVKWE9mdzdDRUNfRVhpN1ptN0F2MnRnMjQwUnh4Tm9aaDNNUW15TUlrV2p4dnpxbUg4eDNYSDFXdjFmc25idXljNXp30gHwAUFVX3lxTE1Lc0EwTDNKdzlEdHpVQU9fMVNabWh3d21MbjJ4MXZSQXdNejYtaUgtQ0FNWWtJcy1GcUJ4WkQyOFh6QlBKODZQUnVLRC1vYkQydnkyMU92T1VRcG5sdl9kOHViUGJMb3diT2ZvNG5tT1gwb3g1X3VkM1JXcDhNYS1HNkswaEo3RWtMX0FqLU9CbERnUkY0NFFsclJjWkptQTJGYUJqSU5JOG1PLWNOdk1teG03ZWljVC11MU9veDVaVmlSdUMyaFUtb1Z6WVpQWE51c2hBMC12MG1tLThUd2hOazdNb2N1dmxBQWRXQ1BiRA?oc=5"
     },
     {
-     "source": "Prokerala",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ01VLVFKWVFXejN0SlpaU2dnc3ZZUWNTOG5ZT3FtdlJxaU1nd205RC1FS3AwNlVaUWNOdlZub0dzdTgwTW9HWDhQLWZpSmVjdkJUaVNRaGFhZGJBUkNQT2dTMVhlY25lUmVsVDFTZVJXblF4ekEwZ0NPeUdxTUNRcmliYXg0ZUtadG40TlNid2c2ZkhnQUlNdkFocHZuUQ?oc=5"
+     "source": "Livemint",
+     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOdVJuakFqVG1vZHFlOThrandWLTVPRXI1akpTQnVhU25JVzRMN1U2aVhkUWgxWm1mNmdTQTNSMUhCZEtNZDF1dUpUY01LNnBSNG9WZV9EN3ZxSWpvWmMxWXBoUmRTZWJ0LUloNlZmU2JFVzNaUWRXbWtyUmNxMkN1aFYxN1hQbzFpMXd5WXM4MkZSSzFsalpzZGZhWnMtRDl4U2Q3M3Bwem9jeGJmWE9RMWhIWnhiVEhQRjhJSlI1c3A0UU44NDZkdVJkdVE5aUJSNm9oMVBlLTQ3N2lkbGRZbnR3X0tkSUhIMF9QUEdqcjJtSWdob09KeFMzcDJTcWh6UGRqVTZWUzRjU2lHNVRzYlp30gGXAkFVX3lxTFBWUTZWdXIxZGFKbVFxMG85SXZJTTZwa2RpN21LVjNIMk03MEJJLTNlMHluZWpqYUdESkszQUJCSWdSNE9WSnNhcE96LVAxTF9mNGRBVC1JTDdwbnBnand3ak1MVjhhSm85NG5scFpKTjZJSlJJUGxtbHhhWWQ2NTc5ZDQ0azA1cnRfQjVOQ0pVSllyMExlUV9zSmM0YXFFTkhSVktTbWR3SGVFR0UxY1B4VXl1QUQ2UGtpRWF2bmJrV1NWMlN5enB4NkI1S3FtWDh4MlBodmw5Zjktdk9DbkdmT29HeXEyUDFlQmkxMDNrNlJNQ0tLazY4VGpRbHF5b1hLZ3dzb1oxbXRmM1JGeXF4SnBqX2pWSQ?oc=5"
     },
     {
-     "source": "The News Mill",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVnpCTzNGZVdRSU9aM0pHWFhqQV9jQm5TMFI4NjFlaDgzTF9NRjlQb3pIQXRGcW9DN19JNlpZY0VkaTlwNC1ZV2N0bThkay1hanpkNFNxMjE1eGhSbUNHb3BtQ0N4SDNOYzhEMk5iallhTUFid1NVeWJXV29hdmJWakN5TmFLOG8yOGpzb3h4MmhBMC0xaXVFMVQ1MXl1c2ZE?oc=5"
+     "source": "NewsBytes",
+     "url": "https://www.newsbytesapp.com/news/business/adani-ports-shares-rise-as-november-cargo-volumes-surge/tldr"
     }
    ]
   },
   {
-   "id": "733bb26f33e8",
-   "company": "power",
-   "what": "Adani's Godda unit to stay shut for 25-day overhaul, halving supply to Bangladesh",
+   "id": "2795c895b0e1",
+   "company": "cement",
+   "what": "Experts highlighted that weak post-festive demand, labour shortages and delayed project execution have impacted the outlook for the Cement sector. Next year, the key focus will remain on El Niño and ...",
    "why": "",
-   "evidence": "independent",
+   "evidence": "other",
    "watch": "",
    "brief": null,
-   "title": "Adani's Godda unit to stay shut for 25-day overhaul, halving supply to Bangladesh",
-   "url": "https://www.tbsnews.net/economy/energy/adanis-godda-unit-stay-shut-25-day-overhaul-halving-supply-bangladesh-1613781",
-   "source": "The Business Standard",
-   "coverage": 8,
-   "also": [
-    {
-     "source": "India Today",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPU1B1SW02ZF84MkQyYkhZZWtyQkQ3MDd5YmwtTHdob0dfaF9GOUZyM2plazhFdW9xTVJsc001a2pSYmduZWhvdVlYSk13RHROUFhYb2xTNmxDMXBLVTZ0b01aVUZYWXJtQ0dYekhMRDgwMGxNUllaYU9HREIwOHVpMG1XX1c2MHpGeWJVNE1xOUFtSHJIM0t0QlVpTTVxVHhYNVEyeDZFUVlIeExUVzJZdlBXeGFaM0xuM3owMVhCWndnUklScEF4TzNzUnloZEI2VFR2X08yNW9YeGhn0gHiAUFVX3lxTFBsVUFKblF4Q0syNlZSdUNIQWtmTEpGTjl4eUNMc3Eya0pkbEJOTTlRUnZkdnJ2Um02Tm5ObjBTMXdydUk1YTllaWF2VTRBVGFQQ1BrNG1PYkg1YVBtdkZwbHU0REhYd3hWZkNvcmg1YTlsaW1HcU1aalNLMTJRYU1JdWNxMnhYY0ljRHJFQ1RTUE5XODc4SnBjMG5KSUpuanhIM29XbjlIdkFYVTdYbmlVc1NmUGlqdnVaWDVmbzVFdGY5c2lmZ05VWkRiWmFLcm00WEtreGNiWF9OTkpEZi1fVVE?oc=5"
-    },
-    {
-     "source": "Daily Times Of Bangladesh",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT2cyNHZtMDJiRHVRTko3VnRudmUzSkZGc193TGI0bFBKVHdTUnowdnppS0J5d1BxOGVrVllqUkMtTnkwT3FLOGs4MmZzejh2MzdiNDFXTVMySTJIUExDVkVvWnhsb2wzQmxQcEZKX0pJZTBIeVRmS1hKbGdydzZtTg?oc=5"
-    },
-    {
-     "source": "Traders Union",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUTZTd04zVWp1bjJtQ0dacnJsalFEM1hSVWlnaHpZakxfYlJEb052WHl1N25Id2RidWdtQU41elNZRG5ZY21XWU1OUkdmUFRNTko1VldqbkE3YlFjdzJLbExjd1RuMERaSjhyYXNBV0FIUzJlZnpfQXJFUFBqazBPWGIxcDkta0xFVnpiV2FOVFNKMmI2dU9DLUJScw?oc=5"
-    },
-    {
-     "source": "Jagonews24",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRX1N2WnJIVzlGSWc1U2FiYUhnUGZqMGRtWHM5R2xqb1VjOHNEWU9TRzAyTGFrRGFGcEs5RTJCX0g3NXAzOFI4TkFQRzJ6Q1BEd1FxSEZqZjRzeV80aEE?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "c2b449e660d7",
-   "company": "apsez",
-   "what": "CAM advises Adani Ports on its proposed 100% acquisition of Evos B.V. through a competitive global auction process.",
-   "why": "",
-   "evidence": "independent",
-   "watch": "",
-   "brief": null,
-   "title": "Cyril Amarchand Mangaldas advises Adani Ports on proposed Evos acquisition",
-   "url": "https://www.scconline.com/blog/post/2026/11/25/cyril-amarchand-mangaldas-adani-ports-evos-acquisition/",
-   "source": "ETLegalWorld",
+   "title": "NIFTY Cement falls 4.8% in 3 days: India Cements, UltraTech, Ambuja, others tumble over 5%; near-term pressure ahead?",
+   "url": "https://upstox.com/news/market-news/stocks/nifty-cement-falls-4-8-in-3-days-india-cements-ultra-tech-ambuja-others-tumble-over-5-near-term-pressure-ahead/article-204410/",
+   "source": "Upstox",
    "coverage": 4,
    "also": [
     {
-     "source": "SCC Online",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVVk1RFhvM1JDMUNmU2J2MkJtWmxjbVctVl9zUlJ0bDBmZm84YWQ0NDRaZ2hpb3NjV3VIRDZkRjYweThPX0RqZ01TRVk0T29fOTZocXlldzhid0hXR1RRYjFYRThoZ1FNSTdhUV9PSUM3Z2pfSE45dl8wbDhzTGU1Z2lSQlBqaVY2Nng3MktIaGg0OG1HWEFyUXc1eUotYmRSSHl2TQ?oc=5"
+     "source": "Business Upturn",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTE4yTWx4MW05MVViXzlGbGo3TlZGOC1sQUV1ZFlpUkp1Q0FmcEo4NlRrSnhjRWZLSFdMc1MtTFdVWWF4SU9KWVJVd0VRbkh0NGlCSWUyaGRRaVpEZmhaTVhFUW41WVBKLWhfNFFValBod2FmRHdiN3JYb0JuZXBwU3g2c3NLXzk3V3EtVVJSTWJtcnF2cmMtUkIwMDhleWVyb05uUi1TQVV5Tm96MTZKNThGbU95RzJDM1k5YlNBcw?oc=5"
     },
     {
-     "source": "Bar and Bench",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcF9xY3pvU3RKZVNwSF9UbmlvYkRweU5uWktJYUJKeFAySXJndW1iVTFPVnFDVlI4ZGVCNGRDa0xJOTA0b0UyU2ZkTkp0T1UtQy14QWZnS1BYV0RxTzR2YjRkMFlsTDUtbFRvOGdUckFBbExrNVNDRHdjQVByTXlpSmZ5QmFBM2Jvdy10eUF0N0x5MV9XSWRBOE1PNmhNbG1HRFkyVkhULXl6X1k1cERkRWlSdlpNZEdsV2phSjRVS3FLZGtwZ0HSAdMBQVVfeXFMT0wyUDFNRDlXaFFvdkpmTUpMWUVuT004SVQ5WGhqcTFHYUdNOURQV3lZX1R3Q1pYa09qUmhNclFQV3FRU0RlaU1TTnJVblc2OFVyUFVlTlNxNXgyVmozV3dYWjNfMXZEdmlNX1c2RHVCOTJYXzU0dUpGNTlMRXQ2ODc1Y2stSzN2NHZJWHRMaFAyWTcwNk15Y1BsMEZ0UTJiXzAxZnBUVDgwbkhIaWs1X3hWamtJR2Zya052RWRZYTJwNjE1dF9JT2doejVoUVd4VWdxNA?oc=5"
+     "source": "Univest",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVENGeFYzVmlsV2FrZnVrRE5mQUpnY3lNYTVKX1IwcVZLaTItenRURHd3Tm9CcHJnLXNPaVFhUldHdGIxUFMxQUZmTnlmeTFDRmVHM0R0ZjdhQjI4VjdhLU5MeFE0c0FyNi1MRE9uMXFJaXNpT3dUek5sbXB4azY3TGZCdw?oc=5"
     },
     {
-     "source": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNNkI0VnB3TEtsV19iSnpQX3JibW03S2tzWlFkT29Ba0xqczU5ZkxtbDFoaGFUSHQ0SFJobmxvOVY1WE9RMVBzZTI2QkxjQjZVckpVbWNWMHNNRjF0Tk9QY05YYXFFUFE0endneEtINXdHYXdEeW9EaGUyN2ZUeVBEenY3dE9JNGQyeC1YVVQxRFM1NFRSX1Zmek5HQzlLSHcwc3RCMWJLdTVPV1FhV2dpZHh1WVBNeGx6MWV1bURPRXNnWWRiYnQtbV9uUmo2LW5nZ25hdkRqV05WQS11MFBqTkJqNDZld3lQQ20yTlBfUG4xUmhaU0hIcWgtQ25KMHc4TmlkclNNazF1MnZqdE5HWlhpNzBzVF9ib2d0UGxUSkxxMFpZWS1ycWZLRnp1alpDc2l3Y3lxdHN0NTJ2aHFWd3RRVFRiRjZQZHo2ag?oc=5"
+     "source": "Dailyhunt",
+     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOb3VBQ19zM2hESHJpOVhuSTNwdlRSa0d3SjIzY20zbGZCbk96TW9KdHo2S0NMbXV0czgtZk83ZnVaVGRHMlJxa3hOazVMeEJEZWFqT3FuSkp2UFhtSWFuaWlEX0hpTlRVUm5ZbFdadE82ZWp6dVVtWTYyUS11eWgzN2dpSkg4bDdVeGNxQjZLbnhZeWNncDhITTNDZnA5ZHBWV0o2TGZTdzdGMDZQSFRRSXpyUGJVY1NxOWRRcVIwR2U2VFM5UGhUbEhhUTdyQ0NnQTBMZzlGaDVsUjBwTHczWFIwQUFwNlNhaUI0MUNOaURIMnZkUTZBN01NRmszTXk3UVBiZGx5eUJfRl9ueEtnNWp4bWpDQQ?oc=5"
     }
    ]
   },
   {
-   "id": "298315fe3561",
+   "id": "3f579b18eef0",
+   "company": "apsez",
+   "what": "E To E Transportation Infrastructure Secures ₹52.85 Crore Order from Adani Group’s Dhamra Port",
+   "why": "",
+   "evidence": "other",
+   "watch": "",
+   "brief": null,
+   "title": "E To E Transportation Infrastructure Secures ₹52.85 Crore Order from Adani Group’s Dhamra Port",
+   "url": "https://smallcapspotlight.in/news/e-to-e-transportation-infrastructure-secures-%E2%82%B952-85-crore-order-from-adani-groups-dhamra-port/",
+   "source": "https://smallcapspotlight.in/",
+   "coverage": 3,
+   "also": [
+    {
+     "source": "Rediff MoneyWiz",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUDllU2puUTlLNWFheVA3NWhXRG5Bd0c2bmlJQUVkZTZUZlZQaXJGYVExR215eGREWVJmUVZvbUU0cXlvTUpqWUw2M3ZOMU1WU2hsbmpuRkprM3ZKdUJwaEtzdjhYXy0zUjR1WGxXdGN1MlgxZno0dHo1dEtYbVI1b0VObXZMRzNFRlJWWExQUE5ub3gxeW9Fc1RCeFotUzdydlpfQ2tNSVh5SGJuMUJFQdIBtgFBVV95cUxOSXNvRWVQNmt6QXpVdnlrMDJVaHpZS3c5NTJ0dDJPOS14bnV2RUZEWGFiR01OYXFlOFdZZXNTcmxsRDcwZEt3Mm9FV3VFc1FTdnZ0Q0VWTUhXR1lmSGprMVNFY0lQTGdXTXhheHlSMnFzRXpVSXhYZEw5SWZxd2ZzS0FfT3RXa1NTQXcybDJ3TlpPbldWRVI5NWFXSXZ5V3h3ZXNUTmktaHBTNk5xbE5kQS1vR1VCQQ?oc=5"
+    },
+    {
+     "source": "Urban Acres",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9aVTFSNjdXcU5yeVVXRVVWTERKVno1TVhxYW5VRUNhdm9xNnRyWno1VlBBSGMtNk1XUXdrU0J1RHdPcFA5ZGtmdWVLU0VJQTlTcHc5NGtmeVIzZDdyNFRKMUJHY3J0TW9VRVdLeEZ5bFhDeVp4M2lLdEt3?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "a1b9e26d2663",
    "company": "group",
-   "what": "The deliveries will be made on a month-wise basis in line with the project schedule and are scheduled to be completed by December 31, 2027. The orders are on a delivered-at-site basis.",
+   "what": "Jindal vs Adani: two bets on how to store India’s sunshine",
    "why": "",
    "evidence": "independent",
    "watch": "",
-   "brief": {
-    "views": [
-     "The Financial Express reports: The aggregate value of the orders is Rs 488.18 crore, including GST, and Rs 413.71 crore, excluding GST, according to the filing."
-    ],
-    "extractive": true
-   },
-   "title": "Diamond Power Infrastructure bags fresh ₹488 crore orders for Adani's Bhadla-Fatehpur HVDC project",
-   "url": "https://www.cnbctv18.com/market/stocks/diamond-power-infrastructure-share-price-bags-fresh-rs-488-crore-orders-for-adanis-bhadla-fatehpur-hvdc-project-20041446.htm",
-   "source": "CNBCTV18",
-   "coverage": 6,
-   "also": [
-    {
-     "source": "Powerline Magazine",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUnAyTkNYOGF5czExalNzU1JfVWhaX2xEc25aaW5SSXhnckczQzc1TmgtM0FUcm80Yy1DMmEtV2JVd0ZacmF2OHAzS2RwUEFCbVVLbVJFMFRxNFZfb0wwN0dfbU5KWkVSR3l5cHNHM0g1MVJVOGNSOUJLSkctbzlMMlJ3SXVGUGt1UDQ0Vm9RNENpMUp2Q1NvTVUtbm52OTA3bTFac2lTM2pnbFVabDg1TVhZc0E?oc=5"
-    },
-    {
-     "source": "CNBC TV18",
-     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOQkV3RUJ2U1F4eExtY0lTc3oxRk9xMWJjTmNuVFNmTGRmSlZKbWNkenF5QWxEM0Q0SU0yT0FrTHA0SjVrS3pnbWRZQURnM2FqZ2FKVjg5SjdYQ09PcFlmRkRiNnNhYXpzdHhwdzJiWVloNkE4eGJLSE1BZS1uTWwyb25kMjZPZjFmVGVUWTRDakdvTTFiYjJNNnVyMm1nalEzdWtoVGFMWDRLMTUxbmFTWWxpSUR5c1lfVE5BakdrbXZicFdzMzJQRHdrdTdQczlQYUpRQ215cjh4eUNLamtXY3NBRzVEWlR6ajhUbEZWM2Jrb1hwcmRuSHlPONIB-wFBVV95cUxOQkV3RUJ2U1F4eExtY0lTc3oxRk9xMWJjTmNuVFNmTGRmSlZKbWNkenF5QWxEM0Q0SU0yT0FrTHA0SjVrS3pnbWRZQURnM2FqZ2FKVjg5SjdYQ09PcFlmRkRiNnNhYXpzdHhwdzJiWVloNkE4eGJLSE1BZS1uTWwyb25kMjZPZjFmVGVUWTRDakdvTTFiYjJNNnVyMm1nalEzdWtoVGFMWDRLMTUxbmFTWWxpSUR5c1lfVE5BakdrbXZicFdzMzJQRHdrdTdQczlQYUpRQ215cjh4eUNLamtXY3NBRzVEWlR6ajhUbEZWM2Jrb1hwcmRuSHlPOA?oc=5"
-    },
-    {
-     "source": "Construction World",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSUNQTXZzSGtnMEZSOHZ6T0Jla1dOUnVPYWFxSktZbVpmSGVIYWJ5TUNKYlc2b3ZJVGJkTTNTQ2VPajRHbnlicWVYZ3c2NTMxcnlxUTVWTUZ0TmJsOU5NdlB0VUNsa2ktbHo5S3pxQ3JQSFpvSFp2OUFZTUpwUWs2c2xOdHlYOEtvakV3M2NqQ0wtVHJiNnV0a09oWGZLS3oyQ0M5aUp4aXY1eHB3eTRIVWpLX3VDN1Z6Q0ljMlo5YTZBSGw3Q0RGMjNjWS1UbWstYVd2aHM0WENvcFJEVUdENC1n?oc=5"
-    }
-   ]
+   "brief": null,
+   "title": "Jindal vs Adani: two bets on how to store India’s sunshine",
+   "url": "https://the-ken.com/story/jindal-vs-adani-two-bets-on-how-to-store-indias-sunshine/",
+   "source": "The Ken",
+   "coverage": 1,
+   "also": []
+  },
+  {
+   "id": "2ab24c76e18c",
+   "company": "ael",
+   "what": "Stock Picks Today: Bank of Baroda, BPCL, NHPC, Adani Enterprises, And More On Brokerages' Radar",
+   "why": "",
+   "evidence": "affiliated",
+   "watch": "",
+   "brief": null,
+   "title": "Stock Picks Today: Bank of Baroda, BPCL, NHPC, Adani Enterprises, And More On Brokerages' Radar",
+   "url": "https://www.ndtvprofit.com/markets/stock-picks-today-bank-of-baroda-bpcl-nhpc-adani-enterprises-jio-platforms-reliance-industries-bse-mcx-and-more-on-brokerages-radar-12414966",
+   "source": "NDTV Profit",
+   "coverage": 1,
+   "also": []
   }
  ],
  "concept": null,
  "question": null,
- "script": "Good morning, Aashish. Here is your Adani briefing for Thursday, 26 November. The AI summary was unavailable today, so these are the top headlines. Story 1, Adani Group. 10th Adani Ahmedabad Marathon Brings Together Leading Brands Across Multiple Categories. Source: SportsMint Media. Story 2, Adani Enterprises. Adani Enterprises, Adani Power planning public bond sale to raise ₹2,000 cr. Source: Business Standard. Story 3, Ambuja / ACC / Orient. India: Calix advances carbon capture demonstration project with Ambuja Cements at Sanghi plant. Source: BigMint. Story 4, Adani Group. India: Adani signs 3-year copper supply deal with Attero. Source: BigMint. Story 5, Adani Group. 'Read more books, learn from them': Gautam Adani appeals to Indians at Mumbai Book Festival 2026. Source: Deccan Herald. Story 6, Adani Power. Adani's Godda unit to stay shut for 25-day overhaul, halving supply to Bangladesh. Source: The Business Standard. Story 7, Adani Ports & SEZ. Cyril Amarchand Mangaldas advises Adani Ports on proposed Evos acquisition. Source: ETLegalWorld. Story 8, Adani Group. Diamond Power Infrastructure bags fresh ₹488 crore orders for Adani's Bhadla-Fatehpur HVDC project. Source: CNBCTV18. Open the app to read the full stories. That's all for today.",
+ "script": "Good morning, Aashish. Here is your Adani briefing for Friday, 04 December. The AI summary was unavailable today, so these are the top headlines. Story 1, Adani Enterprises. Karnataka High Court Quashes Fresh FIR Against Adani Enterprises in 16-Year-Old Belekeri Iron Ore Case. Source: Court Book. Story 2, Adani Group. Actor Sayaji Shinde leads Pune rally against Adani-led power storage project in Sahyadri region. Source: The Hindu. Story 3, Adani Group. Diamond Power bags ₹2,314 crore MoU from Adani Energy; order book rises to ₹7,564 crore. Source: The Financial Express. Story 4, Adani Ports & SEZ. Adani Ports shares gain 2.5% as November cargo volumes rise 22% YoY. Source: Moneycontrol.com. Story 5, Ambuja / ACC / Orient. NIFTY Cement falls 4.8% in 3 days: India Cements, UltraTech, Ambuja, others tumble over 5%; near-term pressure ahead?. Source: Upstox. Story 6, Adani Ports & SEZ. E To E Transportation Infrastructure Secures ₹52.85 Crore Order from Adani Group’s Dhamra Port. Source: https://smallcapspotlight.in/. Story 7, Adani Group. Jindal vs Adani: two bets on how to store India’s sunshine. Source: The Ken. Story 8, Adani Enterprises. Stock Picks Today: Bank of Baroda, BPCL, NHPC, Adani Enterprises, And More On Brokerages' Radar. Source: NDTV Profit. Open the app to read the full stories. That's all for today.",
  "_model": "fallback",
- "date": "2026-11-26",
- "generated": "2026-11-26T19:39:12.592081+05:30",
+ "date": "2026-12-04",
+ "generated": "2026-12-04T08:36:00.227430+05:30",
  "counts": {
-  "fresh": 56,
-  "archive": 137
+  "fresh": 33,
+  "archive": 337
  }
 }
