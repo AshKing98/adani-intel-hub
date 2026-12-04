@@ -1,11 +1,18 @@
 [
  {
   "date": "2026-12-04",
+  "kind": "weekly",
+  "title": "Week in review",
+  "file": "audio/weekly/2026-12-04.mp3",
+  "secs": 466
+ },
+ {
+  "date": "2026-12-04",
   "kind": "daily",
-  "title": "Top Adani headlines",
+  "title": "Supreme Court clears Dharavi project as Adani plans major Gujarat port expansion",
   "file": "audio/daily/2026-12-04.mp3",
-  "words": 211,
-  "secs": 133
+  "words": 528,
+  "secs": 267
  },
  {
   "date": "2026-12-03",
