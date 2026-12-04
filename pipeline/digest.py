@@ -296,20 +296,33 @@ def build(items: list, focus: list) -> dict:
                 "stories": [], "concept": None, "question": None,
                 "script": "Good morning. It's a quiet day, with no new Adani stories in the last two days.",
                 "_model": "none", "date": today.date().isoformat()}
-    out = None
+    out, why = None, ""
     if GEMINI_KEY:
-        slim = [{"id": i["id"], "title": i["title"], "source": i["source"], "tier": i["tier"],
-                 "companies": i["companies"], "date": i["date"][:10], "outlets": i.get("coverage", 1),
-                 "text": _story_text(i, n)} for n, i in enumerate(ranked)]
-        try:
-            out = _gemini(PROMPT.format(today=today.strftime("%d %B %Y"),
-                                        spoken_date=today.strftime("%A, %d %B"),
-                                        name=f", {LISTENER_NAME}" if LISTENER_NAME else "",
-                                        items=json.dumps(slim, ensure_ascii=False)))
-            out = _validate(out, {i["id"] for i in ranked})
-        except Exception as e:
-            print("[digest]", str(e).replace(GEMINI_KEY, "***")[:200], "-> fallback")
+        # Try the full request first; if Gemini refuses or is busy, retry once with a much smaller request
+        # (fewer stories, shorter text). Big requests are the first thing a busy model rejects.
+        for label, count, cap in (("full", 20, 2000), ("compact", 12, 450)):
+            slim = [{"id": i["id"], "title": i["title"], "source": i["source"], "tier": i["tier"],
+                     "companies": i["companies"], "date": i["date"][:10], "outlets": i.get("coverage", 1),
+                     "text": _story_text(i, n)[:cap]} for n, i in enumerate(ranked[:count])]
+            try:
+                out = _gemini(PROMPT.format(today=today.strftime("%d %B %Y"),
+                                            spoken_date=today.strftime("%A, %d %B"),
+                                            name=f", {LISTENER_NAME}" if LISTENER_NAME else "",
+                                            items=json.dumps(slim, ensure_ascii=False)))
+                out = _validate(out, {i["id"] for i in ranked})
+                if out:
+                    print(f"[digest] {label} request worked ({len(json.dumps(slim))} chars sent)")
+                    break
+                why = "the AI reply failed the safety/format check"
+                print(f"[digest] {label}: reply rejected by validation -> trying smaller request")
+            except Exception as e:
+                why = "the AI service was busy or refused the request"
+                print(f"[digest] {label}:", str(e).replace(GEMINI_KEY, "***")[:300])
+    else:
+        why = "no Gemini key is set"
     out = out or _fallback(ranked, today, len(items))
+    if out.get("_model") == "fallback":
+        out["_why"] = why
     out["date"] = today.date().isoformat()
     print(f"[digest] {len(out['stories'])} stories via {out['_model']}")
     return out
