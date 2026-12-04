@@ -118,7 +118,7 @@ def _gemini(prompt: str) -> dict:
     """Call Gemini with a hard time budget. Candidates = your override, models your key can actually use, then defaults.
     Every attempt is recorded so the log shows exactly what happened with each model."""
     # Hard cap per call: a busy Gemini must never hold the daily build for long (the weekly episode calls this too).
-    deadline = time.monotonic() + 240
+    deadline = time.monotonic() + 200
     candidates, seen = [], set()
     for m in [m for m in GEMINI_MODELS[:1] if os.environ.get("GEMINI_MODEL")] + _discover_models()[:4] + GEMINI_MODELS:
         if m and m not in seen:
@@ -138,7 +138,7 @@ def _gemini(prompt: str) -> dict:
             if left <= 5:
                 trail.append("time budget used up")
                 raise RuntimeError("Gemini unavailable (" + "; ".join(trail) + ")")
-            req_timeout = (min(10, left), min(120, left))
+            req_timeout = (min(10, left), min(70, left))
             cfg = {"responseMimeType": "application/json", "temperature": 0.4, "maxOutputTokens": 8192}
             if fast:
                 cfg["thinkingConfig"] = {"thinkingBudget": 0}
@@ -300,7 +300,7 @@ def build(items: list, focus: list) -> dict:
     if GEMINI_KEY:
         # Try the full request first; if Gemini refuses or is busy, retry once with a much smaller request
         # (fewer stories, shorter text). Big requests are the first thing a busy model rejects.
-        for label, count, cap in (("full", 20, 2000), ("compact", 12, 450)):
+        for label, count, cap in (("full", 10, 1200), ("compact", 6, 400)):
             slim = [{"id": i["id"], "title": i["title"], "source": i["source"], "tier": i["tier"],
                      "companies": i["companies"], "date": i["date"][:10], "outlets": i.get("coverage", 1),
                      "text": _story_text(i, n)[:cap]} for n, i in enumerate(ranked[:count])]
