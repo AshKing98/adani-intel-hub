@@ -1,5 +1,382 @@
 [
  {
+  "date": "2026-12-05",
+  "headline": "Supreme Court backs Dharavi revamp as Adani advances port expansion and bond issuance",
+  "summary": "The Supreme Court dismissed Seclink Technologies' challenge against Adani's Dharavi redevelopment project, providing critical legal clearance for the flagship urban initiative. Simultaneously, Adani Ports secured NCLT approval for Karanja Terminal and outlined long-term Gujarat maritime investment plans, while Adani Enterprises launched a ₹1,000 crore NCD issue.",
+  "stories": [
+   {
+    "id": "a78e9a5e6bd6",
+    "company": "legal",
+    "what": "The Supreme Court dismissed a petition by UAE-based Seclink Technologies Corporation challenging the Maharashtra government's decision to award the Dharavi slum redevelopment project to Adani Properties Pvt Ltd. The decision was pronounced by a bench comprising Justices MM Sundresh and PB Varale.",
+    "why": "This clears the highest legal hurdle for one of the conglomerate's most high-profile and ambitious urban infrastructure and real estate initiatives in Mumbai.",
+    "brief": {
+     "happened": "On Friday, December 4, 2026, the Supreme Court of India rejected a plea by UAE-based Seclink Technologies Corporation challenging the Maharashtra government's award of the Dharavi redevelopment project to Adani Properties Pvt Ltd. The verdict was delivered by a bench consisting of Justices MM Sundresh and PB Varale. This order removes an obstacle for the redevelopment of Dharavi, one of Asia's largest slums located adjacent to Mumbai's international airport, confirming Adani's winning bid for the urban revamp.",
+     "background": "The Supreme Court had earlier refused to halt the project on March 7, 2025, but sought responses from Adani Properties and the Maharashtra government on Seclink's challenge against a December 20, 2024 Bombay High Court verdict.",
+     "next": "Implementation of the slum redevelopment plan can proceed without legal restraint from Seclink's petition.",
+     "numbers": [
+      "Project site measures approximately three-quarters the size of New York's Central Park",
+      "Judgment pronounced on December 4, 2026 by a two-judge Supreme Court bench"
+     ],
+     "views": [
+      "Telegraph India reports the Supreme Court dismissed the plea by UAE-based Seclink Technologies",
+      "Deccan Herald reports the ruling provides a boost to Gautam Adani's most ambitious domestic real estate project"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Ground-level execution timelines and rehabilitation steps across Dharavi.",
+    "terms": [
+     "redevelopment",
+     "petition"
+    ],
+    "title": "Adani gets Supreme Court relief in Dharavi redevelopment project, UAE-based Seclink’s plea dismissed",
+    "url": "https://www.newindianexpress.com/india/2026/Dec/04/supreme-court-junks-seclinks-plea-clears-way-for-adanis-dharavi-redevelopment",
+    "source": "Telegraph India",
+    "coverage": 15,
+    "also": [
+     {
+      "source": "The New Indian Express",
+      "url": "https://www.newindianexpress.com/india/2026/Dec/04/supreme-court-junks-seclinks-plea-clears-way-for-adanis-dharavi-redevelopment"
+     },
+     {
+      "source": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQdDFNZGl1NFZLbTRtYXB0dEs4WjF0TGgwdEw4WnFQb2JmWmRZbHZNR3NFYzFBa0hxRERYZjJ6NzlzVFVJRTYwSkJzcWhRQ1A5VFQ2aDlfbzZxbnlub202YzR1dDNJQkhHbXRjTHlUei1ySVdJZXJYZXlVWTlITno0Yk9FQlhGcU5uVTA1YnBvZUFHMmRHYmhLUHZyUDlJT2JVQWJxMlM3UW5vUmtiaGpzYlZWUE9VN01rV0dHd2pNSDhINkU1VHR2bWZFLVF2eWVfeExQUWxPQXVQRkNYOUp1U3RudlRHd2VBcGlKazdYeUI3emZtZ2FpS2MwSjV3OERiNVgwX1BGUXd2OFhuYVU1X1AtRXDSAZoCQVVfeXFMUEYxM0ZVUVcwTlpGMzEtZ3FwYjhnbWJoZnFMVjNJT0lXNUxOeWhKYTdiMGM0Yi1PU05kVlFMSnVCcDhhOUFYdWdQMGhtVExMQ2hucV9CRUlvQWFtZE8wNFFadUtndkNvcC1sTkpGWlJMOGFOYmJ2UjZRUDRBdlhSazZ4NHh6eGVGaXJnWk9jRUxkODhJMlNabkp6MUFjeE9QNVU0VEJYYlBCSmEzQ3ZEV3pKMjZ5WlNjZlA4M09vM1dEYjM1WDVCb2t4NkRfVVd4R3VvT1NzQ2xMcmNtd3diamZKWm9IdEp2a0tTSTNPeG1aalhubmw3bEV6LTVKMzJqZHFFelBaN0xFUER3dnV4aF9Zcl9URDV5dUhB?oc=5"
+     },
+     {
+      "source": "Livemint",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYnZjSnBkeFVpb0dpaFNXMndXRm5tcnhxODh0NVh2RGNlYUFYZ2swcXBHQ3VTUXFpZFhmMDV1ajEyOG9oSlNYTU9Sc1ZBTXRQaVpNUDNNanYwb2NXNl9rQVRJa29mdGJpLUplN05vTVNQb21UU0l1TTd2RXRYTU5tMEtaQUtycEdCdkR2aFliOUZtVFRzUjctNVcwWFlPM3ZmOWlYd0F1RlNJNXZBUlNZOHFKVEs1SjBfbDFBcjc2VE0weVhEMnlRN0tyYUg2SEFweGIyT2dTM2RDYmp0SFNveEg5YkrSAeoBQVVfeXFMT1RKSmRGeU5DVk1wQ1pob1dGZEVOak5PRjJobnF4Y19yM3pOMUt1TVY2VkZVcVZXZDVhbWRENFQ3V1N0bjlveFl1aU5CZVJFc3FrSWxtbUs2X1BKWjNZdThyT3VqOGc1RVQ3czlhTVZ1X2M0SHp4d3VNZkg0eFA0dUgzb3RiRnJHUmp4MG1uSjM2Y0Y2THl5STA2N1hNNWM0ODVtU3VQUHBiRUhvYTZFRUFfUjAzZDdlblJhOHNwMUlzV3pVMGFNM255MThHOU12Z2Z0VEVhNGVXX0JnS0V4aVRZejJkZkpfQ0Fn?oc=5"
+     },
+     {
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcDhhdy1fUlNvLU41RzdrQU5COEM4bWxSVU1nTnNPbzU3aUdURU0zZGl2eVlqbWpXc2pJR2VxVm50VW80S3hpeVdCdkd4SmpzNkMtQTZjb3JEbll1VFVaRTlBdDdhZ2dVMlV1cWlOYUZOamt6bzk5aWhDbW9xVTdUdFROcmlvempqLVFmTjE3a1JERUlsMk43ZnBWcE1OV0IzNDZSTi12NFJGVzlRcmdINUFhOA?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "d75a8af3ec33",
+    "company": "apsez",
+    "what": "Adani Ports and Special Economic Zone Limited (APSEZ) secured approval from the National Company Law Tribunal (NCLT), Mumbai Bench, for its resolution plan to acquire Karanja Terminal & Logistics Private Limited (KTLPL).",
+    "why": "The acquisition reinforces APSEZ's port network along the western coast through the Insolvency and Bankruptcy Code framework.",
+    "brief": {
+     "happened": "APSEZ announced via a SEBI regulatory filing that the NCLT Mumbai Bench approved its corporate insolvency resolution plan for Karanja Terminal & Logistics Private Limited on December 4, 2026. The resolution plan had previously received the backing of KTLPL's Committee of Creditors before being submitted under the Insolvency and Bankruptcy Code, 2016. The NCLT order renders the plan legally binding across all corporate stakeholders, including employees, creditors, guarantors, and the corporate debtor.",
+     "background": "KTLPL underwent insolvency proceedings where APSEZ submitted a bid as a resolution applicant to acquire the logistics and terminal firm.",
+     "next": "APSEZ will proceed with the operational takeover and integration of Karanja Terminal.",
+     "numbers": [
+      "NCLT order issued on December 4, 2026"
+     ],
+     "views": [
+      "Company disclosure pursuant to Regulation 30 notes the NCLT Mumbai Bench approved the plan",
+      "Economic Times reports the order makes the acquisition binding on all creditors and stakeholders"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Completion of financial closing and operational takeover of KTLPL.",
+    "terms": [
+     "NCLT",
+     "IBC",
+     "Resolution Applicant"
+    ],
+    "title": "Adani Ports gets NCLT nod for Karanja Terminal resolution plan",
+    "url": "https://businessupturn.com/business/nclt-approves-adani-ports-resolution-plan-for-karanja-terminal-logistics/",
+    "source": "The Economic Times",
+    "coverage": 5,
+    "also": [
+     {
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRTlPQjVOeUlTcWdZcThlWS1FbU1EN0x0WmcxUmRJZi1rSEZja0NCWVdjcmZfTDh5dE82dC1PdWdnVnl1R2wtb2xQS3VPNW1YRnp2ajBIVDhhY0tpY3J5TzJNLUx5cUkwaW1ESlZMSFc3d3AzQndiS0h5SVhzSzgwa3J4V0hpUS1CV0dvMzgzVXFNQV9lZUxVSkFFdXFXVnhuNExOZzJWZ1VNRnAyZTF1dTUwNk5kMGx4Q2l4MzhoRHNjc2ZPRWZGTFdVcklzVjAyYzdoSzZ2TWNQYzRqOGlveUVCM0Q2LWdEMTU4a0M2cHBmX3E3MVY0?oc=5"
+     },
+     {
+      "source": "Business Upturn",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYzJldVZpVDlwQkU2UDl3eU9HSHU3VkhJQmhWSER3YUYtOVZWV1o5MzRFUExRS0JBUWdwYUd6X2hIdmpBV0JYOHBEenY3YlFXeXdPZEVPYWtnWW4tYk5JVU16ek45dWVfQ1FHU2ozZUN1Q1RfaUNzOEhVNmFNeFhsZEVia2gwQThTZVF2OXZCMGhkLWw5RGdnTjg5b00ycFE5WGFwZklib3A4S0xHLVE?oc=5"
+     },
+     {
+      "source": "Urban Acres",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9la3NLdER6RXpHbFBpZ0o5M1RiRG9xWFFyTGZ6b2ExT0ROT0IxMjVNMjU2SXdMRFJtYmtVR01MdGRSNnlSanlSUXhSX3BtcFBMU01UVlg4UDNzMlNFcHctYXpHT2swNWNVNjBBNGxuMUp0RElBdHpvQ3Rn?oc=5"
+     },
+     {
+      "source": "TipRanks",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ05SaV96dHNEMFNPV3RrRjlmbDU2RnM5cEM0Q2Q1VUU1eU9FT2tHNmJVLXcxUm5VSGRYRTRrSW1DdUMxWW1maERONnNQQlpvbnlvWE5UQXFiUE1TZ0NHRk1EVjY5RER0VjJUTXQ0MnhwdERlbGpBSFdraWw0RkxkdXdzVGtjZDBNalhLSVRuQVhrV1dacTBtM0VPRDZrb0pmU1BHU2NhWQ?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "d5bd7357ce9f",
+    "company": "ael",
+    "what": "Adani Enterprises announced a public issuance of non-convertible debentures (NCDs) aiming to raise ₹1,000 crore, opening for subscription on December 9, 2026.",
+    "why": "The issue diversifies the flagship company's debt capital sources by tapping retail and institutional fixed-income investors directly.",
+    "brief": {
+     "happened": "Adani Enterprises Limited is launching a ₹1,000 crore NCD issue opening on December 9 and closing on December 22, 2026. The NCDs carry a face value of ₹1,000 each, with a minimum investment requirement of ₹10,000 (10 debentures). The company is offering six investment series with three-year and five-year tenures, providing quarterly, annual, and cumulative payout choices. Effective annual yields range from 8.99% to 9.25%, with 36-month coupon rates at 8.72% quarterly and 9% annually.",
+     "background": "Adani Enterprises routinely accesses public and private debt markets to finance its broad incubation pipeline across airport, infrastructure, and utility assets.",
+     "next": "Subscription opens on December 9, 2026.",
+     "numbers": [
+      "₹1,000 crore total issue size",
+      "Face value of ₹1,000 per NCD with a ₹10,000 minimum subscription",
+      "Tenures across 3 years (36 months) and 5 years",
+      "Effective annual yields between 8.99% and 9.25%",
+      "Cumulative 36-month option redeems at ₹1,295.35 per NCD"
+     ],
+     "views": [
+      "CNBCTV18 reports subscription runs from December 9 to December 22, 2026"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Subscription uptake across retail and non-institutional tranches by December 22.",
+    "terms": [
+     "NCD",
+     "coupon rate",
+     "yield"
+    ],
+    "title": "Adani Enterprises to launch ₹1,000 crore NCD issue, subscription opens on December 9",
+    "url": "https://www.cnbctv18.com/market/stocks/adani-enterprises-share-price-to-launch-rs-1000-crore-ncd-issue-subscription-opens-on-december-9-20048597.htm",
+    "source": "CNBCTV18",
+    "coverage": 6,
+    "also": [
+     {
+      "source": "CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSmJqcGFkWVBnZ1hhNjhjX01RMEFqNGh5SWtRckFhM3JUa2Q4OWk1TWZaamxDdEhHUnBsa0EtTnV5T2NBN3pSSm52b2dydHBYSFJWbENJODk2bWpwaElMcV9sbjdobC1UcjBsTkRtMWFWQWZ0YmdGNWstaDAwQmt5Qk1YOG5iUy1zMEdxbGxuYVNheGlCR3RVQXBaOFkxWlpMSWowNU0wdEdra1BxU2lkaGRkRUc3WUxxYVdEV2ZKR1hGRjA4eFFnaFp0RGE1YlJ0V0JuVUJUUC1tOF9GQXBCYUpn?oc=5"
+     },
+     {
+      "source": "PSU Connect",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYjRHclQzSWVtNi1pdHpFN3RCNFAyZGg4NzBRX1hnOEJiSjMzZ2dsZl9tWi1HR1lZUzA1MFppRU5kenp2LWp6TW1GVHB1YmlMM2YxYkRjSTJEbHdlZ1BaeWdhbzVGT3VOckYyb0xlWW9tUkQzTzhteE1Id2hYNlIyUGk5Qkh5QjNrS0ExMmp6UHRKckxaa1M1QV9JSjZGTTk0cTdYV2RqWWl0TXdiaFZVSmJ4RXp6el9UOENzMnBkVERFNmk1?oc=5"
+     },
+     {
+      "source": "Kotak Neo",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeXQ2cWFEb3dXUy15LWVfa0R6aTJpMFFVZjBXLXhJWWFYQk41dzdKNlVOQ0E1Wlh5cVB0UXVwNWszeW5UeVBkUTcwUmxGaXItYUxWTkFKSy1vaW1OVXJGR3pWYllGMnVrUjRUUUdXT0FHakJDQkY1T0ZzcnJ1OGxWbnlZQjJSTm5IQS1GOVEtdDRKYkZ3dlRWUnFRejE?oc=5"
+     },
+     {
+      "source": "AD HOC NEWS",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOERxamlIalU4MFlrMTlZNkJKbVl1cWZMZnlkN3RhRWJ5SnJDRXFjRG8tXzM1NVlsc0ZBU3VwSkdYTGlGWmN1Z2NyeGtVLXNDcEpwX2MzWEZkUENBZmpkcVNzUkJYRC13MzdQdHBzNXdyNndnLVhGZkx2WTJ5N3J3Y3E0VTRoMHh4NElyZTJzNVpnaGNtVUg2U1hoVmI5T1VsS0luX0wwWmplQURzOE1SY1A0Y3gwNWxaLU9uQzh4NGJWSGQ1YVUtVW9VZ2ZKYUVz?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "1ff34e931c34",
+    "company": "apsez",
+    "what": "The Adani Group is planning a long-term investment of ₹2-3 lakh crore at Mundra port in Gujarat, including the potential development of a new port facility.",
+    "why": "This massive multi-decade commitment demonstrates the group's long-term reliance on core maritime infrastructure to anchor future cargo volume growth.",
+    "brief": {
+     "happened": "Media reports indicate that the Adani Group plans to invest between ₹2 lakh crore and ₹3 lakh crore in Mundra, Gujarat. The capital plan spans over two decades and covers both infrastructure expansion at the existing Mundra port and the development of a new port. The proposed capital outlay is targeted at cementing the group's maritime logistics footprint across India's western coastline.",
+     "background": "The group currently manages operational ports in Gujarat at Mundra, Hazira, and Dahej, establishing a prominent regional logistics hub.",
+     "next": "Formal detailed project proposals and regulatory concession approvals from port authorities.",
+     "numbers": [
+      "₹2 lakh crore to ₹3 lakh crore planned investment",
+      "Investment horizon spanning two decades"
+     ],
+     "views": [
+      "BW Businessworld reports the group aims to develop a new port and expand Mundra infrastructure"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Detailed phased capex schedules released by APSEZ management.",
+    "terms": [
+     "capex",
+     "maritime infrastructure"
+    ],
+    "title": "Adani Eyes Rs 3 Lakh Crore Investment In New Gujarat Port",
+    "url": "https://www.businessworld.in/article/adani-eyes-rs-3-lakh-crore-investment-in-new-gujarat-port-636706",
+    "source": "BW Businessworld",
+    "coverage": 12,
+    "also": [
+     {
+      "source": "https://smallcapspotlight.in/",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONTMyalRqT1lRbE1BcXlWZDJmZ284RUxGcWw2ai1DNk9PUlBoaXEtZEdON3pMcENHZGg5azVRYmM5M2JWS0tqeThheWZ0c1F5RWJaWnVNYndOT3VwYjBaRHpGWE5vVlZ5UmpqWkgxcGFwWEFwTTItY2p2NF9zTE9MWVVuRDVSTkc3NXg2cW5fazVBSlJ2QWtUYk0wVm1RVlBHWk00dFFzVXRndm1TeUFQc1hfMWJ2UWNwSDFrTUNLRFE2NHdnUnJXWEFzLUNqZGFCeFE?oc=5"
+     },
+     {
+      "source": "Rediff MoneyWiz",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUDllU2puUTlLNWFheVA3NWhXRG5Bd0c2bmlJQUVkZTZUZlZQaXJGYVExR215eGREWVJmUVZvbUU0cXlvTUpqWUw2M3ZOMU1WU2hsbmpuRkprM3ZKdUJwaEtzdjhYXy0zUjR1WGxXdGN1MlgxZno0dHo1dEtYbVI1b0VObXZMRzNFRlJWWExQUE5ub3gxeW9Fc1RCeFotUzdydlpfQ2tNSVh5SGJuMUJFQdIBtgFBVV95cUxOSXNvRWVQNmt6QXpVdnlrMDJVaHpZS3c5NTJ0dDJPOS14bnV2RUZEWGFiR01OYXFlOFdZZXNTcmxsRDcwZEt3Mm9FV3VFc1FTdnZ0Q0VWTUhXR1lmSGprMVNFY0lQTGdXTXhheHlSMnFzRXpVSXhYZEw5SWZxd2ZzS0FfT3RXa1NTQXcybDJ3TlpPbldWRVI5NWFXSXZ5V3h3ZXNUTmktaHBTNk5xbE5kQS1vR1VCQQ?oc=5"
+     },
+     {
+      "source": "Urban Acres",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9aVTFSNjdXcU5yeVVXRVVWTERKVno1TVhxYW5VRUNhdm9xNnRyWno1VlBBSGMtNk1XUXdrU0J1RHdPcFA5ZGtmdWVLU0VJQTlTcHc5NGtmeVIzZDdyNFRKMUJHY3J0TW9VRVdLeEZ5bFhDeVp4M2lLdEt3?oc=5"
+     },
+     {
+      "source": "Maritime Gateway",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUkdoeE9jLVpHb2NsN2lCX0JoWW45QWVPeVpzeGJQVDBqSDE2MmRkM0o1TTR5TnNjaWtNY2FPQzAwQTVoTFRRV0VjQkRzQlRaeDZUS05ObW9SYXhlVnNobWZlcVpJeGsxemdoaGlfMHk3clVNMHlIMzJsUmFCa3E5clI3R29LNlJkYXRHZjZLNU94TjZoVmtlRmMtY3pPQVI4Y3JhZHBTSDZ0cnNnUTIxVw?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "3143f0cd52b3",
+    "company": "ael",
+    "what": "The Karnataka High Court quashed a fresh First Information Report (FIR) registered against Adani Enterprises concerning alleged illegal iron ore storage at Belekeri Port.",
+    "why": "The ruling provides legal finality on legacy allegations by strictly applying the doctrine of sameness to bar duplicate state agency investigations.",
+    "brief": {
+     "happened": "Justice M. Nagaprasanna of the Karnataka High Court quashed a fresh FIR filed by a Special Investigation Team (SIT) against Adani Enterprises Limited concerning a 16-year-old case involving alleged illegal iron ore storage at Belekeri Port. The court invoked the doctrine of sameness, ruling that the SIT could not reopen and reinvestigate matters that had already been subject to a comprehensive investigation by the Central Bureau of Investigation (CBI).",
+     "background": "The allegations trace back 16 years concerning iron ore logistics at Belekeri Port and were originally probed by the CBI before the state SIT initiated a separate FIR.",
+     "next": "State authorities must decide whether to challenge the High Court order before the Supreme Court.",
+     "numbers": [
+      "16-year-old case involving Belekeri Port"
+     ],
+     "views": [
+      "Karnataka High Court ruled a change in investigating agency cannot justify a fresh FIR on the same incident"
+     ]
+    },
+    "evidence": "regulator",
+    "watch": "Any state appeal against the High Court's quashing order.",
+    "terms": [
+     "doctrine of sameness",
+     "FIR"
+    ],
+    "title": "Karnataka High Court Quashes Fresh FIR Against Adani Enterprises in 16-Year-Old Belekeri Iron Ore Case",
+    "url": "https://courtbook.in/posts/karnataka-high-court-quashes-fresh-fir-against-adani-enterprises-in-16-year-old-belekeri-iron-ore-case",
+    "source": "Court Book",
+    "coverage": 26,
+    "also": [
+     {
+      "source": "Bar and Bench",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMzh0TXRQRGRLRWhjN2M1LUpjMWdBZnZBU19yVWZ0dlNzY2ZzdDlXTWRLVHB5Zy1UdWN5aDE4MUZOUEJ2VjdvZkV5bGlUNVRVdXJxcFFtYVdpSGlMWExra3ZURV9Zd292UmNBQzdxVmVFRVAySUdGaHV5T09ObnBONU95LUtFcjBGYU5OLU9vaklzNjhuSVpnUDZWUDgxU3VZLUxTTGZadVZNUnh2eUpqZTg3U1FqQdIBwwFBVV95cUxQQzZ6RGlSRmdhblBtTUNaSzkxaDNwcmJmTVdmVkt3YkROMVV5UGdqNDFHRFgzVE9CTlhmaHBqQTNndm0ycjBKZzlLaWtWMDFyaGhmZnhRcjJoeFNsejZ1djRuR3h2OUNyMUhxQTZTU083ZGh2N3BNcGFydXBQYWE1MS1xbXJhNEdDdkJvTnVvcE1kVnUwdjNFaWxmM2lBc2ZZY2RCd2xoMXdVOW1ya3RPbEZwbXczRllTdUZuNkZLZ2J3S0k?oc=5"
+     },
+     {
+      "source": "LawChakra",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUGlkWDJTdHQtUm1iY2RCYWRmY1ZjbXBjSnpGYlBjQ2xveUY2U0lrUEtHeU1vWlVpZTN2Y1h6SF9mUElaeUZKOXcyUm5oU042c2liMFBrenNKSmtlTFljMEExdGsyU0RNbDI3MGJjbVpfY192WWMyamR6ODFDejE1eGln?oc=5"
+     },
+     {
+      "source": "LiveLawBiz",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNc1A3eU5wQlZqYUYwemJTbUdmVnBjR25oNU9WWUk3bExDNGs4WVEyMUJqU2dwS1ZWVkcyOHNpRVQzRDFLbGp0VVkwU2NSNUxMU0FwRkhwOXhveXQ5dzlWX3hsbExvNEExbnRlQ3pkNVNmd2ZlRzU4Zkc3b2F6QnFjRzJqbjNyQVBtRUVqQldIYTMwRVZtVzg1dDlkWGd6RURtM1dMU0xnVTh6dzdabEN3cE9uRU15ZlVtbUhSbGUtZXdIZkZtck5nVVRNdDBuN0VDcFZXRUhTTVBkb0s5a0pZRERpdkkxLUFDOXg4ZG4zRnN6NzJlTW9MSDdiLVlObmdhcFB6NXFsTVRHZ9IBigJBVV95cUxNc1A3eU5wQlZqYUYwemJTbUdmVnBjR25oNU9WWUk3bExDNGs4WVEyMUJqU2dwS1ZWVkcyOHNpRVQzRDFLbGp0VVkwU2NSNUxMU0FwRkhwOXhveXQ5dzlWX3hsbExvNEExbnRlQ3pkNVNmd2ZlRzU4Zkc3b2F6QnFjRzJqbjNyQVBtRUVqQldIYTMwRVZtVzg1dDlkWGd6RURtM1dMU0xnVTh6dzdabEN3cE9uRU15ZlVtbUhSbGUtZXdIZkZtck5nVVRNdDBuN0VDcFZXRUhTTVBkb0s5a0pZRERpdkkxLUFDOXg4ZG4zRnN6NzJlTW9MSDdiLVlObmdhcFB6NXFsTVRHZw?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "240d771dca16",
+    "company": "ael",
+    "what": "Brokerage firm Kotak set a target price of ₹2,850 for Adani Enterprises shares, citing potential upside driven by its airport business expansion.",
+    "why": "The analyst note validates the flagship incubator's business model, particularly the value accretion from its aviation infrastructure segment.",
+    "brief": {
+     "happened": "Brokerage firm Kotak published an equity research report projecting Adani Enterprises shares could reach ₹2,850. Kotak valued the airport business at 1.15 times its recent deal value and noted an 18% contribution from yet-to-be-established segments. Kotak's current valuation model explicitly assigns zero value to green hydrogen, battery energy storage systems (BESS), aluminium, defence, and Digital Labs, identifying them as potential future upside triggers.",
+     "background": "Adani Enterprises significantly scaled capital investments between FY2020 and FY2026 across early-stage infrastructure incubation platforms.",
+     "next": "Execution of guided capital expenditure across airport expansion programs.",
+     "numbers": [
+      "Target price of ₹2,850 per share",
+      "Airport business valued at 1.15 times recent transaction value",
+      "Capex projected to rise to 1.5 times FY2026 levels over FY2026-30 (excluding aluminium)",
+      "Leverage projected at approximately 4.1 times"
+     ],
+     "views": [
+      "Kotak expresses confidence in Adani Enterprises' track record of scaling and disciplined leverage"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Performance metrics and traffic recovery across the airport portfolio.",
+    "terms": [
+     "capex",
+     "leverage",
+     "BESS"
+    ],
+    "title": "Adani Enterprises shares can go up to ₹2,850, Kotak says citing airports biz growth",
+    "url": "https://www.cnbctv18.com/market/adani-enterprises-share-price-can-go-up-to-2850-kotak-says-citing-airports-business-growth-20048150.htm",
+    "source": "CNBCTV18",
+    "coverage": 4,
+    "also": [
+     {
+      "source": "CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVnBudFpoak91SlJlc3JSZVhBLVE3ZWNPZkVhQXozR1BUTS1qaklGZ2tJNWs0TzJGUWd1Q1o2aDhvNnZmRkdyYkVOYmg1ckE4dVFmbEVnT0FjeVQ0SHVfTWR5NkFsWWtDNnpWWXNOUmpWNm11cExOcU5Jd1R0bEFCaW5ESGNrdU9lWl85NE5oUEQyNFI5TDdKdUxCSV9yNmo3VkJPNGtkaUlEd2k0cVFwMTlDQmlKSHF6UTZNbUhETUhTRTZyckM5b3pBV3pLak5r0gHWAUFVX3lxTE94M3h1MkMzOXpWZ0llNVdkRjJPcndmM2JTTEFyX2dfVnJTWXBEbTQ2VnZSbHFjSGFyNlVzQm1LQWR1U09zTDZYZkljbFBsdjRPLXlRNENzTWhRd21tc0NMTFE5ZUp1MVZKWm03RkZtdHl1RTM4akZsVm1IQkVQbmxac0VsZGVFMzN0U3lxbFoyNXp0aVNPVm5QcXRabUM2cjRVX19kclBGY2hHa2ZPZXRudV9UMWZhMnl1cTJCZUtURWxZeXUwejVrTVpuVmZDMm4tYzllNHc?oc=5"
+     },
+     {
+      "source": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPaGtqc2pyZnJNUnFSaGZIOTBhUDFWa3dFRXViZDNJTVNaWU5wX1YyRFNHRkRQU3dOVHc1OFNCYi1rZ3duMmhOM1hkYV8xSDJScHZCc2hhUU1MVER1NE5SVHJZeVgxNVd2NDRKaWFNZUU5OHF0Q0hLaU5ELU5yYmIyTVpqaXY3TnZqUUoyc1A3bUNucFRtR0J3WEF4TFp2VmFTQXRQZkV6OGpTdHBvbVoxU3pGSENnWHBKZnNMZ0tJZjdJUTFJYXJva1pQUHl1dlk1dDBkRWJfUzR6NXBFRUJXM1B3TG5qVkNvWXpsaGFYbXF0amZIdWk1OWJTT3IzU3Yzc29zMtIBigJBVV95cUxPRFN2cXRGT3V6VFlqSVl0bUlhYl85TFFNSkZ2WmRzVms0YnpyNkc0eDJtS19sWkhJTHZISGdWNHdTX2NHLUJEN2dMdjNTaXVLY3N3WlhRT3RLczZBMHl0dWZOZjlQQzhlaU11c19TSHZGOE93OHJkall5MFpKaGJ5TkZPM0JEcFB5SktZbmdUOWZzV2UzYTdLNS1hVlVCckxJajlXNlFsVHdiaE9RUFloSG5rZ1RROXlFU1RyUnFoS3BtaUQxMDlWTjNreVc4ejhvbTdiekh4WFdLNDdtVzJmMktMSTJMMVkxNmFYVUh3enF6WXNVNllhcENQTkFZX2NEM2tOTFM1cl9CQQ?oc=5"
+     },
+     {
+      "source": "FlipItMoney",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTzlQUUptTEhNdS10ZU42UnR5bmU2WC1FQTd6YUVKVTB6ZFlVZnBQSmhXbW82Um15a1FEaGpfbE1Ua3Vkc3BuODJ1eG9NMEhQNWZ4RDBUM28tR2JSNkVhTHhHRTFwT1k3M09Ock9ucnFwcV9jZ3BtQVJUUHZQNjIwX0FfV1NnQWNsTi02cEJHQ2k0cklLRUk1OUtPaEk1MU11SjQzRXR2dHdVcUk?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "9d72eb6d713c",
+    "company": "group",
+    "what": "The Bombay High Court raised sharp environmental concerns while hearing a plea by Adani Electricity seeking permission to fell 222 mangroves in Gorai, Mumbai, for three transmission towers.",
+    "why": "Environmental clearances in coastal urban zones remain critical operational bottlenecks for power distribution and transmission expansion.",
+    "brief": {
+     "happened": "A Bombay High Court division bench comprising Chief Justice MC Tripathi and Justice Adait Sethna heard a plea by Adani Electricity requesting permission to cut down 222 mangroves in Mumbai's Gorai area to construct three electricity transmission towers. The bench questioned the absence of scientific expertise and research regarding mangrove relocation, remarking that if environmental organizations do not object to such projects, the public at large will suffer.",
+     "background": "Infrastructure construction within Mumbai coastal zones requires judicial clearances to alter or cut protected mangrove forest tracts.",
+     "next": "The High Court will issue further directives or conditions regarding environmental safeguards.",
+     "numbers": [
+      "222 mangroves proposed to be felled",
+      "3 electricity transmission towers planned"
+     ],
+     "views": [
+      "Bombay High Court observed that authorities appeared to favour destruction over conservation",
+      "Free Press Journal reported court emphasis on the protective role of environmental groups"
+     ]
+    },
+    "evidence": "other",
+    "watch": "Final court decision and potential mandate for compensatory afforestation.",
+    "terms": [
+     "compensatory afforestation",
+     "transmission"
+    ],
+    "title": "‘If Environmental Groups Don’t Object, Public Will Suffer’: Bombay HC On Adani Plea To Fell 222",
+    "url": "https://www.freepressjournal.in/mumbai/if-environmental-groups-dont-object-public-will-suffer-bombay-hc-on-adani-plea-to-fell-222-mangroves-in-gorai-for-power-transmission-project",
+    "source": "Free Press Journal",
+    "coverage": 4,
+    "also": [
+     {
+      "source": "LawChakra",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMb0F0ODFYbWtlNV8zcjlBalV5VkQ5RmVMYlBRWXdLOVd5UmdJRldfbFRmdnYwT3hVRW1JaFZLLWFJbDF6NEN0ZzFraFBaa1dVLU1mTm81SGVrTGtWczJmWC02a1llLWZJQlBKRzFPNngzR1pOaG1aSndR?oc=5"
+     },
+     {
+      "source": "Mathrubhumi English",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTVpPRXMzb1NEb3JqeXQ5bWdtdkk1N04xUjFTWmF3UFU3cHlBSVNWQnhBbGN3WTMwekY1SWlyWEdiakNVZU55dlkxbDZ3c2ZUQ1FqbnVOMUs0WXU4THFaeTNqRXVSNUU3OHN4VXB5bTNvRXdTMjZvLXhOYjl4WnhHaUJQWk81ekIybnZSTDAyZ3pNQTVjbUhEczBQSl9LN3lGMGpn0gGoAUFVX3lxTE1TOHA4SWVlVFFqdVZDM2g0clNYNG1iNUdOYVVlUldMODU2aFlyUGVOQXMwSE5ncTRfb1pjRS10R1hNVGw3V083ZW5tdVdpZVJxVW43WUk5Sno4Tm56M2FxbHRPMVVjVXJ0SkxLWmJsUUZ1d005UklvSF9vNWF5ODY1MzQ2bkdiQ2hCUkE2bVd3amJKdFBsd3p0b2Q5NUxUcU4yYVk0M0w3MQ?oc=5"
+     },
+     {
+      "source": "National Herald",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbEZrbnZ4dGhsSjBZNGdsamxsQmE0LVFORm9CWDlBMVFaQWJzU2l6dER3OVVGZWdNdVB1MVVEZURKUXg2RWRSZVJaS25LQ2lIWnJ3TnpnWGpiTUxXVjJPdkFDbEZxZWNqcTJfaktsRDRYQWN2bEVtR0xZSWhGMjh6NUpMSmduRFotTXl3aldGMEw3cHhodjlzaHJpR0F3OU0tT3l2RlUzWnZ6RFZsZExLLWpSMDJrZkxi0gG4AUFVX3lxTE1sRmtudnh0aGxKMFk0Z2xqbGxCYTQtUU5Gb0JYOUExUVpBYnNTaXp0RHc5VUZlZ011UHUxVURlREpReDZFZFJlUlpLbktDaUhacndOemdYamJNTFdWMk92QUNsRnFlY2pxMl9qS2xENFhBY3ZsRW1HTFlJaEYyOHo1SkxKZ25EWi1NeXdqV0YwTDdweGh2OXNocmlHQXc5TS1PeXZGVTNadnpEVmxkTEstalIwMmtmTGI?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "a167076c2aa3",
+    "company": "group",
+    "what": "Media reports indicated Gautam Adani met NCP (SP) chief Sharad Pawar at Breach Candy Hospital and subsequently attended a meeting at Maharashtra Chief Minister Devendra Fadnavis's residence.",
+    "why": "The reported engagements attracted political speculation regarding Mahayuti alliance dynamics in Maharashtra, where the group executes major infrastructure projects.",
+    "brief": {
+     "happened": "Industrialist Gautam Adani visited Mumbai's Breach Candy Hospital on Friday, December 4, to meet NCP (SP) president Sharad Pawar and enquire about his health, according to media reports. Later that evening, reports emerged that Adani joined a meeting at Varsha, the official residence of Chief Minister Devendra Fadnavis, alongside Deputy Chief Minister Eknath Shinde. Outlets reported no official confirmation regarding the meeting or its agenda.",
+     "background": "The meetings took place amidst political speculation surrounding realignment discussions involving the NCP (SP) and Maharashtra's ruling Mahayuti government.",
+     "next": "Any official statement from political parties or company representatives clarifying the visit.",
+     "numbers": [
+      "Meetings reported on Friday, December 4, 2026"
+     ],
+     "views": [
+      "The Times of India reports that there has been no official confirmation about the meeting or its agenda",
+      "Free Press Journal noted intense political curiosity following Adani's hospital visit and presence at Varsha"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Official political statements concerning alliance discussions.",
+    "terms": [],
+    "title": "Buzz of NCP (SP) joining Mahayuti govt as Gautam Adani calls on Sharad Pawar, then Maharashtra CM Devendra Fadnavis",
+    "url": "https://www.freepressjournal.in/mumbai/maharashtra-political-buzz-intensifies-as-deputy-cm-eknath-shinde-gautam-adani-reportedly-meet-cm-devendra-fadnavis-at-varsha",
+    "source": "The Times of India",
+    "coverage": 5,
+    "also": [
+     {
+      "source": "India Today",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSUVIRWVrYXhwdTFsS09aMlJYRWdIZmFyM0paMW5ZQWRmOWZFN0xlOXc1ME13MDk2WV9kWHcxVVJLT1JOdGtZRWlBWG50bzJNR3JMMUhaRTVKZDltMUs4VWVKVWdaV09Db05najFsbE5kcTE2VTJTZFF5cFVNdkRJQnA5WDdsN0xhd3ZBRmxJVFVlSmNlZWptVjUxaExVWkxFLUtfWVVWcVZFZVRfcU1zM1FoVENxUV9qcWxkeURFT3BpSlRmM29tenRablNqZllj0gHWAUFVX3lxTFBMaDJfMl9FUXJ5MTF2VjNTbS1OekVfcUZncVg4OHQ4X2c5aHFuMEdiTVBORWxEamNudExLZjdzNDNjOF9LZ2RiTE9SdmtYWDl1U2lnUkdsU3V5Y3pkQlNHUDRpbTBDQUZ0eVBRX1pBLVVEZWdDV1lyMXl5ZzIwaUZMalo5cEhNbUVCbTdHbF9YR2NRQy1nTlJCazhFNmRZX2ExeVRibllvZXlkOC1ScWdWcXoxeXZZcENHZGJ3WmMtVFFabThtbnJMaE4teDRwUmowLXFZTlE?oc=5"
+     },
+     {
+      "source": "Free Press Journal",
+      "url": "https://www.freepressjournal.in/mumbai/maharashtra-political-buzz-intensifies-as-deputy-cm-eknath-shinde-gautam-adani-reportedly-meet-cm-devendra-fadnavis-at-varsha"
+     },
+     {
+      "source": "Rediff MoneyWiz",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQU5WV3ZOSjJMRGxfenFOYUVUbElNUWR0c1diMi1XSlBtNzdObzVLTjlZZVVCSzl2QWRtNXpISGtzSER0RUtmUTByZWMzN01FSEJsR2Vqa181Z0dwVDFDYUtKXzFTZlY1anVVZVZqX3gxT0tUX2NfRjlUNWprY04xZEhZZzcwQ2lzWjR4ckNyT1dRX2p3M2NjMGJoTHHSAaIBQVVfeXFMUHZjUF9tSVhaaUVVdFBVLThLdzlqeXNBc3NMeUtmR2xIdFhDdWhSV21LbDdLNE1sYmdkZ2pGWmVBSU0tbnJJYmNVUGhoNW4tRHdLNkdEYkIwWDljR0hmUXB0djB4dDdLbFE5ZEI0LU5KUVNRSGNvRjdhRTFZaDVCb2NTTVA3bHNNcy15NXMyb2lzUEh0STBTM3VSR1RSVUdocEx3?oc=5"
+     },
+     {
+      "source": "News18 Marathi",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObC1GSmlxVm1ocklkMHY1ZnVRNlRDTGlPdXdDTnhZUUlXRjh4UVFpWTBBOVV5UFR4TGcwa0RnaVFpYWFYelhxcFhVMHBtTnRrbkV6ckZVdGE0aWk0UHdCUmNNdV95d0Z3Rk1HS3hmNHNsQ3VPcjEzdEVXUXpsTEZ6SmRuMFNRWkhFZi1SVElaLW9HTUVVc01vRm1YSXYyVHdJekM3OERPTVpFNHpycWNMYWRXbC1TRS1weDMxbHduY084NXM?oc=5"
+     }
+    ]
+   }
+  ],
+  "concept": {
+   "term": "Corporate Insolvency Resolution Process (CIRP)",
+   "explain": "Under India's Insolvency and Bankruptcy Code, when a distressed company cannot pay its debts, an NCLT-supervised process transfers control to a Committee of Creditors. Qualified strategic bidders, known as resolution applicants, submit binding turnaround plans to acquire the asset. Today's acquisition of Karanja Terminal by APSEZ demonstrates how healthy infrastructure firms use CIRP to acquire operational terminals at court-approved valuations."
+  },
+  "question": {
+   "q": "How does APSEZ's acquisition of Karanja Terminal via the NCLT complement its broader western coast logistics strategy?",
+   "a": "Karanja Terminal provides strategic terminal capacity near Mumbai, allowing APSEZ to handle regional coastal cargo without building greenfield infrastructure. Acquiring it via an NCLT resolution plan provides a clean legal title free of past operational liabilities, complementing their massive footprint across Gujarat at Mundra, Hazira, and Dahej."
+  }
+ },
+ {
   "date": "2026-12-04",
   "headline": "Supreme Court clears Dharavi project as Adani plans major Gujarat port expansion",
   "summary": "The Supreme Court dismissed a petition challenging Adani Properties' bid to redevelop Mumbai's Dharavi slum project. Meanwhile, Chairman Gautam Adani outlined plans for a ₹2-3 lakh crore investment in Mundra and a proposed new port in Gujarat, alongside strong monthly operational metrics for APSEZ.",
