@@ -1,5 +1,20 @@
 [
  {
+  "date": "2026-12-06",
+  "kind": "weekly",
+  "title": "Week in review",
+  "file": "audio/weekly/2026-12-06.mp3",
+  "secs": 402
+ },
+ {
+  "date": "2026-12-06",
+  "kind": "daily",
+  "title": "Supreme Court clears Dharavi redevelopment as APSEZ expands port footprint via NCLT",
+  "file": "audio/daily/2026-12-06.mp3",
+  "words": 380,
+  "secs": 201
+ },
+ {
   "date": "2026-12-05",
   "kind": "daily",
   "title": "Supreme Court backs Dharavi revamp as Adani advances port expansion and bond issuance",
