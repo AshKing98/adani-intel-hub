@@ -1,5 +1,219 @@
 [
  {
+  "date": "2026-12-07",
+  "headline": "Supreme Court backs Dharavi award while APSEZ secures Karanja Terminal acquisition",
+  "summary": "The Supreme Court dismissed Seclink Technologies' challenge against the Dharavi tender cancellation, confirming the award to the Adani-led consortium, followed by high-level leadership meetings in Mumbai. Meanwhile, APSEZ secured NCLT approval to acquire Karanja Terminal for ₹682.01 crore under CIRP with plans for substantial follow-on investments.",
+  "stories": [
+   {
+    "id": "684e00c05afd",
+    "company": "legal",
+    "what": "The Supreme Court dismissed a petition by Seclink Technologies Corporation challenging the cancellation of the original Dharavi tender, upholding the revised bidding process awarded to the Adani Group. Following the verdict, Chairman Gautam Adani met Maharashtra Chief Minister Devendra Fadnavis and Deputy CM Eknath Shinde in Mumbai.",
+    "why": "This clears the legal decks for one of Asia's largest urban redevelopment projects, eliminating major judicial hurdles and solidifying the group's real estate and urban development agenda.",
+    "brief": {
+     "happened": "On 5 December 2026, a Supreme Court Bench comprising Justice M. M. Sundresh and Justice Prasanna B. Varale dismissed Seclink Technologies Corporation's challenge against the cancellation of the initial Dharavi redevelopment tender and the subsequent award to an Adani Group-led consortium. The court ruled that the Maharashtra Government was legally entitled to cancel the original tender after deciding to incorporate additional railway land into the project scope. Following the ruling, Gautam Adani held meetings in Mumbai with Maharashtra Chief Minister Devendra Fadnavis and Deputy Chief Minister Eknath Shinde, who oversees the urban development portfolio.",
+     "background": "The Dharavi redevelopment initiative previously faced litigation from UAE-based Seclink Technologies, which contested the state government's decision to scrap an earlier bidding process and issue a fresh tender won by Adani Properties Private Limited.",
+     "next": "Execution steps for the Dharavi redevelopment project proceed under the state urban development framework.",
+     "numbers": [
+      "1 legal challenge dismissed by the Supreme Court",
+      "2 judges on the bench: Justice M. M. Sundresh and Justice Prasanna B. Varale"
+     ],
+     "views": [
+      "Supreme Court held the Maharashtra Government was legally entitled to alter the tender to include railway land.",
+      "Court Book reports the Supreme Court found no ground to interfere with the Bombay High Court's verdict.",
+      "ThePrint reports Gautam Adani met Fadnavis and Shinde following the judicial clearance."
+     ]
+    },
+    "evidence": "regulator",
+    "watch": "Ground-level project mobilization and urban development clearances in Mumbai",
+    "terms": [
+     "tender",
+     "consortium"
+    ],
+    "title": "Supreme Court Rejects Seclink Technologies' Challenge to Dharavi Redevelopment Tender Awarded to Adani Group",
+    "url": "https://courtbook.in/posts/supreme-court-rejects-seclink-technologies-challenge-to-dharavi-redevelopment-tender-awarded-to-adani-group",
+    "source": "Court Book",
+    "coverage": 41,
+    "also": [
+     {
+      "source": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQdDFNZGl1NFZLbTRtYXB0dEs4WjF0TGgwdEw4WnFQb2JmWmRZbHZNR3NFYzFBa0hxRERYZjJ6NzlzVFVJRTYwSkJzcWhRQ1A5VFQ2aDlfbzZxbnlub202YzR1dDNJQkhHbXRjTHlUei1ySVdJZXJYZXlVWTlITno0Yk9FQlhGcU5uVTA1YnBvZUFHMmRHYmhLUHZyUDlJT2JVQWJxMlM3UW5vUmtiaGpzYlZWUE9VN01rV0dHd2pNSDhINkU1VHR2bWZFLVF2eWVfeExQUWxPQXVQRkNYOUp1U3RudlRHd2VBcGlKazdYeUI3emZtZ2FpS2MwSjV3OERiNVgwX1BGUXd2OFhuYVU1X1AtRXDSAZoCQVVfeXFMUEYxM0ZVUVcwTlpGMzEtZ3FwYjhnbWJoZnFMVjNJT0lXNUxOeWhKYTdiMGM0Yi1PU05kVlFMSnVCcDhhOUFYdWdQMGhtVExMQ2hucV9CRUlvQWFtZE8wNFFadUtndkNvcC1sTkpGWlJMOGFOYmJ2UjZRUDRBdlhSazZ4NHh6eGVGaXJnWk9jRUxkODhJMlNabkp6MUFjeE9QNVU0VEJYYlBCSmEzQ3ZEV3pKMjZ5WlNjZlA4M09vM1dEYjM1WDVCb2t4NkRfVVd4R3VvT1NzQ2xMcmNtd3diamZKWm9IdEp2a0tTSTNPeG1aalhubmw3bEV6LTVKMzJqZHFFelBaN0xFUER3dnV4aF9Zcl9URDV5dUhB?oc=5"
+     },
+     {
+      "source": "Livemint",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYnZjSnBkeFVpb0dpaFNXMndXRm5tcnhxODh0NVh2RGNlYUFYZ2swcXBHQ3VTUXFpZFhmMDV1ajEyOG9oSlNYTU9Sc1ZBTXRQaVpNUDNNanYwb2NXNl9rQVRJa29mdGJpLUplN05vTVNQb21UU0l1TTd2RXRYTU5tMEtaQUtycEdCdkR2aFliOUZtVFRzUjctNVcwWFlPM3ZmOWlYd0F1RlNJNXZBUlNZOHFKVEs1SjBfbDFBcjc2VE0weVhEMnlRN0tyYUg2SEFweGIyT2dTM2RDYmp0SFNveEg5YkrSAeoBQVVfeXFMT1RKSmRGeU5DVk1wQ1pob1dGZEVOak5PRjJobnF4Y19yM3pOMUt1TVY2VkZVcVZXZDVhbWRENFQ3V1N0bjlveFl1aU5CZVJFc3FrSWxtbUs2X1BKWjNZdThyT3VqOGc1RVQ3czlhTVZ1X2M0SHp4d3VNZkg0eFA0dUgzb3RiRnJHUmp4MG1uSjM2Y0Y2THl5STA2N1hNNWM0ODVtU3VQUHBiRUhvYTZFRUFfUjAzZDdlblJhOHNwMUlzV3pVMGFNM255MThHOU12Z2Z0VEVhNGVXX0JnS0V4aVRZejJkZkpfQ0Fn?oc=5"
+     },
+     {
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcDhhdy1fUlNvLU41RzdrQU5COEM4bWxSVU1nTnNPbzU3aUdURU0zZGl2eVlqbWpXc2pJR2VxVm50VW80S3hpeVdCdkd4SmpzNkMtQTZjb3JEbll1VFVaRTlBdDdhZ2dVMlV1cWlOYUZOamt6bzk5aWhDbW9xVTdUdFROcmlvempqLVFmTjE3a1JERUlsMk43ZnBWcE1OV0IzNDZSTi12NFJGVzlRcmdINUFhOA?oc=5"
+     },
+     {
+      "source": "The New Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSnlJcVppZVJaeUVod1RsVjBmUDdiSkxNRFU1Z2pLLU9WMlh4ckVxR1h0NWN3ZzZsRWlXZjRnR3VuZzEwcGpISzBDT3VEWk9WQlhoSUlXdDBULXNMOWFQd19mb0hVNGozb0prcnhUZ2V1X0ktM3RSN0U4dEdLLVIyN1R0LVFJSFhMMTF3VnR1cDZnLXQ1dWhmOWtrSTlJMkpWT2RWVVhxZmZNRC1DN0txbnlXazNadUhwRzBSaG1QM1NoNzlTR21F0gHUAUFVX3lxTFBMRkVubktaNXlzT3lhallOUGRWZ0hPV1dRSzc3VERRM3Nza21faURqN09xWnJuSFltV2Rld1FrZi1UVHdmRlpRZEJBdWtVcUM0UUNZMjVEc0tGZzc5TFVjLXZ2djFuYjFaS0pEN1BiTDNjX1hsbm5SWWZrYnJPSVlzTUdUSi1ibGVCTi1TaTgwUTdWaVRPck9yb0dpM0paVHI4alhnR1NwU1ExNEp4bGd3bnRpeFJXT2VtZ3k3RE0xYTFaM296VDN4YmhSX25acGg3WHRV?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "d4c9cbb75e9e",
+    "company": "apsez",
+    "what": "APSEZ won NCLT Mumbai approval for its ₹682.01 crore resolution plan to acquire Karanja Terminal & Logistics Private Limited under insolvency proceedings. The company also announced plans to invest over ₹2,000 crore to expand capacity near Mumbai harbour.",
+    "why": "The acquisition expands APSEZ's port infrastructure footprint along India's western coast, adding immediate 5 MMT capacity with strategic proximity to Mumbai's primary maritime corridors.",
+    "brief": {
+     "happened": "On 6 December 2026, Adani Ports and Special Economic Zone Limited announced that the National Company Law Tribunal Mumbai Bench approved its corporate insolvency resolution plan to acquire Karanja Terminal & Logistics Private Limited. The approved plan involves a total consideration of ₹682.01 crore, encompassing equity infusion and payments designated for financial creditors, operational creditors, and government authorities. In tandem with the acquisition of the 5 MMT terminal, APSEZ revealed plans to inject over ₹2,000 crore in additional investments to boost operations near the Mumbai harbour region.",
+     "background": "Karanja Terminal & Logistics Private Limited was undergoing the Corporate Insolvency Resolution Process (CIRP) under the Insolvency and Bankruptcy Code before APSEZ submitted its winning resolution proposal.",
+     "next": "Implementation of the resolution plan and deployment of the planned ₹2,000 crore expansion capital.",
+     "numbers": [
+      "₹682.01 crore approved resolution consideration",
+      "5 MMT terminal capacity acquired",
+      "₹2,000 crore+ planned future investment"
+     ],
+     "views": [
+      "Company says the NCLT Mumbai Bench approved the resolution plan under CIRP.",
+      "Adani Ports release notes the acquisition strengthens its presence near Mumbai harbour."
+     ]
+    },
+    "evidence": "official",
+    "watch": "Closing of creditor payments and operational integration into APSEZ network",
+    "terms": [
+     "CIRP",
+     "NCLT",
+     "MMT"
+    ],
+    "title": "APSEZ acquires 5MMT Karanja Terminal for ₹682 Cr; plans ₹2,000 Cr+ investment to strengthen presence near Mumbai harbour region",
+    "url": "https://www.adani.com/newsroom/media-releases/apsez-acquires-5mmt-karanja-terminal-for-682-cr-plans-2000-cr--investment-to-strengthen-presence",
+    "source": "Adani newsroom · Adani Ports & Special Economic Zone",
+    "coverage": 43,
+    "also": [
+     {
+      "source": "Adani",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdnlFVG9CSmw5b2NmSTR3WmZPQ0ptWFlPLVlOczMtUXU2SXNqVXdVOWxvZTk1c09WM0hzN21qek9fRjZSZllaT1hfeFlfaEk5U3VMZzdBT0pUVGl5cHpRQkhSenV0QjdzQzlyLTdJTXZhWXBQYVNjMC1HQUxxVElkcmVMLWlKNkd4V0ZSMUlZVFVCcXRMbm1VSi1jV016S09ZUUFiaWhzdmtiTVE0aFdUa2JlYkFJQ3oxUlJwSHZaUUM0b2pHd1dmSTlOSmZudndYWldmbFhFR1VyQQ?oc=5"
+     },
+     {
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/adani-ports-acquires-karanja-terminal-for-682-crore-after-nclt-approval-126120600528_1.html"
+     },
+     {
+      "source": "CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZjdKQWRxWW81elZaNTYxanp4XzhidHBtRjIyT2ZDNF9ieHFHMjVsNzN6Nl9WTGVKT2NvWVlxbExGZXRJTXlsOEpwalI5TzRZSW4zV2R1MlZEejhKOUVKbkJUQnhRV1NmdTEwdUw1WW90SVdDRzhoT0IyTk9pb3E3UkRVbHFTWXFPRWRIZy1JZUphUE9OQW4tQU5RRXFIX3k1YnZnTmRXdk5EdVR1b0VHWUJNamg0aVNseXRUb21NdUlhZnJWLVpUctIBzgFBVV95cUxOeGVOVFNoM0tRM3E3SnhHeTNsNkJsQko1MUtEMnlPVDIycDFWM3BkRVhQNjlNc0NJSGl4ZHcwR2JnVXhqOXlzWTE3azM4dEVQV3JGNWNLQ3dUYWx6LXJXNUN6Vjdrek1zZnZxM3RQbE81aFlNM2xxQjAyZi1JUXRKdllkUVdMcnNTZUZSS1BiNkdMSldUNWQtb0FfQVdDSGZod2hqekhNZlMyYzhNcGs5SmJzb2ZmWjV5RGJfQzRIelVOaloxRV9EUTd4NWpCUQ?oc=5"
+     },
+     {
+      "source": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQWklxTEJpR2dlaEplOGg3aE9rdjgzQk9MT0pEX181TzBxOEpKSTJ2a3JtMTk3YjJYOXQ5YThkV2MwQXVxdmR4ek9uczVkR2gtbUR1ci1HRElseXNGbGNweUtYYkpqMzV3b2FGbkxZUFpReWY3V3lFWTV6cVRwYndKQmdBRzBOYWc2UFpTY091S3RXZWJpNlhaZExYZ0NMZDVvU2dRMXJoeXU3dHdmaWdubVE4c1ZTekJDeUJyMlJaaGVOMDRodlJ3dGhVdEFDc212ZkVMWjZzaVJ3NVJ1WkxFOFo2QUhNYVMteGNyTER0N3RkdHJoMS1YSkktUllhb0QyTzBveFRkZHlzYnBzc3doS053cTZxMFl5RVFqTzU1QdIBnwJBVV95cUxQWklxTEJpR2dlaEplOGg3aE9rdjgzQk9MT0pEX181TzBxOEpKSTJ2a3JtMTk3YjJYOXQ5YThkV2MwQXVxdmR4ek9uczVkR2gtbUR1ci1HRElseXNGbGNweUtYYkpqMzV3b2FGbkxZUFpReWY3V3lFWTV6cVRwYndKQmdBRzBOYWc2UFpTY091S3RXZWJpNlhaZExYZ0NMZDVvU2dRMXJoeXU3dHdmaWdubVE4c1ZTekJDeUJyMlJaaGVOMDRodlJ3dGhVdEFDc212ZkVMWjZzaVJ3NVJ1WkxFOFo2QUhNYVMteGNyTER0N3RkdHJoMS1YSkktUllhb0QyTzBveFRkZHlzYnBzc3doS053cTZxMFl5RVFqTzU1QQ?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "1ff34e931c34",
+    "company": "apsez",
+    "what": "The Adani Group is planning a long-term capital expenditure of ₹2 lakh crore to ₹3 lakh crore at Mundra port in Gujarat, including the potential development of an additional port.",
+    "why": "This multi-decade capital allocation underlines the group's focus on scaling domestic port capacity, fortifying its dominant market share in Indian maritime trade.",
+    "brief": {
+     "happened": "According to media reports published on 5 December 2026, the Adani Group is preparing an investment program valued between ₹2 lakh crore and ₹3 lakh crore focused on its Mundra port operations in Gujarat. The capital plan is slated to cover the next two decades and encompasses both major infrastructure expansion at the existing Mundra hub and the potential development of a new port in the region to bolster domestic transport infrastructure.",
+     "background": "APSEZ currently maintains an extensive port network in Gujarat, operating commercial port assets across Mundra, Hazira, and Dahej.",
+     "next": "Formal board approvals and detailed project report submissions for the multi-decade expansion.",
+     "numbers": [
+      "₹2 lakh crore to ₹3 lakh crore proposed investment",
+      "20-year expansion timeline horizon"
+     ],
+     "views": [
+      "BW Businessworld reports the group is pursuing a massive long-term expansion in the maritime sector."
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Regulatory approvals and phased capital expenditure announcements for Mundra",
+    "terms": [
+     "capex"
+    ],
+    "title": "Adani Eyes Rs 3 Lakh Crore Investment In New Gujarat Port",
+    "url": "https://www.businessworld.in/article/adani-eyes-rs-3-lakh-crore-investment-in-new-gujarat-port-636706",
+    "source": "BW Businessworld",
+    "coverage": 12,
+    "also": [
+     {
+      "source": "https://smallcapspotlight.in/",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONTMyalRqT1lRbE1BcXlWZDJmZ284RUxGcWw2ai1DNk9PUlBoaXEtZEdON3pMcENHZGg5azVRYmM5M2JWS0tqeThheWZ0c1F5RWJaWnVNYndOT3VwYjBaRHpGWE5vVlZ5UmpqWkgxcGFwWEFwTTItY2p2NF9zTE9MWVVuRDVSTkc3NXg2cW5fazVBSlJ2QWtUYk0wVm1RVlBHWk00dFFzVXRndm1TeUFQc1hfMWJ2UWNwSDFrTUNLRFE2NHdnUnJXWEFzLUNqZGFCeFE?oc=5"
+     },
+     {
+      "source": "Rediff MoneyWiz",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUDllU2puUTlLNWFheVA3NWhXRG5Bd0c2bmlJQUVkZTZUZlZQaXJGYVExR215eGREWVJmUVZvbUU0cXlvTUpqWUw2M3ZOMU1WU2hsbmpuRkprM3ZKdUJwaEtzdjhYXy0zUjR1WGxXdGN1MlgxZno0dHo1dEtYbVI1b0VObXZMRzNFRlJWWExQUE5ub3gxeW9Fc1RCeFotUzdydlpfQ2tNSVh5SGJuMUJFQdIBtgFBVV95cUxOSXNvRWVQNmt6QXpVdnlrMDJVaHpZS3c5NTJ0dDJPOS14bnV2RUZEWGFiR01OYXFlOFdZZXNTcmxsRDcwZEt3Mm9FV3VFc1FTdnZ0Q0VWTUhXR1lmSGprMVNFY0lQTGdXTXhheHlSMnFzRXpVSXhYZEw5SWZxd2ZzS0FfT3RXa1NTQXcybDJ3TlpPbldWRVI5NWFXSXZ5V3h3ZXNUTmktaHBTNk5xbE5kQS1vR1VCQQ?oc=5"
+     },
+     {
+      "source": "Urban Acres",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9aVTFSNjdXcU5yeVVXRVVWTERKVno1TVhxYW5VRUNhdm9xNnRyWno1VlBBSGMtNk1XUXdrU0J1RHdPcFA5ZGtmdWVLU0VJQTlTcHc5NGtmeVIzZDdyNFRKMUJHY3J0TW9VRVdLeEZ5bFhDeVp4M2lLdEt3?oc=5"
+     },
+     {
+      "source": "Maritime Gateway",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUkdoeE9jLVpHb2NsN2lCX0JoWW45QWVPeVpzeGJQVDBqSDE2MmRkM0o1TTR5TnNjaWtNY2FPQzAwQTVoTFRRV0VjQkRzQlRaeDZUS05ObW9SYXhlVnNobWZlcVpJeGsxemdoaGlfMHk3clVNMHlIMzJsUmFCa3E5clI3R29LNlJkYXRHZjZLNU94TjZoVmtlRmMtY3pPQVI4Y3JhZHBTSDZ0cnNnUTIxVw?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "ef38dc921d1a",
+    "company": "airports",
+    "what": "Adani Airport Holdings Director Jeet Adani publicly defended operational changes to passenger pickup points at Mumbai International Airport's Terminal 2 amid public backlash.",
+    "why": "Passenger handling and curbside management represent critical operational metrics for Adani Airports as it seeks to optimize non-aeronautical efficiency and user satisfaction across major hubs.",
+    "brief": {
+     "happened": "On 6 December 2026, Adani Airport Holdings Limited Director Jeet Adani issued a public statement addressing traveler complaints regarding revised pickup zones at Mumbai International Airport's Terminal 2. Explaining the reallocation, he stated that the P6 parking floor was dedicated specifically to Uber because app-based ride-hailing accounts for roughly 10,000 passenger pickups each day. Under the new flow, private vehicles are routed to level P4, with management deploying dedicated signage and support staff to assist passengers.",
+     "background": "The changes to curbside traffic management and terminal parking layouts at Mumbai's Terminal 2 had drawn user criticism on social media platforms over passenger inconvenience.",
+     "next": "Assessment of terminal dwell times and traffic management effectiveness at Terminal 2.",
+     "numbers": [
+      "10,000 daily passengers departing via Uber from Terminal 2",
+      "P6 parking level allocated to ride-hailing app Uber",
+      "P4 level allocated to private vehicle pickups"
+     ],
+     "views": [
+      "Jeet Adani stated that the airport plans for the majority and P6 belongs to the 10,000 daily Uber travelers.",
+      "Business Today reports passenger complaints had emerged regarding the revised Terminal 2 pickup arrangements."
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Customer feedback metrics and traffic turnaround times at Mumbai airport",
+    "terms": [
+     "AAHL"
+    ],
+    "title": "'We plan for the many': Jeet Adani responds to Mumbai airport's T2 pickup controversy",
+    "url": "https://www.businesstoday.in/latest/corporate/story/we-plan-for-the-many-jeet-adani-responds-to-mumbai-airports-t2-pickup-controversy-571504-2026-12-06",
+    "source": "Business Today",
+    "coverage": 1,
+    "also": []
+   },
+   {
+    "id": "ddda958842a7",
+    "company": "group",
+    "what": "Adani and Muthoot FinCorp are slated to raise a cumulative ₹1,700 crore through the issuance of non-convertible debentures.",
+    "why": "Tapping local bond markets through debentures supports diversified funding sources and optimizes the debt maturity profile across corporate holdings.",
+    "brief": {
+     "happened": "The Economic Times reported on 7 December 2026 that the Adani Group alongside financial services firm Muthoot FinCorp is tapping the debt capital markets to raise a combined sum of ₹1,700 crore via the non-convertible debenture route.",
+     "background": "Conglomerates routinely leverage non-convertible debentures (NCDs) in domestic markets to fulfill capital expenditure requirements and refinance maturing debt obligations.",
+     "next": "Pricing, subscription dates, and individual issuance tranche details to be finalized.",
+     "numbers": [
+      "₹1,700 crore total planned fundraising via NCDs"
+     ],
+     "views": [
+      "The Economic Times reports both entities are tapping the NCD route to raise funds."
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Coupon rates, book building, and credit ratings for the debenture issuances",
+    "terms": [
+     "NCD"
+    ],
+    "title": "Adani, Muthoot FinCorp to raise Rs 1,700 crore via NCD route",
+    "url": "https://m.economictimes.com/markets/stocks/news/adani-muthoot-fincorp-to-raise-rs-1700-crore-via-ncd-route/articleshow/136511950.cms",
+    "source": "The Economic Times",
+    "coverage": 1,
+    "also": []
+   }
+  ],
+  "concept": {
+   "term": "Corporate Insolvency Resolution Process (CIRP)",
+   "explain": "CIRP is India's structured mechanism under the Insolvency and Bankruptcy Code to resolve financially distressed corporate debtors. Bidders submit court-reviewed resolution plans to settle creditor dues and recapitalize operations, which, once cleared by the National Company Law Tribunal, provide clean title to the acquirer. APSEZ's acquisition of Karanja Terminal demonstrates how infrastructure conglomerates use CIRP to purchase distressed assets at attractive valuations free from legacy encumbrances."
+  },
+  "question": {
+   "q": "Why does acquiring assets via CIRP, like Karanja Terminal, provide strategic advantages over traditional bilateral M&A for APSEZ?",
+   "a": "Acquiring through CIRP under NCLT approval legally binds all stakeholders, providing the buyer with a clean, unencumbered asset while extinguishing historic liabilities. Furthermore, it allows APSEZ to rapidly integrate ready 5 MMT coastal infrastructure near Mumbai at a distressed value of ₹682 crore, creating an immediate platform for follow-on capex."
+  }
+ },
+ {
   "date": "2026-12-06",
   "headline": "Supreme Court clears Dharavi redevelopment as APSEZ expands port footprint via NCLT",
   "summary": "The Supreme Court has dismissed Seclink Technologies' challenge to the Dharavi redevelopment tender, upholding the Adani-led consortium's win. Meanwhile, APSEZ secured NCLT approval to acquire Karanja Terminal via insolvency and reported operational details on its 18 MTPA Paradip Port berth mechanisation project. In addition, Adani Enterprises announced a ₹1,000 crore public NCD issue opening December 9.",

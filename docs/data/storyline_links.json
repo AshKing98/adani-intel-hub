@@ -78,6 +78,14 @@
  ],
  "dharavi": [
   {
+   "id": "b3b33b1806eb",
+   "title": "Industrialist Gautam Adani meets Fadnavis, Shinde",
+   "source": "ThePrint",
+   "tier": "independent",
+   "date": "2026-12-05T12:15:41+05:30",
+   "url": "https://theprint.in/india/industrialist-gautam-adani-meets-fadnavis-shinde/3118388/?amp"
+  },
+  {
    "id": "684e00c05afd",
    "title": "Supreme Court Rejects Seclink Technologies' Challenge to Dharavi Redevelopment Tender Awarded to Adani Group",
    "source": "Court Book",
@@ -145,6 +153,14 @@
   }
  ],
  "business-moves": [
+  {
+   "id": "d4c9cbb75e9e",
+   "title": "APSEZ acquires 5MMT Karanja Terminal for ₹682 Cr; plans ₹2,000 Cr+ investment to strengthen presence near Mumbai harbour region",
+   "source": "Adani newsroom · Adani Ports & Special Economic Zone",
+   "tier": "official",
+   "date": "2026-12-06T00:00:00+05:30",
+   "url": "https://www.adani.com/newsroom/media-releases/apsez-acquires-5mmt-karanja-terminal-for-682-cr-plans-2000-cr--investment-to-strengthen-presence"
+  },
   {
    "id": "ef08be21cb25",
    "title": "MUFG looks to syndicate Adani loan for Evos B V buy",
