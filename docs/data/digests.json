@@ -1,5 +1,286 @@
 [
  {
+  "date": "2026-12-08",
+  "headline": "Adani Group plans major investments in data centers, ports, and bond offerings.",
+  "summary": "Adani Group announced plans for a ₹1 lakh crore data center commitment in Telangana and an AI data center partnership with Microsoft in Dholera. The group is also pursuing port infrastructure developments at Karanja and Mundra alongside a new public bond issue by Adani Enterprises.",
+  "stories": [
+   {
+    "id": "f0c6e90a5e5d",
+    "company": "dc",
+    "what": "Adani Group announced plans to invest approximately ₹1 lakh crore ($10.75 billion) in Telangana's data center sector over the next five years. The investment will be executed via AdaniConneX to build 1.5 GW of data center capacity.",
+    "why": "It scales up the group's digital infrastructure platform while integrating renewable energy with hyperscale AI and cloud computing infrastructure.",
+    "brief": {
+     "happened": "On 07 December 2026, Jeet Adani, Director of Adani Airport Holdings, announced at the Telangana Global Summit that the Adani Group plans to invest around ₹1 lakh crore ($10.75 billion) over five years in Telangana. The goal is to scale installed data center capacity in the state to 1.5 GW. The investment will be undertaken through AdaniConneX, a 50:50 joint venture between the Adani Group and EdgeConneX, with renewable energy integrated into the core operations.",
+     "background": "The group had previously signed an agreement in January 2024 to invest over ₹5,000 crore in a 100 MW data center campus at Chandanvelly, Telangana, having already invested more than ₹16,000 crore in the state as of September 2026.",
+     "next": "The investment is scheduled to be deployed over the next five years.",
+     "numbers": [
+      "₹1 lakh crore ($10.75 billion) 5-year planned investment",
+      "1.5 GW targeted installed capacity",
+      "50:50 joint venture ratio in AdaniConneX",
+      "Over ₹16,000 crore invested in Telangana as of September 2026",
+      "₹5,000 crore prior MoU for 100 MW Chandanvelly campus"
+     ],
+     "views": [
+      "Jeet Adani says the investment will target 1.5 GW capacity with renewable energy at its core",
+      "BW Businessworld reports it is unclarified if the new pledge includes the earlier ₹5,000 crore Chandanvelly MoU"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Formal project site allotment and power purchase agreement details for the 1.5 GW capacity.",
+    "terms": [
+     "hyperscale",
+     "GW"
+    ],
+    "title": "India's Adani Group to invest $10.75 billion in data centres in southern state of Telangana",
+    "url": "https://www.dqindia.com/news/adani-group-to-invest-rs-1-lakh-crore-in-telangana-data-centres-12874354",
+    "source": "Reuters",
+    "coverage": 24,
+    "also": [
+     {
+      "source": "DATAQUEST",
+      "url": "https://www.dqindia.com/news/adani-group-to-invest-rs-1-lakh-crore-in-telangana-data-centres-12874354"
+     },
+     {
+      "source": "Ianslive",
+      "url": "https://ianslive.in/invest-telangana-global-summit-2026-bigger-than-expected-jeet-adani--20261207142125"
+     },
+     {
+      "source": "hyderabadmail",
+      "url": "https://hyderabadmail.com/adani-1-lakh-crore-investment-telangana-data-centres/"
+     },
+     {
+      "source": "marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTmc2UlN4eW9aME1YM3lpR3ZDTU1kWHZ5QU8wMnVZZ2JNT3dyQXh5b2JUSmNVQ0d5UTk4ZDlWSDhSbi1heVdkdjFMcEVWYWR3QmtrZUlKMHpvRjc4U0c0TmVYbFBQV0pMYkxQZmltMEtFV3ZhYkhlMWxjeExpWlowTWRJdFI1akNSeFpYTlMyTExMSS1nTGFjb3BMOVREV2NWUTRibDVpaWRTY2dxb3dkZTR6UmszU2JjWjV0WlkxcTZicWs?oc=5"
+     },
+     {
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/adani-group-to-invest-rs-1-trillion-in-telangana-data-centres-126120700666_1.html"
+     }
+    ]
+   },
+   {
+    "id": "40b7e801d25f",
+    "company": "apsez",
+    "what": "Adani Ports and Special Economic Zone completed the acquisition of Karanja terminal near Mumbai for ₹6.82 billion ($73.3 million). The company plans an additional investment of over ₹20 billion ($215.1 million) to double its capacity.",
+    "why": "The deal expands APSEZ's port presence near Mumbai and offers strategic capacity expansion through an insolvency resolution process.",
+    "brief": {
+     "happened": "Adani Ports and Special Economic Zone completed the 100% takeover of Karanja Terminal & Logistics Private Limited on 05 December 2026 following NCLT approval. APSEZ paid ₹6.82 billion ($73.3 million) upfront in cash to cover equity injection and creditor payments. The company plans to invest over ₹20 billion ($215.1 million) to double the terminal's cargo-handling capacity.",
+     "background": "The takeover was executed via a resolution plan under the corporate insolvency resolution process approved by the Mumbai bench of the National Company Law Tribunal on 04 December 2026.",
+     "next": "Execution of the ₹20 billion capacity expansion project at the Karanja terminal.",
+     "numbers": [
+      "₹6.82 billion ($73.3 million) upfront acquisition cost",
+      "More than ₹20 billion ($215.1 million) planned investment",
+      "100% equity stake acquired"
+     ],
+     "views": [
+      "Company statement confirms completion of Karanja terminal acquisition and expansion plans"
+     ]
+    },
+    "evidence": "other",
+    "watch": "Operational integration of Karanja terminal into APSEZ's west coast logistics network.",
+    "terms": [
+     "resolution plan",
+     "insolvency"
+    ],
+    "title": "Adani Ports buys Indian terminal for $73m and plans $215m expansion",
+    "url": "https://en.portnews.ru/news/400577/",
+    "source": "Portnews",
+    "coverage": 4,
+    "also": [
+     {
+      "source": "Urban Acres",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWlBCZWRfWnNJeEh6REZXdTJLcUVLdnpsTXMyQ1FkOWlOQ1IydGQ1Mko5WUtRQl9qQV9rWUItWVJRZktZXzB4YVF0YzFYeHdKMHBHVXdQdEFJeEVHNzhlNHI3R0N5dll2b2hyN3pkYUZiRjgxTWFrbm41VllGZUFSbFpZVm0?oc=5"
+     },
+     {
+      "source": "PRESS Insider",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbVBhUXRGeC1nXzVwU2trTWRwbzdRelFYQl90ZlhMUlRYYkhTNXBTcVRINEdMaF8xenFXREt2cEg5S2Qwa2d6SmJNdnpNVVZjc2E2WWJ0d2dTd2RMUEQ4WU8tTGFBd1RUd1BFZFN3T2U4WkNHWkQtT3BuVXNIUS1BTA?oc=5"
+     },
+     {
+      "source": "Shipping Telegraph",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSXpETTZNcW9nRTF1cnZJZ2ZkZjhmb0tkSFl1MTNETUd6alJudC0tY3FvNGh6X2pCR252UmpkQWlUX1k1cVBPcV9jY0dCaVdQS09Rd1ZyZnlJMUJrdjF4OUpQRnI4bk1VNXNIMmppZXM2LVJSVkVlaUJlUUF1aWRzWkcwQ1V5TnJobHFyM0syY1FGOU1SZjhsX3U1N0JCY1k?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "61cba63dcc79",
+    "company": "ael",
+    "what": "Adani Enterprises is preparing to launch a rupee-denominated public bond offering of up to ₹10 billion ($107.9 million) later this week. The issue offers 3-year and 5-year maturities at annual returns of 9% and 9.25% respectively.",
+    "why": "The debt sale extends the average duration of the company's domestic borrowings following credit rating upgrades by CARE Ratings and ICRA.",
+    "brief": {
+     "happened": "Adani Enterprises is launching its fourth public rupee bond issue later this week, targeting up to ₹10 billion ($107.9 million) with a base size of ₹5 billion. The offer consists of three-year bonds at a 9% annual return and five-year bonds at 9.25%, with options for quarterly or maturity payouts. The company omitted a two-year option present in previous offerings to lengthen maturity profiles.",
+     "background": "This follows credit rating upgrades for Adani Enterprises by CARE Ratings and ICRA, as well as a prior public bond issue in January that raised ₹10 billion.",
+     "next": "The public bond issue opens for subscription later this week.",
+     "numbers": [
+      "₹10 billion ($107.9 million) maximum issue size",
+      "₹5 billion base issue amount",
+      "9% return for 3-year maturity",
+      "9.25% return for 5-year maturity"
+     ],
+     "views": [
+      "Business Recorder reports Adani Enterprises is preparing the ₹10 billion public bond sale",
+      "Bankers expect strong demand due to higher yields relative to the January issue"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Subscription rates across retail and institutional tranches upon issue opening.",
+    "terms": [
+     "public bond issue",
+     "base amount"
+    ],
+    "title": "India's Adani Enterprises to launch public bond issue this week, targets $108 million",
+    "url": "https://www.investify.pk/news/100000164229/adani-enterprises-to-launch-public-bond-issue-this-week-targets-108-million",
+    "source": "Reuters",
+    "coverage": 49,
+    "also": [
+     {
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcVlwYzI2QzZrSkcwV0NyRzh4OXRES2RSRGdHeUtiNUlWUE1yRkVMeGxPamlQenVha3psdndneU1VMXozZjk3T3c0VlAyRU12V2lwNHlGejBoQ1pkbExacUM5cjFSZGdPLWRrRkxHZ1ctcTJIZVQtblpuTFAxcV80WE1sNXp2WlRxRnRwSlMzaVRHekg4eWpNVVdRQXByeVo5OF9LUllObG9VVGpoNnhjZUdPa1lleFZKTjhEY254Q2VaU3pXajZYal9NT0g3ajhMaWZUTVZrdk1pR3U1QjJnZzc5OU12M29N?oc=5"
+     },
+     {
+      "source": "Investify",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLUZpUUpTd042QWludWlKNEVkWHpXZWQ0LWtQUlg3SzZqZXZBaFc0aE9VektSNXVRcXVvdXpGOVhOTTJfcDNtZDRMV0VqMFJScVZEX0FTTHg4Y1lYc21PQVBJSFRKckNnY2JzSzFfLVpEM0l1NzdwWDRVeE4xWENhUmtnMmFPSmRCZkhLSmpVRUFXb2tpdGhLNFpPZW1kYjJBbzBJQ01ObGZROWR2WURVVV9LeXJkSXlXVGc?oc=5"
+     },
+     {
+      "source": "Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQWtTM21WQnJudmNYczd4aDBPXzF5Rm1VUUEzVTVjOTh1SFNPQWJRUDJ6cE96eVYxbFJBNVR4ZGJnYmxBZWo4ZW1Wd294N2xncEs0REFZcHR0TVZlcVBXYjk4NHZVUDBMMmhpNENMOGw4eFRHUkZvUzFEZWVTMUZRTmM0RHFsdGFa?oc=5"
+     },
+     {
+      "source": "Adani newsroom · Adani Enterprises Ltd",
+      "url": "https://www.adani.com/newsroom/media-releases/adani-enterprises-to-launch-its-4th-public-issue-of-ncds-of-1000-crore"
+     }
+    ]
+   },
+   {
+    "id": "cbfd10600843",
+    "company": "dc",
+    "what": "Gautam Adani announced that the Adani Group is collaborating with Microsoft Corp. to build an artificial intelligence data center at Dholera in Gujarat. Project size, capacity, and timelines have not yet been disclosed.",
+    "why": "Partnering with Microsoft enhances Adani's tech-infrastructure capabilities in greenfield industrial hubs.",
+    "brief": {
+     "happened": "Adani Group Chairman Gautam Adani stated in an interview reported on 01 December 2026 that the conglomerate is working with Microsoft Corp. on a new artificial intelligence data center in Dholera, Gujarat. Detailed metrics regarding investment capital, capacity, or deployment schedules were omitted, and neither firm has released formal documentation.",
+     "background": "Dholera is a greenfield industrial city in Gujarat hosting major projects, including Tata Electronics' commercial semiconductor plant and Adani's planned joint passenger jet assembly facility with Embraer SA.",
+     "next": "Official joint announcement detailing investment size and timeline.",
+     "numbers": [
+      "100 kilometers (62 miles) distance from Dholera to Ahmedabad"
+     ],
+     "views": [
+      "Gautam Adani says the group is working with Microsoft on an AI data center in Dholera and will announce it soon",
+      "ET Datacenters reports neither company has released formal project details"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Formal announcement regarding total capacity and power source for the facility.",
+    "terms": [
+     "greenfield"
+    ],
+    "title": "Adani Group and Microsoft plan AI infrastructure project in Dholera",
+    "url": "https://www.billionaires.africa/2026/12/06/indian-billionaire-gautam-adani-to-build-microsoft-ai-data-centre-in-gujarat/",
+    "source": "ET Datacenters",
+    "coverage": 4,
+    "also": [
+     {
+      "source": "Billionaires.Africa",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUmVadFJJZ0ozSU5DcnpMYzVtLUlwNDJJb3UyRXUzT25LUnBOVFNVNjJiMWRsRldGX2RJSGxJR3l1SHgxZ2wyWWxub2FEZ20yRXJrREZnMEo1ZnFXdTZsVXJKTjZkVGNzQWxsQm5wcU9ETVZ2SE1QRmZ1bUoyZ21wMUdNbG55ZU5KQUlESzBVbXllY0RwM05KN05VUzk4amxZbmMza0VqZDV0TDJKeTE4UG9DemQyX3ROam94cw?oc=5"
+     },
+     {
+      "source": "Indian Infrastructure Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONjlUcGRfNnhQaFF3UkJyb2F3dG1aSDloRy13bmY5anpnN0hOX0Z2TFRwOVZldVVOeGNpYWsweVU2Q1U4U0dCUGdsMFczdzd2WDVQWWxybnp0b3owb2ZWdmlMbkpTRmFyNjN0YXM3LUZYdlhleDk3VnhJOE12M2cxeWNvQU0tYS1ma1pnRUt3Vm9ZU3ZLY2Q0b3pWYmExRno1eTdENE42S29oU0IyMFU0VW5JcFRsSzlwb2dB?oc=5"
+     },
+     {
+      "source": "W.Media",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOTJCUVZRQXVxOEN2SUcxX3NfSkViV1htVWhaUXlKV0VzWndnNlJrZmtIbzJnR2ljcE9RRFMtRVJTRldTTjFJRFBNWEQtd2VTdkI2SHpFek40Yk9uR1VVMGNSSGpCVFpjblBrREpCb3d4VWgxSkFkZVhrdUhFMkNESjVNa0NPcGpjN1E?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "1ff34e931c34",
+    "company": "apsez",
+    "what": "Adani Group is planning a ₹2-3 lakh crore investment over the next two decades in Gujarat's Mundra port, which includes plans for developing a new port facility.",
+    "why": "The long-term capital allocation cements Mundra's status as a central maritime hub for the group's logistics strategy.",
+    "brief": {
+     "happened": "The Adani Group is planning to invest between ₹2 lakh crore and ₹3 lakh crore over the next two decades in Gujarat. The plan entails expanding infrastructure at Mundra port alongside developing a new port facility within the state.",
+     "background": "Adani Ports currently operates commercial port terminals across Mundra, Hazira, and Dahej in Gujarat.",
+     "next": "Regulatory approvals and site selection details for the new port development.",
+     "numbers": [
+      "₹2-3 lakh crore proposed long-term investment",
+      "20-year planned investment horizon"
+     ],
+     "views": [
+      "BW Businessworld reports the group is planning a ₹2-3 lakh crore long-term investment in Mundra and a new Gujarat port"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "DPR submission and maritime board approvals for the new port location.",
+    "terms": [],
+    "title": "Adani Eyes Rs 3 Lakh Crore Investment In New Gujarat Port",
+    "url": "https://www.businessworld.in/article/adani-eyes-rs-3-lakh-crore-investment-in-new-gujarat-port-636706",
+    "source": "BW Businessworld",
+    "coverage": 12,
+    "also": [
+     {
+      "source": "https://smallcapspotlight.in/",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONTMyalRqT1lRbE1BcXlWZDJmZ284RUxGcWw2ai1DNk9PUlBoaXEtZEdON3pMcENHZGg5azVRYmM5M2JWS0tqeThheWZ0c1F5RWJaWnVNYndOT3VwYjBaRHpGWE5vVlZ5UmpqWkgxcGFwWEFwTTItY2p2NF9zTE9MWVVuRDVSTkc3NXg2cW5fazVBSlJ2QWtUYk0wVm1RVlBHWk00dFFzVXRndm1TeUFQc1hfMWJ2UWNwSDFrTUNLRFE2NHdnUnJXWEFzLUNqZGFCeFE?oc=5"
+     },
+     {
+      "source": "Rediff MoneyWiz",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUDllU2puUTlLNWFheVA3NWhXRG5Bd0c2bmlJQUVkZTZUZlZQaXJGYVExR215eGREWVJmUVZvbUU0cXlvTUpqWUw2M3ZOMU1WU2hsbmpuRkprM3ZKdUJwaEtzdjhYXy0zUjR1WGxXdGN1MlgxZno0dHo1dEtYbVI1b0VObXZMRzNFRlJWWExQUE5ub3gxeW9Fc1RCeFotUzdydlpfQ2tNSVh5SGJuMUJFQdIBtgFBVV95cUxOSXNvRWVQNmt6QXpVdnlrMDJVaHpZS3c5NTJ0dDJPOS14bnV2RUZEWGFiR01OYXFlOFdZZXNTcmxsRDcwZEt3Mm9FV3VFc1FTdnZ0Q0VWTUhXR1lmSGprMVNFY0lQTGdXTXhheHlSMnFzRXpVSXhYZEw5SWZxd2ZzS0FfT3RXa1NTQXcybDJ3TlpPbldWRVI5NWFXSXZ5V3h3ZXNUTmktaHBTNk5xbE5kQS1vR1VCQQ?oc=5"
+     },
+     {
+      "source": "Urban Acres",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9aVTFSNjdXcU5yeVVXRVVWTERKVno1TVhxYW5VRUNhdm9xNnRyWno1VlBBSGMtNk1XUXdrU0J1RHdPcFA5ZGtmdWVLU0VJQTlTcHc5NGtmeVIzZDdyNFRKMUJHY3J0TW9VRVdLeEZ5bFhDeVp4M2lLdEt3?oc=5"
+     },
+     {
+      "source": "Maritime Gateway",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUkdoeE9jLVpHb2NsN2lCX0JoWW45QWVPeVpzeGJQVDBqSDE2MmRkM0o1TTR5TnNjaWtNY2FPQzAwQTVoTFRRV0VjQkRzQlRaeDZUS05ObW9SYXhlVnNobWZlcVpJeGsxemdoaGlfMHk3clVNMHlIMzJsUmFCa3E5clI3R29LNlJkYXRHZjZLNU94TjZoVmtlRmMtY3pPQVI4Y3JhZHBTSDZ0cnNnUTIxVw?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "0f3939aa9faa",
+    "company": "group",
+    "what": "External Commercial Borrowing (ECB) registrations in India fell 26% in October, though Mavnu Investments Private Limited registered a $1.68 billion ECB from an IFSC financial institution to refinance existing offshore borrowings.",
+    "why": "It illustrates macro trends in overseas capital raising against global market volatility while highlighting large-scale IFSC-based refinancing.",
+    "brief": {
+     "happened": "In October 2026, total ECB registrations in India fell 26% amid global market volatility, recording 109 ECB registrations and one FCCB, all via the general permission route. Mavnu Investments Private Limited emerged as the single largest borrower during the month, registering an ECB of approximately $1.68 billion raised from an IFSC entity to refinance debt.",
+     "background": "The moderation reflects broader fluctuations in overseas funding conditions across global financial markets during October.",
+     "next": "Tracking foreign capital flows and ECB registration numbers in subsequent months.",
+     "numbers": [
+      "26% drop in October ECB registrations",
+      "$1.68 billion ECB registered by Mavnu Investments",
+      "109 ECB registrations and 1 FCCB registered in October"
+     ],
+     "views": [
+      "Moneycontrol reports global financial market volatility made overseas funding less predictable in October"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Trends in domestic vs international refinancing costs for corporate borrowers.",
+    "terms": [
+     "ECB",
+     "FCCB",
+     "IFSC"
+    ],
+    "title": "ECB registrations fall 26% in October as overseas borrowing moderates; Mavnu, Adani top list",
+    "url": "https://www.moneycontrol.com/news/business/banks/ecb-registrations-fall-26-in-october-as-overseas-borrowing-moderates-mavnu-adani-top-list-14098113.html/amp",
+    "source": "Moneycontrol.com",
+    "coverage": 2,
+    "also": [
+     {
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQblpFZEYzcXdHalNqa0ZTYlF2Z2djaU1vXzhBRkJYcUxnODd1bk9MWTY1Y3hIdGhmS0Z3MS1zSTdlT045WnhxbmI0TUFqWGl1YWhmMTJ3d2lDS2JSdGExRVFiTTlkeUJEUlJGYk1zRmd5WTZCMlZ1ekFlOW9Zc2NLWWNmVnV3OWdNWjJWdHlJdTZZTEIzaFRvQ2Qyc21QZ1NDa21XOHhxM0RISl9MU1M4V3FHUDNuTnJKdUphS2JUOXo0cUJyYTNNSGpXZGxfdEs0Z0kwekg4WDRhTnNFdmh2Q2FYRnlTVVk?oc=5"
+     }
+    ]
+   }
+  ],
+  "concept": {
+   "term": "External Commercial Borrowing (ECB)",
+   "explain": "External Commercial Borrowings are loans raised by eligible resident entities from non-resident lenders in foreign currency or Indian rupees. They allow domestic companies to tap international capital markets for long-term investments or refinancing. Today's news highlights a $1.68 billion ECB registered by Mavnu Investments to refinance debt amidst a 26% overall drop in October registrations."
+  },
+  "question": {
+   "q": "How does AdaniConneX's ₹1 lakh crore investment plan in Telangana align with the group's broader infrastructure strategy?",
+   "a": "It combines hyperscale digital infrastructure with green energy generation, enabling the group to capture expanding AI and cloud workloads while utilizing internal renewable energy synergies. This dual-infrastructure model optimizes capital efficiency and enhances operating margins through captive power supplies."
+  }
+ },
+ {
   "date": "2026-12-07",
   "headline": "Supreme Court backs Dharavi award while APSEZ secures Karanja Terminal acquisition",
   "summary": "The Supreme Court dismissed Seclink Technologies' challenge against the Dharavi tender cancellation, confirming the award to the Adani-led consortium, followed by high-level leadership meetings in Mumbai. Meanwhile, APSEZ secured NCLT approval to acquire Karanja Terminal for ₹682.01 crore under CIRP with plans for substantial follow-on investments.",
