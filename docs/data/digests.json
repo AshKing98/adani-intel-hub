@@ -1,5 +1,352 @@
 [
  {
+  "date": "2026-12-09",
+  "headline": "Adani Portfolio Spans New NCDs, Record Battery Storage, and Strategic Infrastructure Investments",
+  "summary": "Adani Group companies make major headlines across sectors on 09 December 2026, led by Adani Green's massive battery storage milestone at Khavda, Adani Enterprises' new NCD issue, and AdaniConneX's massive data centre investment in Telangana. Meanwhile, equity and legal updates span GQG Partners' stake sale in Adani Power, HUDCO financing for the Dharavi project, and a Delhi High Court trademark ruling involving Ambuja Cements.",
+  "stories": [
+   {
+    "id": "07a50cffd763",
+    "company": "agel",
+    "what": "Adani Green Energy scaled its operational Battery Energy Storage System capacity at Khavda, Gujarat, to 10.14 GWh, accounting for about 50% of India's operational grid-connected BESS capacity.",
+    "why": "Solidifies Khavda as the world's largest operational single-site BESS installation and highlights AGEL's rapid scaling capabilities in renewable infrastructure.",
+    "brief": {
+     "happened": "Adani Green Energy Limited announced on 08 December 2026 that it has scaled up its operational Battery Energy Storage System capacity at Khavda, Gujarat, to 10.14 gigawatt-hours from 6.63 gigawatt-hours in September 2026. The company achieved this within approximately 16 months of commencing on-site work. AGEL now accounts for nearly 50% of India's operational grid-connected BESS capacity, making the Khavda facility the world's largest operational single-site BESS installation.",
+     "background": "The expansion builds on AGEL's ongoing massive renewable energy development at Khavda, designed to integrate large-scale solar and wind generation with reliable energy storage.",
+     "next": "Further integration of storage capacity to match upcoming generation milestones at Khavda.",
+     "numbers": [
+      "10.14 gigawatt-hours operational BESS capacity",
+      "Up from 6.63 GWh in September 2026",
+      "~50% of India's operational grid-connected BESS capacity",
+      "Achieved within approximately 16 months of starting on-site work"
+     ],
+     "views": [
+      "Company says the latest expansion was commissioned in record time and cements Khavda's position globally."
+     ]
+    },
+    "evidence": "official",
+    "watch": "Pace of future BESS installations at Khavda",
+    "terms": [
+     "BESS",
+     "GWh"
+    ],
+    "title": "Adani Green Energy Crosses 10 GWh Battery Storage at Khavda, a Global First",
+    "url": "https://www.adani.com/newsroom/media-releases/adani-green-energy-crosses-10-gwh-battery-storage-at-khavda-a-global-first",
+    "source": "Adani newsroom · Adani Green Energy",
+    "coverage": 56,
+    "also": [
+     {
+      "source": "Adani",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVkJOUFUzTnhOQVNuSV9TSFphaXVadkxkbERVY1AycDRIczU4UXloMS1FZnVqVzZyZ3dXLW1takw0U01mM3RNZ0NiZEpPZjhEYW9aeTVpdGxMSldKWTg3LVl4ZzQ0RVctUGE5R1p1dVJuTHE2dXJWNFAtaDFxZi1aMURIaVFBTC1JX0xXaHpMZXdCUzdnQXV4OExTd2xZdk9USkVpNjV3a0pCYmNsX2tCYndoSHR6QVBIc2xfZw?oc=5"
+     },
+     {
+      "source": "Adani Green Energy Limited ☀",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYzJyTS04aUpKWmxlVmlaQUF2aXNNLXF6alBqZWFOQ3VwWDY0QWdFLXBTZWw4Sk9YZVhzNTZMWTRsUDNEdUJDWGZyeGxwSjE4RFBPNnBncW9pZ01WWFAxY1VKT0loYjJYckR1NU5DNWxZUVNDLVpWeXZaZFk1bjdOcURXcm0xOFhqb0lfMTd3VER6NXNpQjZWN2VFY2U2WmR5WHdzb2dvS1g0WWRjRUtKeXo2Q2ZpUzd3Q202WGhJMU5aQ25CQVRCU1NLdw?oc=5"
+     },
+     {
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/adani-green-s-khavda-battery-storage-capacity-crosses-10-gwh-milestone-126120800225_1.html"
+     },
+     {
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/adani-greens-khavda-project-hits-10-gwh-battery-storage-capacity/article71789994.ece"
+     }
+    ]
+   },
+   {
+    "id": "f356d82a9dc3",
+    "company": "dc",
+    "what": "Jeet Adani announced a ₹1 lakh crore investment in Telangana data centres through AdaniConneX, featuring a 406 MW hyperscale campus at Shadnagar near Hyderabad.",
+    "why": "Demonstrates the group's aggressive push into high-growth digital infrastructure and AI-ready data centre markets.",
+    "brief": {
+     "happened": "The Adani Group announced plans to invest ₹1 lakh crore in Telangana data centres through AdaniConneX, its 50:50 joint venture with EdgeConneX. The announcement was made by Jeet Adani, Director of Adani Airport Holdings, at the Telangana Global Summit on 07 December 2026. The expansion includes a 406-megawatt hyperscale data centre campus at Shadnagar, near Hyderabad.",
+     "background": "AdaniConneX was formed as a 50:50 joint venture between the Adani Group and EdgeConneX to build a pan-Indian network of green data centres.",
+     "next": "Phased rollout of construction and power procurement for the Shadnagar campus.",
+     "numbers": [
+      "₹1 lakh crore proposed investment",
+      "406-megawatt hyperscale data centre campus at Shadnagar",
+      "50:50 joint venture between Adani Group and EdgeConneX"
+     ],
+     "views": [
+      "Business Today reports the investment announcement was made by Jeet Adani at the Telangana Global Summit."
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Execution timelines for the Shadnagar data centre campus",
+    "terms": [
+     "Hyperscale",
+     "MW"
+    ],
+    "title": "Adani Group to invest Rs 1 lakh crore in Telangana data centres; check stock reaction",
+    "url": "https://www.businesstoday.in/markets/stocks/story/adani-group-to-invest-rs-1-lakh-crore-in-telangana-data-centres-check-stock-reaction-571788-2026-12-08",
+    "source": "Business Today",
+    "coverage": 5,
+    "also": [
+     {
+      "source": "The Federal",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWjdKY2hsUGd6d2hIbHBnNC11UUhDZFdnalN1cGFUMzdocXNoQWRUMFNpLWlrVk94SE10cUJwVHpTdjJER0V6U2ZyZzh5V3VzRGF5X3dPcUY2VzFvcEZPd2RMcFVHZkhreXR5UmU3SnhKY0xhQnU1RnF0NFVFWTg3aC1vQmFZTWRkeWxQejIyUEx5LVFxNUpwUERRa2hHZU5pUUtNd21GYUE2czIzWFBTY1dMZW4ySHVvWEE?oc=5"
+     },
+     {
+      "source": "DQ",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOa00wTzdXLXBCR2R0ekdjLTMzMjlsamNLWW9iamtIQ3AwMXRxN242SjNKQ2NoMnZZaVJXNGZ5aVdYblhkXzJzazJ2Q0ZPbkNUU215eG5vMzl3OHRBRVNBczFUeUNvbUtZb2syME1Ea0dkWXd6amU3bnBPR1V1Z2l6M0NtSk1MSGtXOWoxZHFCck1SdUlXZGozRmxKSXpOUTJMb0xj0gGjAUFVX3lxTE5rTTBPN1ctcEJHZHR6R2MtMzMyOWxqY0tZb2Jqa0hDcDAxdHE3bjZKM0pDY2gydllpUlc0ZnlpV1huWGRfMnNrMnZDRk9uQ1RTbXl4bm8zOXc4dEFFU0FzMVR5Q29tS1lvazIwTURrR2RZd3pqZTducE9HVXVnaXozQ21KTUxIa1c5ajFkcUJyTVJ1SVdkajNGbEpJek5RMkxvTGM?oc=5"
+     },
+     {
+      "source": "The Hans India",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWndHUmR3ZGtVX3BhWVZ4MW1KaEtQSlJDb1BvUWIxMlFiRVlRa0VmWlF6Y3A4UXFsM1ZFY0dva3ExdFhoN3RmU2dmWWdJZU1MbGxacmtOZ3lTSXBrSGZpaEhSaXFfR2ZmUHc4SVYtYVFkRGc2WVcycDY3SW4tNk9nM0lORldBZUlTbzFGZEpYU3R1a2pZVTdVNnNjSlVSYW92RjdOUmxyWXEwQVd4YUI0bGxDVdIBswFBVV95cUxQWndHUmR3ZGtVX3BhWVZ4MW1KaEtQSlJDb1BvUWIxMlFiRVlRa0VmWlF6Y3A4UXFsM1ZFY0dva3ExdFhoN3RmU2dmWWdJZU1MbGxacmtOZ3lTSXBrSGZpaEhSaXFfR2ZmUHc4SVYtYVFkRGc2WVcycDY3SW4tNk9nM0lORldBZUlTbzFGZEpYU3R1a2pZVTdVNnNjSlVSYW92RjdOUmxyWXEwQVd4YUI0bGxDVQ?oc=5"
+     },
+     {
+      "source": "Dailyhunt",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQWDdRWEc1YkFmaW1XZTNMbFZtQXQzbzhTbXhBV2JmOUhzMkVKdWxvVi1sYTJFOEhCZHAtbGE4aGVuWTA1M2R2dFlYQ3lucGhjWC1mb2lQRGVIYURlTlUxQkdPQS1VTmRRVlZqYnMzaVB1Xy1FMUw4OGFpY3VLTmRxdmF0WkZiUTk5MHhRc3pIMWp0c3FOQm1aRlF4azN4REpvdlBxYUdmVXlPeXprRlhMNXlqZnRGa2RNb0tMYTFKdE5IdDFkMVJxZnhxWFlsaVpreVk1OUFFaEYzb0tXVERONTdMckE4cnNCWmU0ZU9YTXZMdndUc1RnNmVHRThXaUxjODZEVXFLMHVObjlsZUFkRDBNOG1pV3gtZ0UtbjJjWEo5S0JoVl9CNzB6ZWY2YWxXaUlyLUY5ZzN4Yjg?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "4d39966d4ec8",
+    "company": "power",
+    "what": "GQG Partners sold approximately a 3% to 3.6% stake in Adani Power for ₹10,153 crore via block deals on the National Stock Exchange.",
+    "why": "Reflects large-scale institutional rebalancing in Adani Power following substantial multi-year stock appreciation, with domestic mutual funds stepping in as buyers.",
+    "brief": {
+     "happened": "GQG Partners sold about 694 million shares representing roughly 3.6% of Adani Power's equity on Tuesday in Mumbai at an average price of ₹181.12 apiece on the National Stock Exchange, with total transaction value reported around ₹10,153 crore. Sources indicated that domestic mutual funds were the likely buyers, while Adani Power's stock experienced an intraday drop of up to 8.9% before paring losses.",
+     "background": "GQG had built a major stake in Adani Group companies starting from August 2023, and had trimmed its holdings through multiple transactions.",
+     "next": "Updated shareholding patterns reflecting institutional ownership changes.",
+     "numbers": [
+      "₹10,153 crore total transaction value",
+      "~694 million shares sold (~3.6% equity)",
+      "₹181.12 average price per share on NSE",
+      "Up to 8.9% intraday stock drop"
+     ],
+     "views": [
+      "CNBCTV18 and BW Businessworld report that domestic mutual funds are the likely buyers of the stake."
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Subsequent shareholding disclosures",
+    "terms": [
+     "NSE",
+     "Block deal"
+    ],
+    "title": "GQG Partners sells 3% stake in Adani Power for ₹10,153 crore: Exclusive",
+    "url": "https://www.cnbctv18.com/market/adani-power-share-price-block-deal-13650-crore-large-foreign-fund-likely-seller-exclusive-buyer-shareholding-20050263.htm",
+    "source": "CNBCTV18",
+    "coverage": 21,
+    "also": [
+     {
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/gqg-is-said-to-sell-adani-power-shares-worth-135-billion/article71791881.ece"
+     },
+     {
+      "source": "BW Businessworld",
+      "url": "https://www.businessworld.in/article/gqg-exiting-india-takes-over-adani-637193"
+     },
+     {
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-sells-adani-power-shares-worth-over-rs-10000-crore/articleshow/136577049.cms"
+     },
+     {
+      "source": "CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOaExIZVdDLTBFempOYURQR3d6OGh0RGpjRmExNVVVbWk3c21BZU5IbS1iYjk4T2daU3JTQ2NDYm1sWFc0V0pUSmc2MEpjdFVmUlY2bmtSWmNQTUUtU25RSVhuT3RYd0JodUVBeXFhX193OFFVWDhVc2tlX2QtOC15WHNxUlJ2THAzSm1wUEROOHJOX2Roa01jd3VveXNRaE9OUFBKdG9YSi02ZklRZ19rRzlkNHZMZzc4YUQtcmVLOVUyUUZFaklXbUlqV0hOdFlhQ0o0d3I1LVBuME5CZEdOLXZQcXdDRWQ00gHuAUFVX3lxTFB0cGR1ZHFWTFFNYzF4RkFQWWdJdGlKTk5ScW8tcnBmcVNqUnVhUVdRNUdSOHNkRnJYdVV3Vi1uRVJoNmJIWTQzaU5fRW9vbUIzc1NMS3ppSWpxb2lONEt1TkVhcXFqQTNJY0s1MDU0eXA2R3d4REFxbEQ1a2F5dmdCalRvbllIdEJwdXVXMWs2b3hfOThtYjVGYWNKT21iUk10Nm9pS01lWGo1MjRIYldSVl84a0JtVnluZDQyWFIxVVdvTWR2NzFERjE3emthR1pYYV90ajlqdkxPbGl3U01OTjdubi1BMTRNZ3B6VkE?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "7e89a22323b3",
+    "company": "group",
+    "what": "Adani Urban Developers secured a ₹5,000-crore term loan from state-owned HUDCO to finance the first phase of the Dharavi Redevelopment Project.",
+    "why": "Securing domestic institutional debt validates the social infrastructure project's commercial viability and reduces reliance on foreign capital.",
+    "brief": {
+     "happened": "Adani Urban Developers Pvt Ltd secured a ₹5,000-crore term loan from Housing and Urban Development Corporation Ltd (HUDCO) to finance the first phase of the Dharavi Redevelopment Project in Mumbai. The funding will be disbursed in phases as the project progresses. The slum redevelopment programme spans 621 acres within the Dharavi notified area including railway land, and 541 acres across multiple locations in the Mumbai Metropolitan Region.",
+     "background": "The Government of Maharashtra has accorded the Dharavi Redevelopment Project the status of a 'vital public purpose and special Project'.",
+     "next": "Phased disbursement of funds aligned with project progression.",
+     "numbers": [
+      "₹5,000-crore term loan from HUDCO",
+      "621 acres within Dharavi notified area",
+      "541 acres across multiple MMR locations"
+     ],
+     "views": [
+      "Company spokesperson says the funding shows Indian institutions have the capacity and confidence to back social rejuvenation projects of this scale."
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Project execution milestones for Phase 1",
+    "terms": [
+     "Term loan"
+    ],
+    "title": "Adani group secures ₹5,000 crore loan from HUDCO for Dharavi project",
+    "url": "https://www.thehindubusinessline.com/companies/adani-group-secures-5000-crore-loan-from-hudco-for-dharavi-project/article71792496.ece",
+    "source": "The Hindu BusinessLine",
+    "coverage": 10,
+    "also": [
+     {
+      "source": "Fortune India",
+      "url": "https://www.fortuneindia.com/real-estate/adanis-dharavi-redevelopment-project-gets-5000-crore-loan-from-hudco/174656"
+     },
+     {
+      "source": "CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVXZ5NnozaS1YOEp0Z3otTjJ3UDNoaklGWTBrQVFha3dRREhDQ2NRc19RWkhGTGVrSGdyMEZHMzVEcy1MQnZNRlpUQk12dmloS25UQ2p1eHVJWW53dFI4OEw4LUREV1FSdFd3bkhkQXpucUphd3dwWnlGZTQzZmZESjVxYmhvTm9vaWw5SVJ4V3llS2huVUcyRFRJcUg4bm0wR2d0SGl5Wmw0T2drYWozbldrWdIBuAFBVV95cUxOMVZZLUs5OVhnb0lkblU0NU9rVGcwZUM2bGhHYzRFUzNVMEtKT3pod2Zmam1IQ3BsU2hUSjI2ald6ZnBlSEpaX1dNMThhdDhuOHl4czVfNE50Nm5WYVhzRHdvX2tNVXFIVDNma05LcGJDY0dhLUNZYWxnQWU3U3BzRHdBenVsUEZpbFFjVTRxMnQxU3paUXZ3Wm42WnVvX3R5bzV4SExQODJrNVBwdG9tR1dKVkdOdU92?oc=5"
+     },
+     {
+      "source": "Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeEF1TE1rRUtsekU0Z3dPRFRzOEN1bEt5ZFpySllpay1TOFM1Yms2akNUMDRGcFJmRURBWGQ1ZDU1ZF96V0NZaXlFTGpaV01GMVdJTF9VT2tHVFB4b1RJVUVnd1hxdGZJMGMtOGduMHI4bUd0UEVDaGhZc2pxRGxOdlFDSEtmZEZrb2JRVjhSN1BObk5zVDlHdWk3RUtZc2ZOODR1LVpvX3FjOXhJdlhoelF1ZG01Q2pWblk2RFpVc2ZoMGlncS1Xd0hGR1dtMW0zZFN6RNIB2gFBVV95cUxPdnJFWmZCNjlaY2xZYWZPZS11MWZ6Y05uYllfM0tZUWVNMko1bmxoSzJqQzhmSVFabHNKby00VFFGR1JaNGRNbXRVV3pJdUtxRDBBNWhGWDlzamliTm4zQkQ5b0k0dDZqc1FMUjBZRDhpNHRrdTNwbF9jTXBPSW5OdWphS3p2d3ZRbHF3a0daZi1TeWpDS3Q2LV9mYWt5Zy1qNzR0SVg3Zm1zQjFSWXN0ZFNINEowUG1XaDB6bTN6LWVReEtIZldCR0QwQm5ZbzNJS2lod29zMXR3QQ?oc=5"
+     },
+     {
+      "source": "BW Businessworld",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNDZWZnowMURhcmU1M09yV29oQTRKYTRjM19mWjhmODBmaS1RbEJHeEdYZldXYnFRbk10akR3TU5PZG9BMU1mbHRkZXowYW1jTS1UOG9BdnRxeHN3MnhMbm40djdPdXRLZUxSaUJOMHZZTHZJb3BHV3B5eXBsWUM5YzdkOGk0RlBUX080RHlVY2xyQV8xWTBYZVROcDZNejF6SENISkVn?oc=5"
+     },
+     {
+      "source": "Billionaires.Africa",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeGs5TGtoMkJTUndTdzNJTmVHTWNmT2lnaEFKeUFRalFqTHhBSFhtM25QRVZYd2VTSnhlRWdLcnQ1RC1YVlhBSTJPbVBWMUVxYVJQMlJxbk53WWx1b0ZNOVpXTFNkS3ZhY0RlN3QwS2FIMmpxMDBVVE4wdFVLU2FfT0Y5aXFpaDNIcXRDOTAtS1JZdFpwQzNDYUZNaldrZ3diRk1mc01IcG1aNVQyUDN0bHg2MGJacnNZREVkeWFGeDh1MTR0ckIxUDltM3h1MFdSS2doOW1R?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "9924350aaf92",
+    "company": "ael",
+    "what": "Adani Enterprises announced the launch of its 4th public issue of secured, rated, listed non-convertible debentures to raise up to ₹1,000 crore, offering up to 9.25% per annum.",
+    "why": "Diversifies the flagship incubator's funding sources by actively engaging retail and non-institutional investors in India's corporate bond market.",
+    "brief": {
+     "happened": "Adani Enterprises Limited announced the launch of its fourth public issuance of secured, rated, listed, redeemable non-convertible debentures to raise up to ₹1,000 crore, offering up to 9.25% per annum. AEL is the flagship company of the Adani Group and India's largest listed business incubator.",
+     "background": "AEL has a long track record of incubating sustainable infrastructure businesses since 1993 and routinely utilizes domestic debt markets for capital raising.",
+     "next": "Opening and subscription tracking of the NCD public issue.",
+     "numbers": [
+      "₹1,000 crore public issue size",
+      "Up to 9.25% per annum return",
+      "4th public NCD issuance for AEL"
+     ],
+     "views": [
+      "Company says the launch reflects its continued commitment to deepening India's corporate bond market and engaging retail investors."
+     ]
+    },
+    "evidence": "official",
+    "watch": "Retail subscription levels for the NCD issue",
+    "terms": [
+     "NCD",
+     "Incubator"
+    ],
+    "title": "Adani Enterprises to launch its 4th public issue of NCDs of ₹1,000 crore, offering up to 9.25% per annum*",
+    "url": "https://www.adani.com/newsroom/media-releases/adani-enterprises-to-launch-its-4th-public-issue-of-ncds-of-1000-crore",
+    "source": "Adani newsroom · Adani Enterprises Ltd",
+    "coverage": 45,
+    "also": [
+     {
+      "source": "Adani",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTE1WX2ltVWlIV1RoUGdId1FuTC1CN21qTl8yTnRWcXBMWVZMdUVjOEhVc0ZPM0RqeVhQMzFlTnBoeHNCYjhMMGEwT2xkbTVEUFdSQlVXVHpTTHZ3ODlEV3lVckFsbWl6TUh6MmVhTDkzVEdNdFRXUENSbktIRVNWX2lTQzlodXhDeGtDNFRqZlZFcHd1Y0NKVHpjOGlqSGxJRTlMYURiUHdseVl6OGlzYWhPcG9vMlk?oc=5"
+     },
+     {
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/adani-enterprises-to-raise-1-000-crore-through-fourth-public-bond-issue-126120700213_1.html"
+     },
+     {
+      "source": "Fortune India",
+      "url": "https://www.fortuneindia.com/markets/adani-enterprises-announces-fourth-public-debt-issue-seeks-to-raise-up-to-1000-crore/174206"
+     },
+     {
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Industry/adani-enterprises-to-tap-corporate-bond-market-with-ncd-issue-of-1000-crore/article71785765.ece"
+     }
+    ]
+   },
+   {
+    "id": "280b6d8060e5",
+    "company": "power",
+    "what": "Bernstein report identifies Adani Power as best-positioned to benefit from surging evening electricity spot prices projected at ₹15 per unit in 2027.",
+    "why": "Highlights strong sectoral tailwinds for thermal generation assets as DISCOMs scramble to secure peak-hour power.",
+    "brief": {
+     "happened": "According to a report by Bernstein, evening electricity prices in India's bilateral power market could reach around Rs 15 per unit in 2027, driven by high demand from distribution companies to meet peak requirements. The brokerage identified Adani Power as the best-positioned company to benefit due to its generation capacity and the upcoming commissioning of its Korba plant. Demand from DISCOMs to secure electricity for 2027 is at its highest level in five years.",
+     "background": "Power availability remains constrained across India, with several bilateral bids failing to attract sufficient suppliers even at high tariffs.",
+     "next": "Commissioning of the Korba plant in the coming months.",
+     "numbers": [
+      "Rs 15 per unit projected evening power prices for 2027",
+      "Demand at a 5-year high"
+     ],
+     "views": [
+      "Bernstein reports that Adani Power's Korba plant commissioning puts it in an optimal position to capture high bilateral tariffs."
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Bilateral power market tariffs and Korba plant commissioning",
+    "terms": [
+     "DISCOM",
+     "Bilateral market"
+    ],
+    "title": "Adani Power Best Placed To Gain From Rs 15 Evening Power Prices: Report",
+    "url": "https://www.businessworld.in/article/adani-power-best-placed-to-gain-from-rs-15-evening-power-prices-report-637306",
+    "source": "BW Businessworld",
+    "coverage": 5,
+    "also": [
+     {
+      "source": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPUEI4VHVfS2NzdnZzV3JzWjBKOEwyWU9JZHg5T0NBUC1mdTMyd1NpX3otOXZMbTc1eHlhLXdBblo5S1JZSUd1b0RRN1ZYUHFKOFJwSEhabEl5NjRtazhXZ0dSbEJLWWo2NFNMazZMWDhxclhrbWJwN2JDUGU5eHBIM1ExS1NoZHNFMjY4RGpDclc4cVI0SldVc0dXakxlSU9ueHFoVGJWTDZsOFRjMzZ3WUdtaTliVWRXSkFUcHpnY1ozUG93czY4VDlLRHE2NVZST0ZKblRKQlpsU1Q3M0RKTzRRS0tQUU5ad0o2T2wyUzdxZnBRWUVsRmI5QUF6eG0wRmVBUtIB_gFBVV95cUxPbVRpODBmbEVmNmdTcUk5RThDWWtqa2UyZVh1dzBkWTgzaHZXanhhNzVEbFM5azJQbFYyMGpEUXlHN0hLT19XVGkxNjlEbzg4M1pzeWlFTERwT0lVcW1iSUNNbFFjeHFRdzk5V253VTVMN2o1ai15TkJwMUtaZEpqUm15NHVYc29pQk5ZbzVkd3pqdHlLVnNRRnp2ZXRIcFFyYmFCMms1MnhKS1ExdWZmY0RTZE1ISkh6QUlQZ1JsQ3dNQkdyZHFNblRRWmhMaXRwZ0laVjN6VG82Y1dLQlktLXIwTlcyVEcxTUtRWWNmN0JUdmtpUnd4YlFFMUl5dw?oc=5"
+     },
+     {
+      "source": "Livemint",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZ1EyS1JVSGxONFItMUtkcW9aOTd6RHNCdld1ZlZScVppNVY2dnZnQnZOMkVNcVVHdWo1bVVXOHM5YmROcmJXZFQ0cVJwODI1czhHQm0xczUya1lGY0lZcmVNQ0stc1ZCQ0FMX1I4Nl8yd0E4T2FzcFZEdXhGQkRCeFZHVDhqZ0JxVjFPSm5QcHlNRS1mVkVJYjdjcGx3Z3NEMVhMWElCcndkWFpfakU4NjBUczhmNTh6bk5qd085NE1xY2luVTlLeEUxaXRiNmYtMzVISW1nWXI4Rk1zMmh4MW1wN19oazJaUVhzOG4yTEpzWDZHaC1YTkp0ZXAzRVXSAYQCQVVfeXFMUHY1ZTNLcGFHcjNOMlBMUENjTF9jV1RjUXc3LUYwYVNHVmZiWUtDWDBQZzhKLWtLVTQtRjFLNGJEcHdUb2ZEc3JIYkVuWGNrMGRPakpWZmI1SXhmYVAyZmVHTFZnZGxsYlVwUmhMSFZvWEpGT3ZjSkJVdDhMNnJKV3c3eTVNSFlKQzdJSHNlTXdqVW9OSzhLT1VvVWVkbm5GbENtLTJZWk9QUXMwa3J5bE1JMy1meHZDa1pRMGR1QzlwVmZkcVFlaHlSZDN3N29jaVQ3aW9sMW1wNXV1SGxtNkhwQjVheEozRWZPNGV3NGhMUFJiMHBLODFWX1hBTGxJYlJHaTM?oc=5"
+     },
+     {
+      "source": "The Tribune",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcm9veERSMUVzMmY5OEFScDdiUmtqTl81OHVpZ0ZfeTk3eU1EMWFuQUhGd2VDdEpUNlFrN2tmaDdRd1doTWxLQV84M3I4WmhDSWtneS1nTWVXSkNDbU8yQl9rVzFUT2ViR3hMLWYyMTU5dUlTODJGem1NZUtFbEVHdG0zNnBmSXFqa0N1RXllRHp3ZkVZYTBVd3hzQlo3RXh0ZG1LUThLbUYzQTlwRlFQWFk2MDZERkVYZWFMN0RyR19zd01hekFTSkctNkxCT2xrYkHSAdIBQVVfeXFMTXJvb3hEUjFFczJmOThBUnA3YlJrak5fNTh1aWdGX3k5N3lNRDFhbkFIRndlQ3RKVDZRazdrZmg3UXdXaE1sS0FfODNyOFpoQ0lrZ3ktZ01lV0pDQ21PMkJfa1cxVE9lYkd4TC1mMjE1OXVJUzgyRnptTWVLRWxFR3RtMzZwZklxamtDdUV5ZUR6d2ZFWWEwVXd4c0JaN0V4dGRtS1E4S21GM0E5cEZRUFhZNjA2REZFWGVhTDdEckdfc3dNYXpBU0pHLTZMQk9sa2JB?oc=5"
+     },
+     {
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONTJ1bnhtb2h1Tl9rT1NvUjNEYnRXM09fdzBjbzJzTW9HYnNVakRPQkZNZGpHUzhaQldyemk0T3VMYlBIOG8zODR4cTE3a3JVa2FjMm1SZEJyTWM2dTBLLWZaRTg0M2htQ3JXS2xsb0M1Mnk3RVl2RUhOelpwemNhV3gtaWVpeC10ZXNhWjZEaGZfYkMwUUdPZ3ppdFl3YUtlalhVTzFuOGpQb3Q2d3N1UnpHeThMMmZnaFh6QWRKWEtWWDVnb1E?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "6e198a44b2c1",
+    "company": "cement",
+    "what": "Delhi High Court dismissed Ambuja Cements' interim trademark infringement plea against JSW Cement concerning the 'Jal Kavach' brand name.",
+    "why": "Allows competitor JSW Cement to continue selling under the branding while the substantive trademark lawsuit proceeds.",
+    "brief": {
+     "happened": "The Delhi High Court dismissed Ambuja Cements Limited's interim plea against JSW Cement Limited regarding the use of the 'Jal Kavach' trademark for water-repellent cement products. Justice Jyoti Singh ruled that there was insufficient preliminary evidence of trademark infringement or passing off, permitting JSW Cement to continue sales under the branding. The underlying trademark lawsuit remains pending.",
+     "background": "Ambuja Cements registered its 'Ambuja Kawach' trademark in 2019 and commercialized it in 2020, whereas the dispute arose after JSW launched its product in July 2025.",
+     "next": "Continuation of the main trademark lawsuit before the Delhi High Court.",
+     "numbers": [
+      "2019 registration year for Ambuja Kawach",
+      "July 2025 launch for JSW Cement CHD Jal Kavach"
+     ],
+     "views": [
+      "Delhi High Court states no case of infringement or passing off is made out in its prima facie opinion."
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Final hearings in the trademark infringement suit",
+    "terms": [
+     "Passing off",
+     "Interim plea"
+    ],
+    "title": "Big win for JSW Cement: Delhi High Court rejects Ambuja Cements' interim plea over ‘Jal Kavach’ trademark",
+    "url": "https://www.livemint.com/companies/news/big-win-for-jsw-cement-delhi-high-court-rejects-ambuja-cements-interim-plea-over-jal-kavach-trademark-11796712890197.html",
+    "source": "Mint",
+    "coverage": 10,
+    "also": [
+     {
+      "source": "Livemint",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQWjdqQkdWUEFGYXJCM3NWck9PVlRDWG9VNWU5UFpDeFl4dkdMMmRjcTJudFhIeWRnZ2FUNmFzeS1McDh4dzR2ZVpieThEVmpKQ1ctTjhrNmNPckQzeHcyd19jSmktaTRLZlFZLTZPY2RGTWMwRUdGbW9QdlFZUF9EMVE4S0t6eVgxNmI1aHN6SHNLcG5oanVwcFFYdDJ4RmZqbk5TWjYyblB2a0FpTzRsbTJzYy1FMlZvdHNsbmJEZjVMcDBPVzNWR1N1cnM2Q2lGQVh1RXFxMWRsTnV2YnNpSEt6MjZlczB6emlUV2NCd3FmdVHSAfgBQVVfeXFMTWhBOFF6ZUpKbjlqTkFqT1NWVEhMQ1ZUNDdrakhvMWU3R2tDNVI3S2dXU25zOE5PWmpNNlpoaEk5TzdlUXF4WVZuMFZLQU9SaVFmR2YyMEY4ZUVVMEp2cDNYVFJBa0RXNjVueUt0ZFNtRElkSWZ3Wl82VTUwa2FUTlZRLUk5aV9FT2VGWXBfQTlHUDItTDIwVGlPTkZ5UEFSdHBWWmhuUXFNYWs2Y2RDUk5ZaWEweTd1WDUtQnRmQ2NtYzIyTjVSc2dUWTVELTJtVlBNazB1NURUdndYd1hPY3VmaDhRV3d2c1RHOTB6cm45dkJLRTV5b0Q?oc=5"
+     },
+     {
+      "source": "Bar and Bench",
+      "url": "https://www.barandbench.com/news/litigation/delhi-high-court-rejects-adani-ambuja-cements-plea-to-restrain-jsw-from-using-jal-kavach-trademark"
+     },
+     {
+      "source": "askfuzz.ai",
+      "url": "https://askfuzz.ai/discover/news/companies/delhi-hc-rejects-ambujas-plea-against-jsw-cements-jal-kavach"
+     },
+     {
+      "source": "LawChakra",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBOTk83T0duV3hMMWRTMVM2QlB2SkJROVFjQUdOUy0yVF9LQ2NPVnhmVlBRaFVrbXZndFFKQzhfazNRTW9ETmlZcnNmb0FEUnlXZDRHZE1lLTU1VFBoNzFiT2VrMkVDUHlUWlpTLUMxY2J5SmItQXZ0SHVB?oc=5"
+     }
+    ]
+   }
+  ],
+  "concept": {
+   "term": "Battery Energy Storage System (BESS)",
+   "explain": "A Battery Energy Storage System stores electrical energy from the grid or power plants—typically generated by intermittent renewable sources like solar and wind—and discharges it when demand peaks or generation drops. As illustrated by Adani Green Energy scaling its Khavda facility to 10.14 GWh, utility-scale BESS is crucial for transforming volatile green generation into firm, dispatchable power capable of supporting grid stability."
+  },
+  "question": {
+   "q": "How does Adani Green Energy's 10.14 GWh BESS milestone at Khavda impact the group's renewable energy strategy and grid integration?",
+   "a": "The milestone gives AGEL nearly half of India's operational grid-connected battery storage capacity and establishes Khavda as the world's largest single-site BESS installation. This massive storage capacity solves the intermittency challenge of solar and wind generation, enabling AGEL to supply firm, dispatchable green power and capture premium peak-hour tariffs."
+  }
+ },
+ {
   "date": "2026-12-08",
   "headline": "Adani Group plans major investments in data centers, ports, and bond offerings.",
   "summary": "Adani Group announced plans for a ₹1 lakh crore data center commitment in Telangana and an AI data center partnership with Microsoft in Dholera. The group is also pursuing port infrastructure developments at Karanja and Mundra alongside a new public bond issue by Adani Enterprises.",

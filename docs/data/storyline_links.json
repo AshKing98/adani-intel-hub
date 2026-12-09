@@ -21,6 +21,22 @@
  "carmichael": [],
  "khavda": [
   {
+   "id": "f34bfe892e50",
+   "title": "Adani Green commissions 3,510 MWh of BESS capacity at Khavda",
+   "source": "Powerline Magazine",
+   "tier": "independent",
+   "date": "2026-12-08T10:21:39+05:30",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVUFQbXRIbW1tUHJkNHpjTm1lbUxxT2hnQjNaYWlXOVVIVHNibzRRMVBCRXdXd0QxWURTdnpoc0QxOE4yR0dnODJDRlRjR3VYcl8zaGtYbkZndGNrOFNLSDl4R1VZOUNBUmVycDhfUUdpT0V6NFdfZ2tlUWdBOFluQmZWU3JNYy1tLVlxZWxuZUt6TGhUdFhxNXZzLVhBdzA?oc=5"
+  },
+  {
+   "id": "07a50cffd763",
+   "title": "Adani Green Energy Crosses 10 GWh Battery Storage at Khavda, a Global First",
+   "source": "Adani newsroom · Adani Green Energy",
+   "tier": "official",
+   "date": "2026-12-08T00:00:00+05:30",
+   "url": "https://www.adani.com/newsroom/media-releases/adani-green-energy-crosses-10-gwh-battery-storage-at-khavda-a-global-first"
+  },
+  {
    "id": "0301f14b4453",
    "title": "Khavda grid scare: Adani's Chinese equipment supplier in spotlight after May failure",
    "source": "Mint",
@@ -78,20 +94,12 @@
  ],
  "dharavi": [
   {
-   "id": "b30fcacedf7a",
-   "title": "The Legal Rearview: SC clears Adani's Dharavi project; NCLAT orders Rs 1,571-crore Jet Airways...",
-   "source": "Moneycontrol.com",
+   "id": "7e89a22323b3",
+   "title": "Adani group secures ₹5,000 crore loan from HUDCO for Dharavi project",
+   "source": "The Hindu BusinessLine",
    "tier": "independent",
-   "date": "2026-12-06T14:02:35+05:30",
-   "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPWUVZNGk1TXpaeUx3NDNybDIySXk3WmNrUWNhSHBHdFF2MW9jN0ZiREYwVVFMclZqUTBoa1JNVUVydnFWYU5lZlB6cE80WVRJekhQaHc1YUx0RjhfZmZva0dKRkFwOXVFVzNVLURvbEgydUJwSHlCaEZXb0swZzFmUDRxenEzMi1TeXJacnpoLWlOck9hdHFBXzEtaXhzNVJrVTh3alAwVGptNUlid2xUMFpkb2locEdsNlhjMWJxbjZ6cWF6ZmVzSTVBSDRhdGFoZmZVRHR5OXFMUWMwYUdoVUNTRjYyMnlUX2NsMjdEelktcHpYTzlmRDdCSG13X3FwUVBhRFFYRnRkcGc4dVBud2J3WlRHM2xSN1BOeHFHdzV5b0xVUU5wdNIBrgJBVV95cUxQM3RPT3NjaHdqVmdncUkzZTBpdXBjVDBmMWNEdVVwZmFHNUxncWRpVWNSV3hiZkJGdmRIZ1JKV3U0U25Lakt6U0kyTXVLV0hOaTUxRlItaDRLeUt6UkR3cDh4UnNSVEtHQ2RQUTFjZTI2WThZU3U2NHItRTRZZTRhRzJJNVdqamRuRmxLVTZNUnhkTlE5VDlUQUcySmk3OEk2M1lFdTdjQVlkRVRSSlJJZkxZYkZ1Wi1PUldyNGdCM1VkbzhZYUtqZWUtVXI5dGRhLWMzWnpzeDJnV0d5eUhtUXdRZkxWN0JUUU1CRERWTk42MTdNbVRhUEdPRmJSM0NqQTVyUGVlTmd5RDVQM0pfTlIwc1VJSE9FR1lUSjkwd1ZfSWZIQ0ZERnphSnY3UQ?oc=5"
-  },
-  {
-   "id": "7814d5f9c827",
-   "title": "Adani gets last word in Dharavi bidding battle as SC upholds tender reset, rejects malice claims",
-   "source": "ThePrint",
-   "tier": "independent",
-   "date": "2026-12-06T14:00:29+05:30",
-   "url": "https://www.barandbench.com/news/litigation/delhi-high-court-rejects-adani-ambuja-cements-plea-to-restrain-jsw-from-using-jal-kavach-trademark"
+   "date": "2026-12-08T06:29:00+05:30",
+   "url": "https://www.thehindubusinessline.com/companies/adani-group-secures-5000-crore-loan-from-hudco-for-dharavi-project/article71792496.ece"
   },
   {
    "id": "b3b33b1806eb",
@@ -100,17 +108,41 @@
    "tier": "independent",
    "date": "2026-12-05T12:15:41+05:30",
    "url": "https://theprint.in/india/industrialist-gautam-adani-meets-fadnavis-shinde/3118388/?amp"
-  },
-  {
-   "id": "a78e9a5e6bd6",
-   "title": "Adani gets Supreme Court relief in Dharavi redevelopment project, UAE-based Seclink’s plea dismissed",
-   "source": "Telegraph India",
-   "tier": "independent",
-   "date": "2026-12-04T01:42:00+05:30",
-   "url": "https://www.newindianexpress.com/india/2026/Dec/04/supreme-court-junks-seclinks-plea-clears-way-for-adanis-dharavi-redevelopment"
   }
  ],
  "debt-funding": [
+  {
+   "id": "bbb3359d86af",
+   "title": "Adani Energy in early talks for up to $500 million dollar bond issue, sources say",
+   "source": "bfsi.economictimes.indiatimes.com",
+   "tier": "independent",
+   "date": "2026-12-09T03:46:08+05:30",
+   "url": "https://bfsi.economictimes.indiatimes.com/news/adani-energy-in-early-talks-for-up-to-500-million-dollar-bond-issue-sources-say/108126440?frmsrc\\u003damp_news_bookmark\\u0026bookmarid\\u003d108126440"
+  },
+  {
+   "id": "44f2b3d1be36",
+   "title": "Top 10@10: Adani Power’s $1 billion stake sale, Starlink roadblock, Scotch tariff tensions",
+   "source": "CNBC TV18",
+   "tier": "independent",
+   "date": "2026-12-08T22:00:23+05:30",
+   "url": "https://www.cnbctv18.com/business/top-10at10-adani-powers-usd-1-billion-stake-sale-starlink-roadblock-scotch-tariff-tensions-20050844.htm"
+  },
+  {
+   "id": "db8b31ef0b64",
+   "title": "Adani Power shares tumble 7% after block deal involving more than 73 crore shares",
+   "source": "The Economic Times",
+   "tier": "independent",
+   "date": "2026-12-08T11:20:26+05:30",
+   "url": "https://m.economictimes.com/markets/stocks/news/adani-power-shares-tumble-7-after-block-deal-involving-more-than-73-crore-shares/articleshow/136549528.cms"
+  },
+  {
+   "id": "4d39966d4ec8",
+   "title": "GQG Partners sells 3% stake in Adani Power for ₹10,153 crore: Exclusive",
+   "source": "CNBCTV18",
+   "tier": "independent",
+   "date": "2026-12-08T01:33:00+05:30",
+   "url": "https://www.cnbctv18.com/market/adani-power-share-price-block-deal-13650-crore-large-foreign-fund-likely-seller-exclusive-buyer-shareholding-20050263.htm"
+  },
   {
    "id": "61cba63dcc79",
    "title": "India's Adani Enterprises to launch public bond issue this week, targets $108 million",
@@ -118,14 +150,6 @@
    "tier": "independent",
    "date": "2026-12-07T18:06:11+05:30",
    "url": "https://www.investify.pk/news/100000164229/adani-enterprises-to-launch-public-bond-issue-this-week-targets-108-million"
-  },
-  {
-   "id": "0001f2dbc6b3",
-   "title": "US-based FPI GQG Partners trims stake in Adani Enterprises to 3.35% by offloading 2,674,700 company shares. Details here",
-   "source": "Mint",
-   "tier": "independent",
-   "date": "2026-12-02T09:23:00+05:30",
-   "url": "https://www.livemint.com/market/stock-market-news/usbased-fpi-gqg-partners-trims-stake-in-adani-enterprises-to-3-35-by-offloading-2-674-700-company-shares-details-here-11796210739792.html"
   },
   {
    "id": "ec73c1ff6043",
@@ -150,33 +174,25 @@
    "tier": "independent",
    "date": "2026-11-27T16:19:56+05:30",
    "url": "https://www.businesstoday.in/latest/corporate/story/more-airlines-more-choice-adani-seeks-govt-nod-to-invest-in-aviation-challenge-air-india-indigo-duopoly-570051-2026-11-28"
-  },
-  {
-   "id": "c51586f346c9",
-   "title": "Adani Group to list airport business in FY28; plans $140 billion capex over five years",
-   "source": "The Hindu BusinessLine",
-   "tier": "independent",
-   "date": "2026-11-27T05:25:00+05:30",
-   "url": "https://www.thehindubusinessline.com/companies/adani-group-to-list-airport-business-in-fy28-plans-140-billion-capex-over-five-years/article71751162.ece"
-  },
-  {
-   "id": "1cc57c675bb0",
-   "title": "India's Adani flagship unit eyes December public bond sale, bankers say",
-   "source": "Reuters",
-   "tier": "independent",
-   "date": "2026-11-26T11:24:00+05:30",
-   "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/adani-enterprises-stock-plans-public-bond-sale-of-up-to-20-billion-rupees/70557295"
-  },
-  {
-   "id": "729859ccdff3",
-   "title": "Adani Firms Plan Public Bond Sale to Raise at Least $220 Million",
-   "source": "Bloomberg.com",
-   "tier": "independent",
-   "date": "2026-11-26T09:12:00+05:30",
-   "url": "https://m.economictimes.com/markets/bonds/adani-firms-plan-public-bond-sale-to-raise-at-least-220-million/amp_articleshow/136178950.cms"
   }
  ],
  "business-moves": [
+  {
+   "id": "44f2b3d1be36",
+   "title": "Top 10@10: Adani Power’s $1 billion stake sale, Starlink roadblock, Scotch tariff tensions",
+   "source": "CNBC TV18",
+   "tier": "independent",
+   "date": "2026-12-08T22:00:23+05:30",
+   "url": "https://www.cnbctv18.com/business/top-10at10-adani-powers-usd-1-billion-stake-sale-starlink-roadblock-scotch-tariff-tensions-20050844.htm"
+  },
+  {
+   "id": "4a966fc4b31a",
+   "title": "Adani Ports looks to acquisitions as growth pace moderates",
+   "source": "Mint",
+   "tier": "independent",
+   "date": "2026-12-08T05:02:00+05:30",
+   "url": "https://www.livemint.com/market/mark-to-market/adani-ports-acquisitions-evos-deal-karanja-terminal-cargo-growth-11796711547767.html"
+  },
   {
    "id": "d4c9cbb75e9e",
    "title": "APSEZ acquires 5MMT Karanja Terminal for ₹682 Cr; plans ₹2,000 Cr+ investment to strengthen presence near Mumbai harbour region",
