@@ -1,6 +1,14 @@
 {
  "tarali": [
   {
+   "id": "bd4610e169b9",
+   "title": "Tarali hydropower project : Centre asks Jharkhand forest officer to probe, Maharashtra seeks Rs 227 crore from Adani",
+   "source": "The Indian Express",
+   "tier": "independent",
+   "date": "2026-12-10T05:20:48+05:30",
+   "url": "https://www.hindustantimes.com/cities/pune-news/adanis-tarali-project-forest-dept-flags-cost-gap-seeks-227-crore-101796841753416.html"
+  },
+  {
    "id": "41e7f240d416",
    "title": "Actor Sayaji Shinde leads Pune rally against Adani-led power storage project in Sahyadri region",
    "source": "The Hindu",
@@ -84,6 +92,14 @@
  ],
  "bangladesh": [
   {
+   "id": "62991d2349f1",
+   "title": "BMC likely to sell power from its Deonar waste plant to Adani Electricity",
+   "source": "The Indian Express",
+   "tier": "independent",
+   "date": "2026-12-10T00:18:00+05:30",
+   "url": "https://www.sarkaritel.com/adani-electricity-three-gold-awards-icqcc-2026/"
+  },
+  {
    "id": "5d0048c14351",
    "title": "Bangladesh faces 1,200MW shortfall if Adani halts supplies: Power Minister",
    "source": "The Financial Express",
@@ -94,12 +110,28 @@
  ],
  "dharavi": [
   {
-   "id": "7e89a22323b3",
-   "title": "Adani group secures ₹5,000 crore loan from HUDCO for Dharavi project",
-   "source": "The Hindu BusinessLine",
+   "id": "f6205411248f",
+   "title": "Adani Urban Developers secures ₹5,000 crore HUDCO funding for Dharavi redevelopment",
+   "source": "CNBC TV18",
    "tier": "independent",
-   "date": "2026-12-08T06:29:00+05:30",
-   "url": "https://www.thehindubusinessline.com/companies/adani-group-secures-5000-crore-loan-from-hudco-for-dharavi-project/article71792496.ece"
+   "date": "2026-12-08T18:50:46+05:30",
+   "url": "https://www.cnbctv18.com/market/hudco-sanctions-rs-5000-crore-loan-for-dharavi-redevelopment-project-20050765.htm"
+  },
+  {
+   "id": "b30fcacedf7a",
+   "title": "The Legal Rearview: SC clears Adani's Dharavi project; NCLAT orders Rs 1,571-crore Jet Airways...",
+   "source": "Moneycontrol.com",
+   "tier": "independent",
+   "date": "2026-12-06T14:02:35+05:30",
+   "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPWUVZNGk1TXpaeUx3NDNybDIySXk3WmNrUWNhSHBHdFF2MW9jN0ZiREYwVVFMclZqUTBoa1JNVUVydnFWYU5lZlB6cE80WVRJekhQaHc1YUx0RjhfZmZva0dKRkFwOXVFVzNVLURvbEgydUJwSHlCaEZXb0swZzFmUDRxenEzMi1TeXJacnpoLWlOck9hdHFBXzEtaXhzNVJrVTh3alAwVGptNUlid2xUMFpkb2locEdsNlhjMWJxbjZ6cWF6ZmVzSTVBSDRhdGFoZmZVRHR5OXFMUWMwYUdoVUNTRjYyMnlUX2NsMjdEelktcHpYTzlmRDdCSG13X3FwUVBhRFFYRnRkcGc4dVBud2J3WlRHM2xSN1BOeHFHdzV5b0xVUU5wdNIBrgJBVV95cUxQM3RPT3NjaHdqVmdncUkzZTBpdXBjVDBmMWNEdVVwZmFHNUxncWRpVWNSV3hiZkJGdmRIZ1JKV3U0U25Lakt6U0kyTXVLV0hOaTUxRlItaDRLeUt6UkR3cDh4UnNSVEtHQ2RQUTFjZTI2WThZU3U2NHItRTRZZTRhRzJJNVdqamRuRmxLVTZNUnhkTlE5VDlUQUcySmk3OEk2M1lFdTdjQVlkRVRSSlJJZkxZYkZ1Wi1PUldyNGdCM1VkbzhZYUtqZWUtVXI5dGRhLWMzWnpzeDJnV0d5eUhtUXdRZkxWN0JUUU1CRERWTk42MTdNbVRhUEdPRmJSM0NqQTVyUGVlTmd5RDVQM0pfTlIwc1VJSE9FR1lUSjkwd1ZfSWZIQ0ZERnphSnY3UQ?oc=5"
+  },
+  {
+   "id": "7814d5f9c827",
+   "title": "Adani gets last word in Dharavi bidding battle as SC upholds tender reset, rejects malice claims",
+   "source": "ThePrint",
+   "tier": "independent",
+   "date": "2026-12-06T14:00:29+05:30",
+   "url": "https://www.barandbench.com/news/litigation/delhi-high-court-rejects-adani-ambuja-cements-plea-to-restrain-jsw-from-using-jal-kavach-trademark"
   },
   {
    "id": "b3b33b1806eb",
@@ -112,12 +144,44 @@
  ],
  "debt-funding": [
   {
+   "id": "dead3eebd9fa",
+   "title": "ICICI Prudential, SBI Funds said to buy into Adani Power sale",
+   "source": "The Hindu BusinessLine",
+   "tier": "independent",
+   "date": "2026-12-09T10:20:00+05:30",
+   "url": "https://www.thehindubusinessline.com/markets/icici-prudential-sbi-funds-said-to-buy-into-adani-power-sale/article71794451.ece"
+  },
+  {
+   "id": "86458a177f3e",
+   "title": "Investors pile into Adani’s latest retail bond sale on first day",
+   "source": "Moneycontrol",
+   "tier": "independent",
+   "date": "2026-12-09T08:20:00+05:30",
+   "url": "https://www.moneycontrol.com/news/business/bonds-business/investors-pile-into-adani-s-latest-retail-bond-sale-on-first-day-14099878.html"
+  },
+  {
+   "id": "cf5a4d5d6f28",
+   "title": "Adani group stocks trade weak; Energy Solutions, Green Energy fall up to 4%",
+   "source": "Business Standard",
+   "tier": "independent",
+   "date": "2026-12-09T05:21:00+05:30",
+   "url": "https://www.business-standard.com/markets/news/adani-group-stocks-trade-weak-energy-solutions-green-energy-fall-up-to-4-126120900439_1.html"
+  },
+  {
    "id": "bbb3359d86af",
    "title": "Adani Energy in early talks for up to $500 million dollar bond issue, sources say",
    "source": "bfsi.economictimes.indiatimes.com",
    "tier": "independent",
    "date": "2026-12-09T03:46:08+05:30",
    "url": "https://bfsi.economictimes.indiatimes.com/news/adani-energy-in-early-talks-for-up-to-500-million-dollar-bond-issue-sources-say/108126440?frmsrc\\u003damp_news_bookmark\\u0026bookmarid\\u003d108126440"
+  },
+  {
+   "id": "486300d6ffc5",
+   "title": "Adani Power share price falls 5.5% after block deals; should you buy, sell or hold? Stock up 32% in 1 year",
+   "source": "Mint",
+   "tier": "independent",
+   "date": "2026-12-09T00:54:00+05:30",
+   "url": "https://www.livemint.com/market/stock-market-news/adani-power-share-price-falls-5-5-after-block-deals-should-you-buy-sell-or-hold-stock-up-32-in-1-year-11796786141923.html"
   },
   {
    "id": "44f2b3d1be36",
@@ -128,55 +192,31 @@
    "url": "https://www.cnbctv18.com/business/top-10at10-adani-powers-usd-1-billion-stake-sale-starlink-roadblock-scotch-tariff-tensions-20050844.htm"
   },
   {
+   "id": "3134375d6719",
+   "title": "GQG sells 3% in Adani Power for over 10,000 crore",
+   "source": "The Times of India",
+   "tier": "independent",
+   "date": "2026-12-08T21:32:00+05:30",
+   "url": "https://timesofindia.indiatimes.com/business/india-business/gqg-sells-3-in-adani-power-for-over-10000-crore/articleshow/136576572.cms"
+  },
+  {
    "id": "db8b31ef0b64",
    "title": "Adani Power shares tumble 7% after block deal involving more than 73 crore shares",
    "source": "The Economic Times",
    "tier": "independent",
    "date": "2026-12-08T11:20:26+05:30",
    "url": "https://m.economictimes.com/markets/stocks/news/adani-power-shares-tumble-7-after-block-deal-involving-more-than-73-crore-shares/articleshow/136549528.cms"
-  },
-  {
-   "id": "4d39966d4ec8",
-   "title": "GQG Partners sells 3% stake in Adani Power for ₹10,153 crore: Exclusive",
-   "source": "CNBCTV18",
-   "tier": "independent",
-   "date": "2026-12-08T01:33:00+05:30",
-   "url": "https://www.cnbctv18.com/market/adani-power-share-price-block-deal-13650-crore-large-foreign-fund-likely-seller-exclusive-buyer-shareholding-20050263.htm"
-  },
-  {
-   "id": "61cba63dcc79",
-   "title": "India's Adani Enterprises to launch public bond issue this week, targets $108 million",
-   "source": "Reuters",
-   "tier": "independent",
-   "date": "2026-12-07T18:06:11+05:30",
-   "url": "https://www.investify.pk/news/100000164229/adani-enterprises-to-launch-public-bond-issue-this-week-targets-108-million"
-  },
-  {
-   "id": "ec73c1ff6043",
-   "title": "Adani plans ₹2.5 lakh cr nuclear investment across four States",
-   "source": "The Hindu BusinessLine",
-   "tier": "independent",
-   "date": "2026-11-29T12:31:00+05:30",
-   "url": "https://www.thehindubusinessline.com/companies/adani-plans-25-lakh-cr-nuclear-investment-across-four-states/article71751814.ece"
-  },
-  {
-   "id": "ef0141b9481f",
-   "title": "Adani Group capex: ₹2.2 lakh crore investment planned for FY27",
-   "source": "BusinessLine",
-   "tier": "independent",
-   "date": "2026-11-27T18:15:03+05:30",
-   "url": "https://www.thehindubusinessline.com/companies/adani-group-targets-22-lakh-crore-capex-investment-in-fy27/article71750655.ece"
-  },
-  {
-   "id": "f17336f711b0",
-   "title": "This week in aviation: Air India’s savings targets, Adani Airports’ fundraise",
-   "source": "Forbes India",
-   "tier": "independent",
-   "date": "2026-11-27T16:19:56+05:30",
-   "url": "https://www.businesstoday.in/latest/corporate/story/more-airlines-more-choice-adani-seeks-govt-nod-to-invest-in-aviation-challenge-air-india-indigo-duopoly-570051-2026-11-28"
   }
  ],
  "business-moves": [
+  {
+   "id": "c380cb20eed3",
+   "title": "Adani Ports Acquires Karanja Terminal For Rs 682 Cr, Plans Rs 2,000 Cr Expansion",
+   "source": "BW Businessworld",
+   "tier": "independent",
+   "date": "2026-12-09T08:54:02+05:30",
+   "url": "https://www.businessworld.in/article/adani-ports-acquires-karanja-terminal-for-rs-682-cr-plans-rs-2-000-cr-expansion-636913"
+  },
   {
    "id": "44f2b3d1be36",
    "title": "Top 10@10: Adani Power’s $1 billion stake sale, Starlink roadblock, Scotch tariff tensions",
@@ -192,14 +232,6 @@
    "tier": "independent",
    "date": "2026-12-08T05:02:00+05:30",
    "url": "https://www.livemint.com/market/mark-to-market/adani-ports-acquisitions-evos-deal-karanja-terminal-cargo-growth-11796711547767.html"
-  },
-  {
-   "id": "d4c9cbb75e9e",
-   "title": "APSEZ acquires 5MMT Karanja Terminal for ₹682 Cr; plans ₹2,000 Cr+ investment to strengthen presence near Mumbai harbour region",
-   "source": "Adani newsroom · Adani Ports & Special Economic Zone",
-   "tier": "official",
-   "date": "2026-12-06T00:00:00+05:30",
-   "url": "https://www.adani.com/newsroom/media-releases/apsez-acquires-5mmt-karanja-terminal-for-682-cr-plans-2000-cr--investment-to-strengthen-presence"
   },
   {
    "id": "ef08be21cb25",

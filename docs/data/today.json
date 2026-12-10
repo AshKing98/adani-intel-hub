@@ -1,354 +1,332 @@
 {
- "headline": "Adani Portfolio Spans New NCDs, Record Battery Storage, and Strategic Infrastructure Investments",
- "summary": "Adani Group companies make major headlines across sectors on 09 December 2026, led by Adani Green's massive battery storage milestone at Khavda, Adani Enterprises' new NCD issue, and AdaniConneX's massive data centre investment in Telangana. Meanwhile, equity and legal updates span GQG Partners' stake sale in Adani Power, HUDCO financing for the Dharavi project, and a Delhi High Court trademark ruling involving Ambuja Cements.",
+ "headline": "Adani Group sees strong debt response, port expansion, and key regulatory scrutiny",
+ "summary": "Adani Enterprises' NCD issue was oversubscribed on its first day, demonstrating robust retail investor interest. Meanwhile, APSEZ expanded its West Coast footprint by taking 100% control of Karanja Terminal, while AGEL faces regulatory demands for its pumped storage project in Maharashtra. GQG Partners also trimmed its stake in Adani Power.",
  "stories": [
   {
-   "id": "07a50cffd763",
-   "company": "agel",
-   "what": "Adani Green Energy scaled its operational Battery Energy Storage System capacity at Khavda, Gujarat, to 10.14 GWh, accounting for about 50% of India's operational grid-connected BESS capacity.",
-   "why": "Solidifies Khavda as the world's largest operational single-site BESS installation and highlights AGEL's rapid scaling capabilities in renewable infrastructure.",
+   "id": "86458a177f3e",
+   "company": "ael",
+   "what": "Adani Enterprises launched a public issue of Non-Convertible Debentures (NCDs) offering up to ₹1,000 crore, which received ₹1,500 crore in total bids on day one. The issue features three- and five-year tenures carrying annual coupons between 8.72% and 9.25%. Allocation for high-net-worth and non-institutional investors was fully subscribed within hours.",
+   "why": "This retail bond issuance provides Adani Enterprises with diversified domestic funding, leveraging higher yield offerings relative to traditional bank deposits to attract retail and HNI capital.",
    "brief": {
-    "happened": "Adani Green Energy Limited announced on 08 December 2026 that it has scaled up its operational Battery Energy Storage System capacity at Khavda, Gujarat, to 10.14 gigawatt-hours from 6.63 gigawatt-hours in September 2026. The company achieved this within approximately 16 months of commencing on-site work. AGEL now accounts for nearly 50% of India's operational grid-connected BESS capacity, making the Khavda facility the world's largest operational single-site BESS installation.",
-    "background": "The expansion builds on AGEL's ongoing massive renewable energy development at Khavda, designed to integrate large-scale solar and wind generation with reliable energy storage.",
-    "next": "Further integration of storage capacity to match upcoming generation milestones at Khavda.",
+    "happened": "Adani Enterprises Limited (AEL) opened its public NCD issue on 4 December 2026, which will run through 22 December 2026. By day one, the offering drew ₹1,500 crore in bids against a baseline plan of ₹500 crore with a green-shoe option of an additional ₹500 crore (totaling ₹1,000 crore). High-net-worth and non-institutional categories reached ₹770 crore against an allotted ₹700 crore. The debentures have a face value of ₹1,000, rated 'AA' with a stable outlook by CARE Ratings and ICRA.",
+    "background": "The offering is placed at a time when traditional Indian bank deposit rates are recorded at four-year lows, making high-yield corporate bonds more appealing to domestic retail and institutional investors.",
+    "next": "The public subscription issue remains open through 22 December 2026.",
     "numbers": [
-     "10.14 gigawatt-hours operational BESS capacity",
-     "Up from 6.63 GWh in September 2026",
-     "~50% of India's operational grid-connected BESS capacity",
-     "Achieved within approximately 16 months of starting on-site work"
+     "₹1,500 crore bids received on Day 1",
+     "₹1,000 crore total target issue size",
+     "8.72% to 9.25% coupon rates offered",
+     "3 and 5 year debenture tenures"
     ],
     "views": [
-     "Company says the latest expansion was commissioned in record time and cements Khavda's position globally."
-    ]
-   },
-   "evidence": "official",
-   "watch": "Pace of future BESS installations at Khavda",
-   "terms": [
-    "BESS",
-    "GWh"
-   ],
-   "title": "Adani Green Energy Crosses 10 GWh Battery Storage at Khavda, a Global First",
-   "url": "https://www.adani.com/newsroom/media-releases/adani-green-energy-crosses-10-gwh-battery-storage-at-khavda-a-global-first",
-   "source": "Adani newsroom · Adani Green Energy",
-   "coverage": 56,
-   "also": [
-    {
-     "source": "Adani",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVkJOUFUzTnhOQVNuSV9TSFphaXVadkxkbERVY1AycDRIczU4UXloMS1FZnVqVzZyZ3dXLW1takw0U01mM3RNZ0NiZEpPZjhEYW9aeTVpdGxMSldKWTg3LVl4ZzQ0RVctUGE5R1p1dVJuTHE2dXJWNFAtaDFxZi1aMURIaVFBTC1JX0xXaHpMZXdCUzdnQXV4OExTd2xZdk9USkVpNjV3a0pCYmNsX2tCYndoSHR6QVBIc2xfZw?oc=5"
-    },
-    {
-     "source": "Adani Green Energy Limited ☀",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYzJyTS04aUpKWmxlVmlaQUF2aXNNLXF6alBqZWFOQ3VwWDY0QWdFLXBTZWw4Sk9YZVhzNTZMWTRsUDNEdUJDWGZyeGxwSjE4RFBPNnBncW9pZ01WWFAxY1VKT0loYjJYckR1NU5DNWxZUVNDLVpWeXZaZFk1bjdOcURXcm0xOFhqb0lfMTd3VER6NXNpQjZWN2VFY2U2WmR5WHdzb2dvS1g0WWRjRUtKeXo2Q2ZpUzd3Q202WGhJMU5aQ25CQVRCU1NLdw?oc=5"
-    },
-    {
-     "source": "Business Standard",
-     "url": "https://www.business-standard.com/companies/news/adani-green-s-khavda-battery-storage-capacity-crosses-10-gwh-milestone-126120800225_1.html"
-    },
-    {
-     "source": "The Hindu BusinessLine",
-     "url": "https://www.thehindubusinessline.com/companies/adani-greens-khavda-project-hits-10-gwh-battery-storage-capacity/article71789994.ece"
-    }
-   ]
-  },
-  {
-   "id": "f356d82a9dc3",
-   "company": "dc",
-   "what": "Jeet Adani announced a ₹1 lakh crore investment in Telangana data centres through AdaniConneX, featuring a 406 MW hyperscale campus at Shadnagar near Hyderabad.",
-   "why": "Demonstrates the group's aggressive push into high-growth digital infrastructure and AI-ready data centre markets.",
-   "brief": {
-    "happened": "The Adani Group announced plans to invest ₹1 lakh crore in Telangana data centres through AdaniConneX, its 50:50 joint venture with EdgeConneX. The announcement was made by Jeet Adani, Director of Adani Airport Holdings, at the Telangana Global Summit on 07 December 2026. The expansion includes a 406-megawatt hyperscale data centre campus at Shadnagar, near Hyderabad.",
-    "background": "AdaniConneX was formed as a 50:50 joint venture between the Adani Group and EdgeConneX to build a pan-Indian network of green data centres.",
-    "next": "Phased rollout of construction and power procurement for the Shadnagar campus.",
-    "numbers": [
-     "₹1 lakh crore proposed investment",
-     "406-megawatt hyperscale data centre campus at Shadnagar",
-     "50:50 joint venture between Adani Group and EdgeConneX"
-    ],
-    "views": [
-     "Business Today reports the investment announcement was made by Jeet Adani at the Telangana Global Summit."
+     "CNBCTV18 reports rating agencies CARE and ICRA upgraded the NCD outlook to 'AA' stable.",
+     "Moneycontrol reports high-net-worth and non-institutional investor categories were fully taken up on the first day."
     ]
    },
    "evidence": "independent",
-   "watch": "Execution timelines for the Shadnagar data centre campus",
+   "watch": "Final subscription tally and allocation breakdown across retail tranches at close on 22 December.",
    "terms": [
-    "Hyperscale",
-    "MW"
+    "NCD",
+    "Green-shoe option",
+    "Coupon rate"
    ],
-   "title": "Adani Group to invest Rs 1 lakh crore in Telangana data centres; check stock reaction",
-   "url": "https://www.businesstoday.in/markets/stocks/story/adani-group-to-invest-rs-1-lakh-crore-in-telangana-data-centres-check-stock-reaction-571788-2026-12-08",
-   "source": "Business Today",
-   "coverage": 5,
+   "title": "Investors pile into Adani’s latest retail bond sale on first day",
+   "url": "https://www.moneycontrol.com/news/business/bonds-business/investors-pile-into-adani-s-latest-retail-bond-sale-on-first-day-14099878.html",
+   "source": "Moneycontrol",
+   "coverage": 9,
    "also": [
     {
-     "source": "The Federal",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWjdKY2hsUGd6d2hIbHBnNC11UUhDZFdnalN1cGFUMzdocXNoQWRUMFNpLWlrVk94SE10cUJwVHpTdjJER0V6U2ZyZzh5V3VzRGF5X3dPcUY2VzFvcEZPd2RMcFVHZkhreXR5UmU3SnhKY0xhQnU1RnF0NFVFWTg3aC1vQmFZTWRkeWxQejIyUEx5LVFxNUpwUERRa2hHZU5pUUtNd21GYUE2czIzWFBTY1dMZW4ySHVvWEE?oc=5"
-    },
-    {
-     "source": "DQ",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOa00wTzdXLXBCR2R0ekdjLTMzMjlsamNLWW9iamtIQ3AwMXRxN242SjNKQ2NoMnZZaVJXNGZ5aVdYblhkXzJzazJ2Q0ZPbkNUU215eG5vMzl3OHRBRVNBczFUeUNvbUtZb2syME1Ea0dkWXd6amU3bnBPR1V1Z2l6M0NtSk1MSGtXOWoxZHFCck1SdUlXZGozRmxKSXpOUTJMb0xj0gGjAUFVX3lxTE5rTTBPN1ctcEJHZHR6R2MtMzMyOWxqY0tZb2Jqa0hDcDAxdHE3bjZKM0pDY2gydllpUlc0ZnlpV1huWGRfMnNrMnZDRk9uQ1RTbXl4bm8zOXc4dEFFU0FzMVR5Q29tS1lvazIwTURrR2RZd3pqZTducE9HVXVnaXozQ21KTUxIa1c5ajFkcUJyTVJ1SVdkajNGbEpJek5RMkxvTGM?oc=5"
-    },
-    {
-     "source": "The Hans India",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWndHUmR3ZGtVX3BhWVZ4MW1KaEtQSlJDb1BvUWIxMlFiRVlRa0VmWlF6Y3A4UXFsM1ZFY0dva3ExdFhoN3RmU2dmWWdJZU1MbGxacmtOZ3lTSXBrSGZpaEhSaXFfR2ZmUHc4SVYtYVFkRGc2WVcycDY3SW4tNk9nM0lORldBZUlTbzFGZEpYU3R1a2pZVTdVNnNjSlVSYW92RjdOUmxyWXEwQVd4YUI0bGxDVdIBswFBVV95cUxQWndHUmR3ZGtVX3BhWVZ4MW1KaEtQSlJDb1BvUWIxMlFiRVlRa0VmWlF6Y3A4UXFsM1ZFY0dva3ExdFhoN3RmU2dmWWdJZU1MbGxacmtOZ3lTSXBrSGZpaEhSaXFfR2ZmUHc4SVYtYVFkRGc2WVcycDY3SW4tNk9nM0lORldBZUlTbzFGZEpYU3R1a2pZVTdVNnNjSlVSYW92RjdOUmxyWXEwQVd4YUI0bGxDVQ?oc=5"
-    },
-    {
-     "source": "Dailyhunt",
-     "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQWDdRWEc1YkFmaW1XZTNMbFZtQXQzbzhTbXhBV2JmOUhzMkVKdWxvVi1sYTJFOEhCZHAtbGE4aGVuWTA1M2R2dFlYQ3lucGhjWC1mb2lQRGVIYURlTlUxQkdPQS1VTmRRVlZqYnMzaVB1Xy1FMUw4OGFpY3VLTmRxdmF0WkZiUTk5MHhRc3pIMWp0c3FOQm1aRlF4azN4REpvdlBxYUdmVXlPeXprRlhMNXlqZnRGa2RNb0tMYTFKdE5IdDFkMVJxZnhxWFlsaVpreVk1OUFFaEYzb0tXVERONTdMckE4cnNCWmU0ZU9YTXZMdndUc1RnNmVHRThXaUxjODZEVXFLMHVObjlsZUFkRDBNOG1pV3gtZ0UtbjJjWEo5S0JoVl9CNzB6ZWY2YWxXaUlyLUY5ZzN4Yjg?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "4d39966d4ec8",
-   "company": "power",
-   "what": "GQG Partners sold approximately a 3% to 3.6% stake in Adani Power for ₹10,153 crore via block deals on the National Stock Exchange.",
-   "why": "Reflects large-scale institutional rebalancing in Adani Power following substantial multi-year stock appreciation, with domestic mutual funds stepping in as buyers.",
-   "brief": {
-    "happened": "GQG Partners sold about 694 million shares representing roughly 3.6% of Adani Power's equity on Tuesday in Mumbai at an average price of ₹181.12 apiece on the National Stock Exchange, with total transaction value reported around ₹10,153 crore. Sources indicated that domestic mutual funds were the likely buyers, while Adani Power's stock experienced an intraday drop of up to 8.9% before paring losses.",
-    "background": "GQG had built a major stake in Adani Group companies starting from August 2023, and had trimmed its holdings through multiple transactions.",
-    "next": "Updated shareholding patterns reflecting institutional ownership changes.",
-    "numbers": [
-     "₹10,153 crore total transaction value",
-     "~694 million shares sold (~3.6% equity)",
-     "₹181.12 average price per share on NSE",
-     "Up to 8.9% intraday stock drop"
-    ],
-    "views": [
-     "CNBCTV18 and BW Businessworld report that domestic mutual funds are the likely buyers of the stake."
-    ]
-   },
-   "evidence": "independent",
-   "watch": "Subsequent shareholding disclosures",
-   "terms": [
-    "NSE",
-    "Block deal"
-   ],
-   "title": "GQG Partners sells 3% stake in Adani Power for ₹10,153 crore: Exclusive",
-   "url": "https://www.cnbctv18.com/market/adani-power-share-price-block-deal-13650-crore-large-foreign-fund-likely-seller-exclusive-buyer-shareholding-20050263.htm",
-   "source": "CNBCTV18",
-   "coverage": 21,
-   "also": [
-    {
-     "source": "The Hindu BusinessLine",
-     "url": "https://www.thehindubusinessline.com/markets/gqg-is-said-to-sell-adani-power-shares-worth-135-billion/article71791881.ece"
-    },
-    {
-     "source": "BW Businessworld",
-     "url": "https://www.businessworld.in/article/gqg-exiting-india-takes-over-adani-637193"
+     "source": "Moneycontrol.com",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQnRfeURMSGtMOUt5Mm9nNHozYWJ2QUhyWVR3bVJhbm5Ib1hSY1RPLUxzUjRyVFVRM3dBTmZFTnQ4OXU3ZWtIODZkWFdHeGJPckpmWmV3YmwwT001QVFmNk9pTWNSRmY5N2QzT0dZTjBONFdGbFM5TG10RGJqOUFzaDhNdTh1Qk1xY2pzLWQ4UEUwWDNyd1hodWtGSXFDNUEteEozLWwyV0xCdmZNNlM5TUZ3YXpqYWh4eEd1M1J3VTdxeDZvRElLMTJqTnpYeFZmRDhmcVFsd9IB1wFBVV95cUxPQnRfeURMSGtMOUt5Mm9nNHozYWJ2QUhyWVR3bVJhbm5Ib1hSY1RPLUxzUjRyVFVRM3dBTmZFTnQ4OXU3ZWtIODZkWFdHeGJPckpmWmV3YmwwT001QVFmNk9pTWNSRmY5N2QzT0dZTjBONFdGbFM5TG10RGJqOUFzaDhNdTh1Qk1xY2pzLWQ4UEUwWDNyd1hodWtGSXFDNUEteEozLWwyV0xCdmZNNlM5TUZ3YXpqYWh4eEd1M1J3VTdxeDZvRElLMTJqTnpYeFZmRDhmcVFsdw?oc=5"
     },
     {
      "source": "The Economic Times",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-sells-adani-power-shares-worth-over-rs-10000-crore/articleshow/136577049.cms"
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNVpHNUszQzZmNHBydGpDNXRVYS1aX3dYQXp6S283dDZWSXYtLTlKdWZRYW9kR3h6anhMRFdwRmVTNy1PdkFwT20yOUdySlgzS2hDamRmLW9xZzN1bU5ySTJ6WTdLLUtSTE9GOHRkYWhudDhEUDh4dzFHODBOZ0NjWVdEeWV3bTBvWno2WXZieWh4VHNvQ0NkZi1sNzk0cVZtVEQwODBGemdBTC1ycVFKbnBaaklzRmkxMVdIdkVIV2t6U09fclZfTlJXcmN3NEJPTGM40gHYAUFVX3lxTFB2R1ZkYWFZZ2gtcmxVdUQ0QzJNVUJybS1BUzdCNDdVZVJkR2FGUE92YUFoa0s1ZEIyX0FsdmRwVlhtYUVBS3NIdWF2SXE4eThRQURYNVVBcmZPV2haVFlrUnk1dkVxbzJoTDllZERTalU1ZUZDWl92U1dScVpjc2RWaG1QVjNMbDhVcFY5aFNjNUtOZ1dzMjNRUEZsVTJ6V2FYMWlSS0xsQUJyc3ZqNURqaWFrRU9JNEl2RW9GWVNraUpEYS1Hb09XX0FtTVFwX1U5MEFwMTBCbA?oc=5"
+    },
+    {
+     "source": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUXBlVUIzQnVnbktIMk12Yk4xdF9LZ0NsOWtmVmVxSWhJLU1nZTNEQTl2RS1zVkFQVEVlN1BnY3JRcEdydUk1R3ZMUko5dFpFZmVXQkZmMXExME9pR2gxRjhuNVY1ZXhIVlMtYzBGS0syaWVjelJXeGk4ZWowTlpyVUl6bUtQVEZrNk5SUW5Wek9VREcwMVFVblFLYjBvT09uS3FJakRTTVF0eXh3cXQxUjB0dkxqQQ?oc=5"
+    },
+    {
+     "source": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSkk4R0RZdzh1eV9DNmRxRnBmVUowNXFqX2tneVVXWGY5QkFkdjBsM1gxSy1SSU9qOGM0MW5SSV9jNWRwTVkzaDdMcnpSa0w2Yzd0WTFqV2RNY3pBT0Z3M3dub25XcUxNSHVpMVI4blZ5TE9KQ2pPLWRSQjFOOEQ1VlZnRmVzT0ZoclVXeWJGYTdIM2ZlY2tOdEp3cnNRX2xxMkd3NmZoVFlac1I4VkZXOVlTWXE3bjRtU0hNdFctMnFhOXBfVmVZdi1KMA?oc=5"
+    },
+    {
+     "source": "FlipItMoney",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdmFrUXJVTjNvUnpiWHpuRlBHSVkwWWxLYVhyM1RJekEyUE13WE4wWGhMNFpTSU9jckIwcV8zZVBseG5ROWU0LVV1eGJLZTlBREpZQTFwdHNOTlRVS1NaSlRkX29DVFpIZFd5N21UOEY1S1pfOGlnWlRzRDFreEtRM0MtUVpOemRTMzZLRzJVc1VYbDlRaUF0MTZpZFc5Q2dVLWc?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "c380cb20eed3",
+   "company": "apsez",
+   "what": "Adani Ports and Special Economic Zone (APSEZ) concluded the acquisition of 100% ownership in Karanja Terminal and Logistics (KTLPL) for ₹682.01 crore. APSEZ plans to invest over ₹2,000 crore over the next decade to double the terminal's capacity.",
+   "why": "The acquisition expands APSEZ's strategic operational presence in the Mumbai harbour region and adds immediate cargo handling infrastructure on the West Coast of India.",
+   "brief": {
+    "happened": "APSEZ finalized the acquisition of Karanja Terminal and Logistics for ₹682.01 crore on 5 December 2026 following NCLT Mumbai's approval of its resolution plan under the Corporate Insolvency Resolution Process on 4 December. The acquisition price covers equity infusion and creditor settlements. APSEZ announced a plan to invest over ₹2,000 crore over ten years to double capacity from 5 MMT to 10 MMT annually.",
+    "background": "The asset was acquired via the resolution process under the Insolvency and Bankruptcy Code (IBC) to resolve existing financial and operational debts of KTLPL.",
+    "next": "Initiation of modernising operations and capacity expansion works at Karanja Terminal.",
+    "numbers": [
+     "₹682.01 crore total acquisition cost",
+     "₹2,000 crore 10-year capital expenditure plan",
+     "10 MMT targeted annual cargo capacity",
+     "5 MMT current annual cargo capacity"
+    ],
+    "views": [
+     "BW Businessworld reports APSEZ concluded the acquisition on 5 December post NCLT approval.",
+     "Company says the capital commitment will double cargo-handling capacity over the next decade."
+    ]
+   },
+   "evidence": "independent",
+   "watch": "Timeline for commencement of construction and environmental clearances for the expansion.",
+   "terms": [
+    "CIRP",
+    "NCLT",
+    "MMT"
+   ],
+   "title": "Adani Ports Acquires Karanja Terminal For Rs 682 Cr, Plans Rs 2,000 Cr Expansion",
+   "url": "https://www.businessworld.in/article/adani-ports-acquires-karanja-terminal-for-rs-682-cr-plans-rs-2-000-cr-expansion-636913",
+   "source": "BW Businessworld",
+   "coverage": 6,
+   "also": [
+    {
+     "source": "Free Press Journal",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ2h1WkdlRjBvSDFzNmkxOVZkbDk3c1BLcF9pUFdpdERFb0x4cjh4N1JXLXM2bk1uaEhKQUd6UTRzN0tRY21MX3VEaVhGZGc1X3prWWVXNWtMZ3Jpd3FLQ2o3b1BvMzV1SFZiT1k1cW9TNzlkNmhMTmhyVHdKSkFEdnV1aVVtMnRhQWkyblZESlJZZjZpa3RFYzFGZmtOWFp1Wmo1cDVROGUyQUNYRVhpY2N1dmdWdjRLWjJfQVF6TWhtWHh4UmVlMDE2SjBQbEhzY2fSAdcBQVVfeXFMUE50RDZQdEcxNWtSR2ZjcDIxUTNTS1FibjIzT1lrREZwaEFQVHhjTVFwMW05WGIxSTBiZlRDZDN5UDNWZHZnblViSDM1Wm0wZFNQMy1INGc2c3lfNVhOYTVrOGNwaWF6Z0laSnJiY05zZlp5VzRiRXpCczc4aFF2Rkg0TzVFdGxJUU9YX014TFFPTEhXbHE3UjUyM2JUaUluX2tjcnpmY1d3c0xvY3JZQ24zN0pNSGhZcFBBRENlaW5jcmZDWVhoMWZ1d1RsOVk4TkVVVlh3dFk?oc=5"
+    },
+    {
+     "source": "Indian Transport & Logistics News",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQak1FZ05pM0RxRGxQYkVYbnZhVzlOc3EyX25rR0xQN0ZtZ1cwNmJwNWl2VlQwZHhvMk5CNWRzMVpIc3cxVFpyOVR4MkFWaFVvYThBdUdCTWplX18xNHRqQnpha3FHV3dULVJjcUdkNEJSYnM5ZVNFTWZpazRkOFZ3aVlzOWprSFlZMTU1MkJrcnZwQXJmXzB3bXF30gGfAUFVX3lxTE5KanpUWkVxZTdBcDRyZ09NMzh3SDBBemJxV1lSWVB6d2ZmeE0tQzgtN0NnUEtxUzU5LWFiVjE2V1RLVzFKQnlPUWdXUUtIZmZHeHhSYndHT3pfdlNNUUJ3U0ViMno4TTlrcWh4bGc4b3l4LTJjVHV6THRBTmF0MDBJLTBYdlpFb3dqMlVlZzRxcEdfb05SZXFxLUsxd3U2NA?oc=5"
+    },
+    {
+     "source": "FinanceAsia",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYjQwZEQtUXI0bG1iS0p2NG1JWGpGNWpDZ3cxQmtNX0JxbDhUR1RidUxXR2NMcjhUbmlVSzM4WTdlcTA3b2UxcXhxOG9rWkR3anhIX0NaWGZUOU5mRHF3djRNaDlXUjh5N3BPYzgyM1FSZkszdklsWkhkNGNOVmZKVWg5MEhfQ25GOUplcnBZcmVUcWhIcDk3MVNB?oc=5"
+    },
+    {
+     "source": "Food Business Middle East & Africa",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU3FmWnhsQnVRNGpFVHJYRlVPanptTWJDbjhKa0J5T2dyZ04xQ3ZBTXFUU1hacEMta1JId05ySlloaVhxMGtQb05paVdvYXZoSmZlWGQyVjBLcGM1b1ZUUm12eWtOTk9yQm5BZFFXekF0UllVV2NHd0kyMjZZNnRURFY4c2xUeTg0UXBaT3N3dVhjdndsMmMxT0lacw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "bd4610e169b9",
+   "company": "agel",
+   "what": "The Maharashtra forest department acknowledged project cost discrepancies for Adani Green Energy Limited's 1,500 MW Tarali Pumped Storage Project. State authorities recorded a direction asking AGEL to deposit ₹227 crore toward wildlife conservation.",
+   "why": "Unanticipated regulatory compliance costs and environmental scrutiny can impact project IRRs and execution timelines for utility-scale pumped storage hydro assets.",
+   "brief": {
+    "happened": "A communication dated 9 December 2026 from the Koyna Wildlife Division stated that project costs for AGEL's 1,500 MW Tarali Pumped Storage Project in Satara district stand at ₹5,675 crore. Based on a directive from Maharashtra Forest Minister Ganesh Naik, the department asked AGEL to deposit 4% of the total project cost—amounting to ₹227 crore—toward wildlife conservation for the Sahyadri Tiger Reserve following a complaint by a conservationist.",
+    "background": "The forest department had previously accepted a lower revised project cost submission of ₹56.75 crore before reviewing the discrepancy.",
+    "next": "AGEL's response or potential legal appeal regarding the mandatory ₹227 crore deposit.",
+    "numbers": [
+     "₹5,675 crore overall project cost recorded",
+     "₹227 crore demanded for wildlife conservation",
+     "1,500 MW planned capacity of Tarali PSP",
+     "4% of total project cost allocated to conservation levy"
+    ],
+    "views": [
+     "The Indian Express reports Maharashtra Forest Minister directed AGEL to pay 4% of project cost for conservation.",
+     "Koyna Wildlife Division issued communication confirming project cost discrepancies."
+    ]
+   },
+   "evidence": "independent",
+   "watch": "Formal response or payment confirmation from AGEL to the Maharashtra Forest Department.",
+   "terms": [
+    "Pumped Storage Project",
+    "MW"
+   ],
+   "title": "Tarali hydropower project : Centre asks Jharkhand forest officer to probe, Maharashtra seeks Rs 227 crore from Adani",
+   "url": "https://www.hindustantimes.com/cities/pune-news/adanis-tarali-project-forest-dept-flags-cost-gap-seeks-227-crore-101796841753416.html",
+   "source": "The Indian Express",
+   "coverage": 3,
+   "also": [
+    {
+     "source": "Hindustan Times",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOM3o1bkVQQWtDV25RM2JJZHRaYWFRcktFRktwTXhiSFF0aFlrSVBmUTZuQXFXWEVNTjZtVmYyNjBrdHM5TGJkR05HamlxNy1fOFM0cXZrWGxCb0ZxRHI3THVqU0pJcVQ0OXZoNXRFMmlXZDctTU5LR3FNZ185M2Z5dGk2TklyUWhmZmF1SWpRdW1sb2R5RnhUZXpJN2Jlb3U4SzZmMHNTLWphZ1RTeVJadks4bU5CQ1J1akwwOFFJZVhnUmZlRGV4NklTX3ZJQdIB0wFBVV95cUxNbVZsa3dkSkYzMUx4OEhTcE81Q0pNSHBmRktrZ1ppcEs3bW1sVUt3TGplZ1dHdDIyQ3dJQ0Zpa3BvM1NKZktDM2dhM2hwTnFWZTZTajZtX1RQeXdCWjZYX0NGSU4zRmVIbV9uRWFELTFmZXZDb3NCMlRLSTZPMmJLU1JGb1Y5eWVBZ0NEOXk0VkpoMnZTVHFIOWRSUzFCbHZBVHl2QTBVWlBocmxXN25Ob2MyZ2NLQzhKdVFZMUdjR3B3U0ZXTUJ4Ul9tZGpGaU1KZTVB?oc=5"
+    },
+    {
+     "source": "FlipItMoney",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYkFHS3dpRUYxaS1iaUROTEpXNTJibmkyVGtia2lpMlFWTDF2R1d3Sk4tQVc0ckwtMURzTkFmWlZpdm5ncUtOaWdMUzN6cHluSFZ5Nm9FQmowZlpocmZRM3hFVjlwcjdEeTktWlZTOVI1c1RoYlN5a0FYZzctbjQ1aWphU19MaENQV3BvQzI0UENycF9WV2szVFN5ZWVHRWM3NVp1bURXc1hNdw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "3134375d6719",
+   "company": "power",
+   "what": "GQG Partners sold over 56.06 crore shares representing a 3% equity stake in Adani Power for over ₹10,000 crore via an open market block deal at ₹181 per share. Bernstein reaffirmed an 'Outperform' rating on the stock with a price target of ₹220.",
+   "why": "The institutional share sale increases public float, while brokerages see recent price weakness as an entry point based on fundamentals.",
+   "brief": {
+    "happened": "US-based investment firm GQG Partners executed a block deal on the National Stock Exchange, selling more than 56.06 crore shares of Adani Power for a value exceeding ₹10,000 crore at an execution price of ₹181 per share. Concurrently, brokerage firm Bernstein issued an 'Outperform' rating for Adani Power with a price target of ₹220 per share following a share price drop.",
+    "background": "The sale forms part of GQG Partners' portfolio rebalancing and trimming of exposure across Adani Group equities after heavy investments made in 2023.",
+    "next": "NSE filing detailing the exact buyers who absorbed the block deal shares.",
+    "numbers": [
+     "₹10,000+ crore total block deal value",
+     "56.06 crore shares sold by GQG",
+     "₹181 per share block deal execution price",
+     "₹220 target price issued by Bernstein"
+    ],
+    "views": [
+     "The Times of India reports GQG Partners executed the deal as part of trimming exposure.",
+     "Bernstein reports an 'Outperform' rating on Adani Power with an 18% upside potential target."
+    ]
+   },
+   "evidence": "independent",
+   "watch": "Institutional investor buy-side disclosures for the block deal counter-parties.",
+   "terms": [
+    "Block deal",
+    "Outperform rating"
+   ],
+   "title": "GQG sells 3% in Adani Power for over 10,000 crore",
+   "url": "https://timesofindia.indiatimes.com/business/india-business/gqg-sells-3-in-adani-power-for-over-10000-crore/articleshow/136576572.cms",
+   "source": "The Times of India",
+   "coverage": 27,
+   "also": [
+    {
+     "source": "Business Today",
+     "url": "https://www.businesstoday.in/markets/stocks/story/adani-power-block-deal-gqg-partners-sells-adani-group-firms-shares-worth-rs-10000-crore-572038-2026-12-09"
+    },
+    {
+     "source": "The Economic Times",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-rs-56-to-rs-181-the-224-rally-behind-gqgs-rs-10153-crore-adani-power-stake-sale/articleshow/136585517.cms"
     },
     {
      "source": "CNBC TV18",
      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOaExIZVdDLTBFempOYURQR3d6OGh0RGpjRmExNVVVbWk3c21BZU5IbS1iYjk4T2daU3JTQ2NDYm1sWFc0V0pUSmc2MEpjdFVmUlY2bmtSWmNQTUUtU25RSVhuT3RYd0JodUVBeXFhX193OFFVWDhVc2tlX2QtOC15WHNxUlJ2THAzSm1wUEROOHJOX2Roa01jd3VveXNRaE9OUFBKdG9YSi02ZklRZ19rRzlkNHZMZzc4YUQtcmVLOVUyUUZFaklXbUlqV0hOdFlhQ0o0d3I1LVBuME5CZEdOLXZQcXdDRWQ00gHuAUFVX3lxTFB0cGR1ZHFWTFFNYzF4RkFQWWdJdGlKTk5ScW8tcnBmcVNqUnVhUVdRNUdSOHNkRnJYdVV3Vi1uRVJoNmJIWTQzaU5fRW9vbUIzc1NMS3ppSWpxb2lONEt1TkVhcXFqQTNJY0s1MDU0eXA2R3d4REFxbEQ1a2F5dmdCalRvbllIdEJwdXVXMWs2b3hfOThtYjVGYWNKT21iUk10Nm9pS01lWGo1MjRIYldSVl84a0JtVnluZDQyWFIxVVdvTWR2NzFERjE3emthR1pYYV90ajlqdkxPbGl3U01OTjdubi1BMTRNZ3B6VkE?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "7e89a22323b3",
-   "company": "group",
-   "what": "Adani Urban Developers secured a ₹5,000-crore term loan from state-owned HUDCO to finance the first phase of the Dharavi Redevelopment Project.",
-   "why": "Securing domestic institutional debt validates the social infrastructure project's commercial viability and reduces reliance on foreign capital.",
-   "brief": {
-    "happened": "Adani Urban Developers Pvt Ltd secured a ₹5,000-crore term loan from Housing and Urban Development Corporation Ltd (HUDCO) to finance the first phase of the Dharavi Redevelopment Project in Mumbai. The funding will be disbursed in phases as the project progresses. The slum redevelopment programme spans 621 acres within the Dharavi notified area including railway land, and 541 acres across multiple locations in the Mumbai Metropolitan Region.",
-    "background": "The Government of Maharashtra has accorded the Dharavi Redevelopment Project the status of a 'vital public purpose and special Project'.",
-    "next": "Phased disbursement of funds aligned with project progression.",
-    "numbers": [
-     "₹5,000-crore term loan from HUDCO",
-     "621 acres within Dharavi notified area",
-     "541 acres across multiple MMR locations"
-    ],
-    "views": [
-     "Company spokesperson says the funding shows Indian institutions have the capacity and confidence to back social rejuvenation projects of this scale."
-    ]
-   },
-   "evidence": "independent",
-   "watch": "Project execution milestones for Phase 1",
-   "terms": [
-    "Term loan"
-   ],
-   "title": "Adani group secures ₹5,000 crore loan from HUDCO for Dharavi project",
-   "url": "https://www.thehindubusinessline.com/companies/adani-group-secures-5000-crore-loan-from-hudco-for-dharavi-project/article71792496.ece",
-   "source": "The Hindu BusinessLine",
-   "coverage": 10,
-   "also": [
-    {
-     "source": "Fortune India",
-     "url": "https://www.fortuneindia.com/real-estate/adanis-dharavi-redevelopment-project-gets-5000-crore-loan-from-hudco/174656"
-    },
-    {
-     "source": "CNBC TV18",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVXZ5NnozaS1YOEp0Z3otTjJ3UDNoaklGWTBrQVFha3dRREhDQ2NRc19RWkhGTGVrSGdyMEZHMzVEcy1MQnZNRlpUQk12dmloS25UQ2p1eHVJWW53dFI4OEw4LUREV1FSdFd3bkhkQXpucUphd3dwWnlGZTQzZmZESjVxYmhvTm9vaWw5SVJ4V3llS2huVUcyRFRJcUg4bm0wR2d0SGl5Wmw0T2drYWozbldrWdIBuAFBVV95cUxOMVZZLUs5OVhnb0lkblU0NU9rVGcwZUM2bGhHYzRFUzNVMEtKT3pod2Zmam1IQ3BsU2hUSjI2ald6ZnBlSEpaX1dNMThhdDhuOHl4czVfNE50Nm5WYVhzRHdvX2tNVXFIVDNma05LcGJDY0dhLUNZYWxnQWU3U3BzRHdBenVsUEZpbFFjVTRxMnQxU3paUXZ3Wm42WnVvX3R5bzV4SExQODJrNVBwdG9tR1dKVkdOdU92?oc=5"
     },
     {
      "source": "Moneycontrol.com",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeEF1TE1rRUtsekU0Z3dPRFRzOEN1bEt5ZFpySllpay1TOFM1Yms2akNUMDRGcFJmRURBWGQ1ZDU1ZF96V0NZaXlFTGpaV01GMVdJTF9VT2tHVFB4b1RJVUVnd1hxdGZJMGMtOGduMHI4bUd0UEVDaGhZc2pxRGxOdlFDSEtmZEZrb2JRVjhSN1BObk5zVDlHdWk3RUtZc2ZOODR1LVpvX3FjOXhJdlhoelF1ZG01Q2pWblk2RFpVc2ZoMGlncS1Xd0hGR1dtMW0zZFN6RNIB2gFBVV95cUxPdnJFWmZCNjlaY2xZYWZPZS11MWZ6Y05uYllfM0tZUWVNMko1bmxoSzJqQzhmSVFabHNKby00VFFGR1JaNGRNbXRVV3pJdUtxRDBBNWhGWDlzamliTm4zQkQ5b0k0dDZqc1FMUjBZRDhpNHRrdTNwbF9jTXBPSW5OdWphS3p2d3ZRbHF3a0daZi1TeWpDS3Q2LV9mYWt5Zy1qNzR0SVg3Zm1zQjFSWXN0ZFNINEowUG1XaDB6bTN6LWVReEtIZldCR0QwQm5ZbzNJS2lod29zMXR3QQ?oc=5"
-    },
-    {
-     "source": "BW Businessworld",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNDZWZnowMURhcmU1M09yV29oQTRKYTRjM19mWjhmODBmaS1RbEJHeEdYZldXYnFRbk10akR3TU5PZG9BMU1mbHRkZXowYW1jTS1UOG9BdnRxeHN3MnhMbm40djdPdXRLZUxSaUJOMHZZTHZJb3BHV3B5eXBsWUM5YzdkOGk0RlBUX080RHlVY2xyQV8xWTBYZVROcDZNejF6SENISkVn?oc=5"
-    },
-    {
-     "source": "Billionaires.Africa",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeGs5TGtoMkJTUndTdzNJTmVHTWNmT2lnaEFKeUFRalFqTHhBSFhtM25QRVZYd2VTSnhlRWdLcnQ1RC1YVlhBSTJPbVBWMUVxYVJQMlJxbk53WWx1b0ZNOVpXTFNkS3ZhY0RlN3QwS2FIMmpxMDBVVE4wdFVLU2FfT0Y5aXFpaDNIcXRDOTAtS1JZdFpwQzNDYUZNaldrZ3diRk1mc01IcG1aNVQyUDN0bHg2MGJacnNZREVkeWFGeDh1MTR0ckIxUDltM3h1MFdSS2doOW1R?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVVFxYm9UMzVIU0Z1RXFNbnl6eDhGb0xPSVgxTk9IRGVPNkxtN2ZHX2l6TTd6WWxjanllM3lQZjVWN2V0QVdfcS1oTVZlRHRGT3ZLZ1UtaTZONDVCemx1eE8zS0NJSDExMTAzU0k3emhaenFKQUJuWENmTFNNZkY0aWZIbk1OXzRCaDJXWUlYMlhzWUlZYlZyTjJPeGoxUkZSc25jMzcwakxTTmtWdEFWeVF0TFRldU5hS21xeU5ha25IQdIBxwFBVV95cUxQcTNEbEM2QXZvV2ozdy1rekY5Ukh3ZzlYcm5xYlRnbGYxTE5oYUFLeU55TFM0VFJGNUFkZFV0NTMtQ0lRakZZUmp2WGwteTU1eldoNEFBRU1rcEZoUDk3cDRqU2IwMUltN0lDU3JLbmVsS2VUQ0c3UTAtaVMwMzdJMjA0X2NnTC1MMEpqcVBBVmN3U0tKOTRwUlN5dDV5R3AwSnZncTREYUp5UG5NWlBJX2pTamxWamdkQWdEbGloUUItRzVWWnJF?oc=5"
     }
    ]
   },
   {
-   "id": "9924350aaf92",
-   "company": "ael",
-   "what": "Adani Enterprises announced the launch of its 4th public issue of secured, rated, listed non-convertible debentures to raise up to ₹1,000 crore, offering up to 9.25% per annum.",
-   "why": "Diversifies the flagship incubator's funding sources by actively engaging retail and non-institutional investors in India's corporate bond market.",
-   "brief": {
-    "happened": "Adani Enterprises Limited announced the launch of its fourth public issuance of secured, rated, listed, redeemable non-convertible debentures to raise up to ₹1,000 crore, offering up to 9.25% per annum. AEL is the flagship company of the Adani Group and India's largest listed business incubator.",
-    "background": "AEL has a long track record of incubating sustainable infrastructure businesses since 1993 and routinely utilizes domestic debt markets for capital raising.",
-    "next": "Opening and subscription tracking of the NCD public issue.",
-    "numbers": [
-     "₹1,000 crore public issue size",
-     "Up to 9.25% per annum return",
-     "4th public NCD issuance for AEL"
-    ],
-    "views": [
-     "Company says the launch reflects its continued commitment to deepening India's corporate bond market and engaging retail investors."
-    ]
-   },
-   "evidence": "official",
-   "watch": "Retail subscription levels for the NCD issue",
-   "terms": [
-    "NCD",
-    "Incubator"
-   ],
-   "title": "Adani Enterprises to launch its 4th public issue of NCDs of ₹1,000 crore, offering up to 9.25% per annum*",
-   "url": "https://www.adani.com/newsroom/media-releases/adani-enterprises-to-launch-its-4th-public-issue-of-ncds-of-1000-crore",
-   "source": "Adani newsroom · Adani Enterprises Ltd",
-   "coverage": 45,
-   "also": [
-    {
-     "source": "Adani",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTE1WX2ltVWlIV1RoUGdId1FuTC1CN21qTl8yTnRWcXBMWVZMdUVjOEhVc0ZPM0RqeVhQMzFlTnBoeHNCYjhMMGEwT2xkbTVEUFdSQlVXVHpTTHZ3ODlEV3lVckFsbWl6TUh6MmVhTDkzVEdNdFRXUENSbktIRVNWX2lTQzlodXhDeGtDNFRqZlZFcHd1Y0NKVHpjOGlqSGxJRTlMYURiUHdseVl6OGlzYWhPcG9vMlk?oc=5"
-    },
-    {
-     "source": "Business Standard",
-     "url": "https://www.business-standard.com/companies/news/adani-enterprises-to-raise-1-000-crore-through-fourth-public-bond-issue-126120700213_1.html"
-    },
-    {
-     "source": "Fortune India",
-     "url": "https://www.fortuneindia.com/markets/adani-enterprises-announces-fourth-public-debt-issue-seeks-to-raise-up-to-1000-crore/174206"
-    },
-    {
-     "source": "The Hindu",
-     "url": "https://www.thehindu.com/business/Industry/adani-enterprises-to-tap-corporate-bond-market-with-ncd-issue-of-1000-crore/article71785765.ece"
-    }
-   ]
-  },
-  {
-   "id": "280b6d8060e5",
-   "company": "power",
-   "what": "Bernstein report identifies Adani Power as best-positioned to benefit from surging evening electricity spot prices projected at ₹15 per unit in 2027.",
-   "why": "Highlights strong sectoral tailwinds for thermal generation assets as DISCOMs scramble to secure peak-hour power.",
-   "brief": {
-    "happened": "According to a report by Bernstein, evening electricity prices in India's bilateral power market could reach around Rs 15 per unit in 2027, driven by high demand from distribution companies to meet peak requirements. The brokerage identified Adani Power as the best-positioned company to benefit due to its generation capacity and the upcoming commissioning of its Korba plant. Demand from DISCOMs to secure electricity for 2027 is at its highest level in five years.",
-    "background": "Power availability remains constrained across India, with several bilateral bids failing to attract sufficient suppliers even at high tariffs.",
-    "next": "Commissioning of the Korba plant in the coming months.",
-    "numbers": [
-     "Rs 15 per unit projected evening power prices for 2027",
-     "Demand at a 5-year high"
-    ],
-    "views": [
-     "Bernstein reports that Adani Power's Korba plant commissioning puts it in an optimal position to capture high bilateral tariffs."
-    ]
-   },
-   "evidence": "independent",
-   "watch": "Bilateral power market tariffs and Korba plant commissioning",
-   "terms": [
-    "DISCOM",
-    "Bilateral market"
-   ],
-   "title": "Adani Power Best Placed To Gain From Rs 15 Evening Power Prices: Report",
-   "url": "https://www.businessworld.in/article/adani-power-best-placed-to-gain-from-rs-15-evening-power-prices-report-637306",
-   "source": "BW Businessworld",
-   "coverage": 5,
-   "also": [
-    {
-     "source": "The Economic Times",
-     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPUEI4VHVfS2NzdnZzV3JzWjBKOEwyWU9JZHg5T0NBUC1mdTMyd1NpX3otOXZMbTc1eHlhLXdBblo5S1JZSUd1b0RRN1ZYUHFKOFJwSEhabEl5NjRtazhXZ0dSbEJLWWo2NFNMazZMWDhxclhrbWJwN2JDUGU5eHBIM1ExS1NoZHNFMjY4RGpDclc4cVI0SldVc0dXakxlSU9ueHFoVGJWTDZsOFRjMzZ3WUdtaTliVWRXSkFUcHpnY1ozUG93czY4VDlLRHE2NVZST0ZKblRKQlpsU1Q3M0RKTzRRS0tQUU5ad0o2T2wyUzdxZnBRWUVsRmI5QUF6eG0wRmVBUtIB_gFBVV95cUxPbVRpODBmbEVmNmdTcUk5RThDWWtqa2UyZVh1dzBkWTgzaHZXanhhNzVEbFM5azJQbFYyMGpEUXlHN0hLT19XVGkxNjlEbzg4M1pzeWlFTERwT0lVcW1iSUNNbFFjeHFRdzk5V253VTVMN2o1ai15TkJwMUtaZEpqUm15NHVYc29pQk5ZbzVkd3pqdHlLVnNRRnp2ZXRIcFFyYmFCMms1MnhKS1ExdWZmY0RTZE1ISkh6QUlQZ1JsQ3dNQkdyZHFNblRRWmhMaXRwZ0laVjN6VG82Y1dLQlktLXIwTlcyVEcxTUtRWWNmN0JUdmtpUnd4YlFFMUl5dw?oc=5"
-    },
-    {
-     "source": "Livemint",
-     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZ1EyS1JVSGxONFItMUtkcW9aOTd6RHNCdld1ZlZScVppNVY2dnZnQnZOMkVNcVVHdWo1bVVXOHM5YmROcmJXZFQ0cVJwODI1czhHQm0xczUya1lGY0lZcmVNQ0stc1ZCQ0FMX1I4Nl8yd0E4T2FzcFZEdXhGQkRCeFZHVDhqZ0JxVjFPSm5QcHlNRS1mVkVJYjdjcGx3Z3NEMVhMWElCcndkWFpfakU4NjBUczhmNTh6bk5qd085NE1xY2luVTlLeEUxaXRiNmYtMzVISW1nWXI4Rk1zMmh4MW1wN19oazJaUVhzOG4yTEpzWDZHaC1YTkp0ZXAzRVXSAYQCQVVfeXFMUHY1ZTNLcGFHcjNOMlBMUENjTF9jV1RjUXc3LUYwYVNHVmZiWUtDWDBQZzhKLWtLVTQtRjFLNGJEcHdUb2ZEc3JIYkVuWGNrMGRPakpWZmI1SXhmYVAyZmVHTFZnZGxsYlVwUmhMSFZvWEpGT3ZjSkJVdDhMNnJKV3c3eTVNSFlKQzdJSHNlTXdqVW9OSzhLT1VvVWVkbm5GbENtLTJZWk9QUXMwa3J5bE1JMy1meHZDa1pRMGR1QzlwVmZkcVFlaHlSZDN3N29jaVQ3aW9sMW1wNXV1SGxtNkhwQjVheEozRWZPNGV3NGhMUFJiMHBLODFWX1hBTGxJYlJHaTM?oc=5"
-    },
-    {
-     "source": "The Tribune",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcm9veERSMUVzMmY5OEFScDdiUmtqTl81OHVpZ0ZfeTk3eU1EMWFuQUhGd2VDdEpUNlFrN2tmaDdRd1doTWxLQV84M3I4WmhDSWtneS1nTWVXSkNDbU8yQl9rVzFUT2ViR3hMLWYyMTU5dUlTODJGem1NZUtFbEVHdG0zNnBmSXFqa0N1RXllRHp3ZkVZYTBVd3hzQlo3RXh0ZG1LUThLbUYzQTlwRlFQWFk2MDZERkVYZWFMN0RyR19zd01hekFTSkctNkxCT2xrYkHSAdIBQVVfeXFMTXJvb3hEUjFFczJmOThBUnA3YlJrak5fNTh1aWdGX3k5N3lNRDFhbkFIRndlQ3RKVDZRazdrZmg3UXdXaE1sS0FfODNyOFpoQ0lrZ3ktZ01lV0pDQ21PMkJfa1cxVE9lYkd4TC1mMjE1OXVJUzgyRnptTWVLRWxFR3RtMzZwZklxamtDdUV5ZUR6d2ZFWWEwVXd4c0JaN0V4dGRtS1E4S21GM0E5cEZRUFhZNjA2REZFWGVhTDdEckdfc3dNYXpBU0pHLTZMQk9sa2JB?oc=5"
-    },
-    {
-     "source": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONTJ1bnhtb2h1Tl9rT1NvUjNEYnRXM09fdzBjbzJzTW9HYnNVakRPQkZNZGpHUzhaQldyemk0T3VMYlBIOG8zODR4cTE3a3JVa2FjMm1SZEJyTWM2dTBLLWZaRTg0M2htQ3JXS2xsb0M1Mnk3RVl2RUhOelpwemNhV3gtaWVpeC10ZXNhWjZEaGZfYkMwUUdPZ3ppdFl3YUtlalhVTzFuOGpQb3Q2d3N1UnpHeThMMmZnaFh6QWRKWEtWWDVnb1E?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "6e198a44b2c1",
+   "id": "9855f48a5f58",
    "company": "cement",
-   "what": "Delhi High Court dismissed Ambuja Cements' interim trademark infringement plea against JSW Cement concerning the 'Jal Kavach' brand name.",
-   "why": "Allows competitor JSW Cement to continue selling under the branding while the substantive trademark lawsuit proceeds.",
+   "what": "The Delhi High Court rejected Ambuja Cements' plea to restrain JSW Cement from using the brand name 'Jal Kavach'. However, Ambuja's broader trademark infringement lawsuit against JSW remains pending before the court.",
+   "why": "Brand identity protection in high-margin specialized building materials like waterproof cement is critical for revenue retention in competitive domestic markets.",
    "brief": {
-    "happened": "The Delhi High Court dismissed Ambuja Cements Limited's interim plea against JSW Cement Limited regarding the use of the 'Jal Kavach' trademark for water-repellent cement products. Justice Jyoti Singh ruled that there was insufficient preliminary evidence of trademark infringement or passing off, permitting JSW Cement to continue sales under the branding. The underlying trademark lawsuit remains pending.",
-    "background": "Ambuja Cements registered its 'Ambuja Kawach' trademark in 2019 and commercialized it in 2020, whereas the dispute arose after JSW launched its product in July 2025.",
-    "next": "Continuation of the main trademark lawsuit before the Delhi High Court.",
-    "numbers": [
-     "2019 registration year for Ambuja Kawach",
-     "July 2025 launch for JSW Cement CHD Jal Kavach"
-    ],
+    "happened": "In a trademark dispute between Adani-owned Ambuja Cements and JSW Cement over the 'Kavach' trademark, the Delhi High Court declined an interim plea by Ambuja to block JSW from using 'Jal Kavach' for its cement products. The decision allows JSW Cement to continue selling under the name while the main intellectual property rights suit progresses.",
+    "background": "Ambuja Cements markets specialized waterproof cement under the brand name 'Kavach' and claims JSW's 'Jal Kavach' infringes on its registered trademark.",
+    "next": "Subsequent hearings on the main trademark infringement lawsuit in the Delhi High Court.",
     "views": [
-     "Delhi High Court states no case of infringement or passing off is made out in its prima facie opinion."
+     "Moneycontrol reports the Delhi HC rejected Ambuja's interim plea to halt JSW's product name.",
+     "Court records show the broader lawsuit on trademark infringement remains pending."
     ]
    },
    "evidence": "independent",
-   "watch": "Final hearings in the trademark infringement suit",
+   "watch": "Date of next hearing in the Delhi High Court for the main trademark trial.",
    "terms": [
-    "Passing off",
-    "Interim plea"
+    "Trademark infringement",
+    "Interim injunction"
    ],
-   "title": "Big win for JSW Cement: Delhi High Court rejects Ambuja Cements' interim plea over ‘Jal Kavach’ trademark",
-   "url": "https://www.livemint.com/companies/news/big-win-for-jsw-cement-delhi-high-court-rejects-ambuja-cements-interim-plea-over-jal-kavach-trademark-11796712890197.html",
-   "source": "Mint",
-   "coverage": 10,
+   "title": "Why Adani's Ambuja and JSW are fighting over a waterproof cement brand",
+   "url": "https://www.moneycontrol.com/news/business/why-adani-s-ambuja-and-jsw-are-fighting-over-a-waterproof-cement-brand-14099737.html",
+   "source": "Moneycontrol",
+   "coverage": 4,
    "also": [
     {
      "source": "Livemint",
      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQWjdqQkdWUEFGYXJCM3NWck9PVlRDWG9VNWU5UFpDeFl4dkdMMmRjcTJudFhIeWRnZ2FUNmFzeS1McDh4dzR2ZVpieThEVmpKQ1ctTjhrNmNPckQzeHcyd19jSmktaTRLZlFZLTZPY2RGTWMwRUdGbW9QdlFZUF9EMVE4S0t6eVgxNmI1aHN6SHNLcG5oanVwcFFYdDJ4RmZqbk5TWjYyblB2a0FpTzRsbTJzYy1FMlZvdHNsbmJEZjVMcDBPVzNWR1N1cnM2Q2lGQVh1RXFxMWRsTnV2YnNpSEt6MjZlczB6emlUV2NCd3FmdVHSAfgBQVVfeXFMTWhBOFF6ZUpKbjlqTkFqT1NWVEhMQ1ZUNDdrakhvMWU3R2tDNVI3S2dXU25zOE5PWmpNNlpoaEk5TzdlUXF4WVZuMFZLQU9SaVFmR2YyMEY4ZUVVMEp2cDNYVFJBa0RXNjVueUt0ZFNtRElkSWZ3Wl82VTUwa2FUTlZRLUk5aV9FT2VGWXBfQTlHUDItTDIwVGlPTkZ5UEFSdHBWWmhuUXFNYWs2Y2RDUk5ZaWEweTd1WDUtQnRmQ2NtYzIyTjVSc2dUWTVELTJtVlBNazB1NURUdndYd1hPY3VmaDhRV3d2c1RHOTB6cm45dkJLRTV5b0Q?oc=5"
     },
     {
-     "source": "Bar and Bench",
-     "url": "https://www.barandbench.com/news/litigation/delhi-high-court-rejects-adani-ambuja-cements-plea-to-restrain-jsw-from-using-jal-kavach-trademark"
+     "source": "Moneycontrol.com",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMjJpcG11SzI3R1ZqLUd2UTRaU3VuUDFCdlRsSjFiMTlKbmdrNlJ3SmlSN21Cd0VzaUJNSzNuWUcwVDhnS2w4d3hMdVIyTF9vVkJNWG01NndFd0huZnduYnZDdWplLVdYeXJ0MTlzNUs5M1BjNkFtLTFBUnZlaVpIczN4UnM5QmZZdW11dEI2b2dpSnF4T1A5YzZEWlY4Vzc2eUJ1enZNRGkzQkJlTUhmMzRQYUZlbG5LNXNJdjhrb3d6SXZDUEHSAcsBQVVfeXFMTklndDVTNDVVWUliS2pYMXpvUmhHRElTWE1QTkxVZm8xUmY3Y2MwQVg3blF5OFBPRTY3amxTYXhWc1dfNlNQSWZnZ0w3am1xbFVTRHgwSE9RcEI4aW1MUUJPZVdIRV9ObVVOV3BGUVBqZFcxa0J1Vkx6X2Nhem9BVEZNcFVUNHBYSXJLRUUwV2NRYlhnWjJnRkhVaTVCai1wck4xR29Ra2U3THdyWUFpZ25EYXR4Vk5LZXlienJRV0VSYW9BSTcyRTVXajQ?oc=5"
     },
     {
-     "source": "askfuzz.ai",
-     "url": "https://askfuzz.ai/discover/news/companies/delhi-hc-rejects-ambujas-plea-against-jsw-cements-jal-kavach"
+     "source": "FlipItMoney",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWVdFWFlEc3Z5T0VEekxVenJjUnBJLWdTUTJlMzNocXZrV2JNMnl0aXU5S1h4TzlwUzhDN042VFVyV0k0WHpuTV9oMmtpdDU3RzQ5YzludTF4S1FEclBEbnFtWkVvdjFHRGxOOUZvN0NFaGlTOC1oOTlOM1haMHRvdlZaWWdjOWJoa0RqbUtObVdYcjBzbkJwVW9WX245TUI5ekkwcXJPbw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "62991d2349f1",
+   "company": "aesl",
+   "what": "Adani Electricity Mumbai Limited (AEML) won three Gold Awards at the 51st International Convention on Quality Control Circles (ICQCC) 2026 in Dhaka. Teams SAVERS, UNITY, and CHAITANYA won top honours across Six Sigma and quality control categories.",
+   "why": "Operational excellence awards highlight operational efficiency improvements that help reduce aggregate technical and commercial (AT&C) losses in power distribution.",
+   "brief": {
+    "happened": "Adani Electricity Mumbai Limited (AEML) secured three Gold Awards at the 51st International Convention on Quality Control Circles (ICQCC) 2026 held in Dhaka, Bangladesh. AEML teams SAVERS, UNITY, and CHAITANYA were awarded top honours in Six Sigma DMAIC, Lean Quality Circle, and 12-Step Quality Circle categories respectively, competing as international representatives.",
+    "background": "ICQCC is an international platform evaluating quality management practices, operational efficiency, and structured problem-solving in industrial utility operations.",
+    "next": "Continued implementation of Six Sigma and operational practices across Mumbai distribution zones.",
+    "numbers": [
+     "3 Gold Awards won by AEML teams",
+     "51st edition of ICQCC convention"
+    ],
+    "views": [
+     "The Indian Express reports AEML secured the highest category recognitions at ICQCC 2026.",
+     "Company says the awards recognize structured problem-solving and quality management."
+    ]
+   },
+   "evidence": "independent",
+   "watch": "Integration of Lean Quality Circle findings into annual operational metrics.",
+   "terms": [
+    "Six Sigma DMAIC",
+    "Quality Circle"
+   ],
+   "title": "BMC likely to sell power from its Deonar waste plant to Adani Electricity",
+   "url": "https://www.sarkaritel.com/adani-electricity-three-gold-awards-icqcc-2026/",
+   "source": "The Indian Express",
+   "coverage": 2,
+   "also": [
+    {
+     "source": "Sarkaritel.com",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VTTZOTEZxUmRIOUdxYmYySVhmTElxV29kNDBMZmU3eUtlQmZwQlVWVnBrRDAxaVVRanh2SVplZV9SNzdLc0RnQ1BESk4zRGUzVHVCeGZWWm1nTGFXWDJTR1g2aXhYc1JCRXE3ZDFTRnBOMFgwTTBqTml5QkFiVTg?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "31e149b12b4c",
+   "company": "apsez",
+   "what": "Former Kerala Ports Minister Ahammad Devarkovil denied allegations raised by a political faction claiming he received ₹10 crore from the Adani Group during his tenure. Devarkovil stated he accepted no funds and offered to face any official inquiry.",
+   "why": "Political allegations involving port concessions require monitoring due to public relations risks surrounding public-private infrastructure partnerships.",
+   "brief": {
+    "happened": "Former Kerala Ports Minister Ahammad Devarkovil publicly refuted social media allegations from former INL leader Ashraf Ali claiming he received ₹10 crore from the Adani Group during the LDF government tenure. Devarkovil denied accepting any money, rejected claims that the issue caused internal party disputes, and offered to cooperate with any investigation.",
+    "background": "The political controversy emerged around historical interactions related to port infrastructure developments in Kerala under the previous government state cabinet.",
+    "next": "No official formal regulatory or judicial inquiry has been initiated to date.",
+    "numbers": [
+     "₹10 crore alleged payment explicitly denied by ex-minister"
+    ],
+    "views": [
+     "The Print reports Ahammad Devarkovil denied accepting any money from the Adani Group.",
+     "The Hindu reports internal political allegations caused public controversy within the Indian National League."
+    ]
+   },
+   "evidence": "independent",
+   "watch": "Any formal government or agency statements regarding official legal investigations.",
+   "terms": [
+    "LDF",
+    "Concession agreement"
+   ],
+   "title": "Former Keralam Minister Devarkovil denies accepting money from Adani Group",
+   "url": "https://theprint.in/india/former-keralam-minister-devarkovil-denies-accepting-money-from-adani-group/3121719/",
+   "source": "The Print",
+   "coverage": 4,
+   "also": [
+    {
+     "source": "Deccan Herald",
+     "url": "https://www.deccanherald.com/india/keralam/not-accepted-even-a-single-rupee-ex-keralam-minister-ahammad-devarkovil-denies-accepting-money-from-adani-group-4247757"
     },
     {
-     "source": "LawChakra",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBOTk83T0duV3hMMWRTMVM2QlB2SkJROVFjQUdOUy0yVF9LQ2NPVnhmVlBRaFVrbXZndFFKQzhfazNRTW9ETmlZcnNmb0FEUnlXZDRHZE1lLTU1VFBoNzFiT2VrMkVDUHlUWlpTLUMxY2J5SmItQXZ0SHVB?oc=5"
+     "source": "ThePrint",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOXgyYmI0UnplZmQ5ZXFldU50dWV1S04zSElJc0RtZUdYUXk1Tl9qQnB6T1YtMGRvUzNZVXNUNjUwYVc0UGJ2UnJ5eDYyMzFhS2hCVmdWVVNtcUxEQ3c1d2ZVQnVvNk5tWF9mVW5QN2loQ0hWcGRzWVI2b3dwcmdvYS1Dd2djdUU4eGhDT2pQMTcybllGMk1MTXJXb2FlMUZYNElGVThvTUg2X3JtaHfSAbMBQVVfeXFMTlltRWlNRjhPbjVnbzJmWjhORDF2c2ZkUTZpanFBMDVoUVV5TkN2c0MxLTFfbF9Iem5yV0FNQzdZeW0wQkxsSXRtaU9uWGFySF82Z3pMLVNweFRTZDZNZk91bDFmUjFsTjJFbGNIeDJBd1VZQllVUmlYMWtTQW1mbWhuRUZDRTBGNGJRa3JwME84QXhBejg5M28zZ21jb2pUY1VFcGp6b2NPaldpc2dLRzBiSXc?oc=5"
+    },
+    {
+     "source": "The South First",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaFZrUmxNYzdicktKNVloMUZjb013ZkM0UVQwZHJoMTFvOVgtYTZ4SndoeFBZdTcwNG5Lb3p2UElVQUl3UFl0OEVvYzJROU45R2ktUVpNQV9qeEE1SzJkaGlRU0NBNl9kU3FtZXJCQ3l5eVV6c0lPbTdZSUVHSy1wVXRZOFJFdmIxYWdjT2k2cWFIRmtxdzBLMVBUR2QyMFJZNGFPcUF2cGNXbG5pY3BVNm1UUTdwQVJmcWFYd3RBUkt4STZDUS0xcFhRT3BKaklPRVJLaXA3Z21fWTUtNWc?oc=5"
     }
    ]
   }
  ],
  "concept": {
-  "term": "Battery Energy Storage System (BESS)",
-  "explain": "A Battery Energy Storage System stores electrical energy from the grid or power plants—typically generated by intermittent renewable sources like solar and wind—and discharges it when demand peaks or generation drops. As illustrated by Adani Green Energy scaling its Khavda facility to 10.14 GWh, utility-scale BESS is crucial for transforming volatile green generation into firm, dispatchable power capable of supporting grid stability."
+  "term": "Pumped Storage Project (PSP)",
+  "explain": "A Pumped Storage Project operates as a large-scale hydroelectric energy storage system using two reservoirs at different elevations. Electricity is stored by pumping water from the lower to the upper reservoir during off-peak periods when energy is cheap. During peak demand, water is released downward through turbines to generate power, offering grid balancing capabilities for intermittent renewable power."
  },
  "question": {
-  "q": "How does Adani Green Energy's 10.14 GWh BESS milestone at Khavda impact the group's renewable energy strategy and grid integration?",
-  "a": "The milestone gives AGEL nearly half of India's operational grid-connected battery storage capacity and establishes Khavda as the world's largest single-site BESS installation. This massive storage capacity solves the intermittency challenge of solar and wind generation, enabling AGEL to supply firm, dispatchable green power and capture premium peak-hour tariffs."
+  "q": "Why is Adani Enterprises raising debt via retail NCDs at 9.25% when bank loan rates might be lower?",
+  "a": "Retail NCDs allow the group to diversify its liability profile away from concentrated bank debt and institutional capital markets. By locking in long-term fixed rates from retail investors during a period of low bank deposit yields, the company builds domestic capital loyalty and expands liquidity channels."
  },
- "script": "Good morning, Aashish. Here is your Adani briefing for Wednesday, 09 December. We cover key portfolio developments across energy, infrastructure, and corporate finance today. Starting with Adani Green Energy Limited, the company has scaled up its operational Battery Energy Storage System capacity at Khavda, Gujarat, to 10.14 gigawatt-hours, cementing Khavda as the world's largest single-site BESS installation and giving AGEL nearly half of India's grid-connected storage capacity. In digital infrastructure, Jeet Adani announced a major ₹1 lakh crore investment in Telangana data centres through AdaniConneX, featuring a 406-megawatt hyperscale campus at Shadnagar near Hyderabad. In capital markets and financing, Adani Enterprises Limited announced its fourth public NCD issuance to raise up to ₹1,000 crore, offering up to 9.25 percent per annum. Meanwhile, Adani Urban Developers secured a ₹5,000-crore term loan from HUDCO to fund the first phase of the Dharavi Redevelopment Project, showcasing strong domestic institutional backing for social infrastructure. In equity news, GQG Partners executed a block deal selling roughly a 3.6 percent stake in Adani Power for ₹10,153 crore, with domestic mutual funds reported as the buyers. A Bernstein report noted that Adani Power is best positioned to capture surging evening power prices projected at ₹15 per unit in 2027, aided by the upcoming commissioning of its Korba plant. In legal updates, the Delhi High Court dismissed Ambuja Cements' interim trademark plea against JSW Cement regarding the Jal Kavach brand name, though the main lawsuit remains pending. Finally, today's news illustrates the vital role of Battery Energy Storage Systems in managing renewable intermittency and firming grid power. Keep this question in mind for your meetings today: How does Adani Green Energy's BESS milestone at Khavda impact the group's renewable energy strategy and grid integration? Have a great day.",
- "_model": "gemini-3.5-flash-lite",
- "date": "2026-12-09",
- "generated": "2026-12-09T07:55:08.334608+05:30",
+ "script": "Good morning, Aashish. Here is your Adani briefing for Thursday, 10 December. Today's major developments span retail debt issuances, port acquisitions, regulatory developments in green energy, and block deals in the power business. First, in capital markets, Adani Enterprises Limited, or A-E-L, saw exceptional demand on day one of its public Non-Convertible Debenture issue. The company targeted a base issue of 500 crore rupees with a green-shoe option to retain up to 1,000 crore rupees. By Wednesday afternoon, bids reached 1,500 crore rupees, driven by high-net-worth and non-institutional categories. The debentures offer annual yields up to 9.25 percent across three- and five-year tenures, providing an attractive yield premium over bank deposits. Over in logistics, Adani Ports and Special Economic Zone, or A-P-SEZ, completed the acquisition of Karanja Terminal and Logistics for 682 crore rupees following approval from the National Company Law Tribunal. A-P-SEZ plans to invest over 2,000 crore rupees over the next decade to double the terminal's annual capacity from 5 million metric tonnes to 10 million metric tonnes, reinforcing its strategic position in the Mumbai harbour region. In renewable generation, Adani Green Energy Limited, or A-G-E-L, faces regulatory action in Maharashtra. The state forest department cited a project cost discrepancy for the 1,500 megawatt Tarali Pumped Storage Project. Following a directive from the state forest minister, authorities requested A-G-E-L to deposit 4 percent of the full 5,675 crore rupee project cost, equaling 227 crore rupees, toward conservation efforts for the Sahyadri Tiger Reserve. Turning to power, GQG Partners sold a 3 percent stake in Adani Power through a massive open-market block deal worth over 10,000 crore rupees at 181 rupees per share. Despite recent share price pullbacks, global brokerage firm Bernstein issued an Outperform rating on Adani Power with a target price of 220 rupees per share. In building materials, Ambuja Cements faced a temporary setback in the Delhi High Court. The court rejected Ambuja's interim plea to stop JSW Cement from using the brand name Jal Kavach, though the main trademark infringement suit remains pending. On the distribution front, Adani Electricity Mumbai Limited earned three Gold Awards at the International Convention on Quality Control Circles in Dhaka for its operational Six Sigma initiatives. Finally, former Kerala Ports Minister Ahammad Devarkovil strongly denied media allegations regarding undisclosed payments related to port projects, stating he received no funds and welcomes any official inquiry. Today's key business concept is the Pumped Storage Project, or P-S-P. PSP assets act like giant water batteries, using cheap off-peak power to pump water uphill and releasing it through turbines during peak hours. Here is a question to consider today: Why would Adani Enterprises issue retail bonds at a 9.25 percent yield when bank financing might offer lower baseline rates? Think about liability diversification and tapping retail liquidity when bank deposit yields drop. Have a productive day ahead.",
+ "_model": "gemini-3.5-flash",
+ "date": "2026-12-10",
+ "generated": "2026-12-10T08:30:52.969847+05:30",
  "counts": {
-  "fresh": 83,
-  "archive": 504
+  "fresh": 71,
+  "archive": 545
  }
 }
