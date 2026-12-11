@@ -1,12 +1,12 @@
 {
  "tarali": [
   {
-   "id": "bd4610e169b9",
-   "title": "Tarali hydropower project : Centre asks Jharkhand forest officer to probe, Maharashtra seeks Rs 227 crore from Adani",
-   "source": "The Indian Express",
+   "id": "97f9b194f89f",
+   "title": "After review, Maharashtra govt hikes Adani company’s wildlife conservation deposit to Rs 227 crore for Satara power project",
+   "source": "The Times of India",
    "tier": "independent",
-   "date": "2026-12-10T05:20:48+05:30",
-   "url": "https://www.hindustantimes.com/cities/pune-news/adanis-tarali-project-forest-dept-flags-cost-gap-seeks-227-crore-101796841753416.html"
+   "date": "2026-12-10T21:49:00+05:30",
+   "url": "https://indianexpress.com/article/india/adani-tarali-hydropower-project-227-crore-wildlife-conservation-10999098/"
   },
   {
    "id": "41e7f240d416",
@@ -66,6 +66,14 @@
  "kenya": [],
  "west-bengal": [
   {
+   "id": "11ca70ff1dd3",
+   "title": "GIFT Nifty down 190 pts; SAIL, Adani Green, AU Bank MTAR Tech, Milky Mist among top stocks in focus",
+   "source": "Business Today",
+   "tier": "independent",
+   "date": "2026-12-10T23:48:00+05:30",
+   "url": "https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-down-190-pts-sail-adani-green-au-bank-mtar-tech-milky-mist-among-top-stocks-in-focus-572496-2026-12-11"
+  },
+  {
    "id": "13942a17f151",
    "title": "From ropeways to ring roads: Karan Adani reveals the group’s next big bets at ET Bengal Ascends",
    "source": "The Economic Times",
@@ -110,12 +118,20 @@
  ],
  "dharavi": [
   {
-   "id": "f6205411248f",
-   "title": "Adani Urban Developers secures ₹5,000 crore HUDCO funding for Dharavi redevelopment",
-   "source": "CNBC TV18",
+   "id": "26300e737fd7",
+   "title": "Adani may buy power from Mumbai dump near its Dharavi housing project",
+   "source": "The Indian Express",
    "tier": "independent",
-   "date": "2026-12-08T18:50:46+05:30",
-   "url": "https://www.cnbctv18.com/market/hudco-sanctions-rs-5000-crore-loan-for-dharavi-redevelopment-project-20050765.htm"
+   "date": "2026-12-10T08:18:44+05:30",
+   "url": "https://indianexpress.com/article/cities/mumbai/bmc-likely-sell-power-deonar-waste-plant-adani-electricity-trials-december-25-10999193/"
+  },
+  {
+   "id": "4a5e22f40f55",
+   "title": "Adani secures ₹5,000 crore HUDCO loan for first phase of Dharavi redevelopment",
+   "source": "ET Realty",
+   "tier": "independent",
+   "date": "2026-12-09T10:05:18+05:30",
+   "url": "https://realty.economictimes.indiatimes.com/amp/news/industry/adani-secures-5000-crore-hudco-loan-for-first-phase-of-dharavi-redevelopment/136580061"
   },
   {
    "id": "b30fcacedf7a",
@@ -143,6 +159,30 @@
   }
  ],
  "debt-funding": [
+  {
+   "id": "9235ae85cced",
+   "title": "GQG funds sell nearly three-fourths of Adani Power holding; what their other Adani bets reveal",
+   "source": "Moneycontrol",
+   "tier": "independent",
+   "date": "2026-12-10T01:27:00+05:30",
+   "url": "https://www.moneycontrol.com/news/business/stocks/gqg-funds-sell-nearly-three-fourths-of-adani-power-holding-what-their-other-adani-bets-reveal-14099940.html"
+  },
+  {
+   "id": "c0e8673a48be",
+   "title": "Adani Enterprises bond issue gets Rs 1,482 cr bids, nearly three times base issue size",
+   "source": "Business Today",
+   "tier": "independent",
+   "date": "2026-12-09T19:42:00+05:30",
+   "url": "https://www.businesstoday.in/markets/stocks/story/adani-enterprises-bond-issue-gets-rs-1482-cr-bids-nearly-three-times-base-issue-size-572301-2026-12-10"
+  },
+  {
+   "id": "09e35c309fdd",
+   "title": "Adani Power shares slip 27% from record high; Bernstein maintains 'outperform' call",
+   "source": "Business Today",
+   "tier": "independent",
+   "date": "2026-12-09T15:38:26+05:30",
+   "url": "https://www.businesstoday.in/markets/stocks/story/adani-power-shares-slip-27-from-record-high-bernstein-maintains-outperform-call-572154-2026-12-09"
+  },
   {
    "id": "dead3eebd9fa",
    "title": "ICICI Prudential, SBI Funds said to buy into Adani Power sale",
@@ -182,30 +222,6 @@
    "tier": "independent",
    "date": "2026-12-09T00:54:00+05:30",
    "url": "https://www.livemint.com/market/stock-market-news/adani-power-share-price-falls-5-5-after-block-deals-should-you-buy-sell-or-hold-stock-up-32-in-1-year-11796786141923.html"
-  },
-  {
-   "id": "44f2b3d1be36",
-   "title": "Top 10@10: Adani Power’s $1 billion stake sale, Starlink roadblock, Scotch tariff tensions",
-   "source": "CNBC TV18",
-   "tier": "independent",
-   "date": "2026-12-08T22:00:23+05:30",
-   "url": "https://www.cnbctv18.com/business/top-10at10-adani-powers-usd-1-billion-stake-sale-starlink-roadblock-scotch-tariff-tensions-20050844.htm"
-  },
-  {
-   "id": "3134375d6719",
-   "title": "GQG sells 3% in Adani Power for over 10,000 crore",
-   "source": "The Times of India",
-   "tier": "independent",
-   "date": "2026-12-08T21:32:00+05:30",
-   "url": "https://timesofindia.indiatimes.com/business/india-business/gqg-sells-3-in-adani-power-for-over-10000-crore/articleshow/136576572.cms"
-  },
-  {
-   "id": "db8b31ef0b64",
-   "title": "Adani Power shares tumble 7% after block deal involving more than 73 crore shares",
-   "source": "The Economic Times",
-   "tier": "independent",
-   "date": "2026-12-08T11:20:26+05:30",
-   "url": "https://m.economictimes.com/markets/stocks/news/adani-power-shares-tumble-7-after-block-deal-involving-more-than-73-crore-shares/articleshow/136549528.cms"
   }
  ],
  "business-moves": [
