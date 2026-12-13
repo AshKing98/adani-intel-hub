@@ -1,5 +1,20 @@
 [
  {
+  "date": "2026-12-13",
+  "kind": "weekly",
+  "title": "Week in review",
+  "file": "audio/weekly/2026-12-13.mp3",
+  "secs": 484
+ },
+ {
+  "date": "2026-12-13",
+  "kind": "daily",
+  "title": "Adani Faces Maharashtra Probe and Court Scrutiny Amid PPA Wins and NCD Demand",
+  "file": "audio/daily/2026-12-13.mp3",
+  "words": 481,
+  "secs": 266
+ },
+ {
   "date": "2026-12-12",
   "kind": "daily",
   "title": "Adani Group expands port footprint, sees debt demand, and gains power momentum",
