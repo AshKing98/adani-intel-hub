@@ -1,5 +1,250 @@
 [
  {
+  "date": "2026-12-14",
+  "headline": "Maharashtra orders Adani Green probe as coal wins and evening power gains emerge",
+  "summary": "Maharashtra Chief Minister Devendra Fadnavis ordered an inquiry into Adani Green Energy over reported cost revisions for a Satara pumped storage project. Meanwhile, Adani Group secured blocks in commercial coal auctions, and Adani Power was noted as well placed for rising evening power tariffs.",
+  "stories": [
+   {
+    "id": "df0e862293f0",
+    "company": "agel",
+    "what": "Maharashtra Chief Minister Devendra Fadnavis ordered an investigation into Adani Green Energy Limited over alleged irregularities in its Tarali Pumped Storage Project application in Satara. The state alleges the company slashed the project's reported cost from ₹5,675 crore to ₹56.75 crore to lower wildlife conservation dues from ₹227 crore to ₹2.2 crore.",
+    "why": "Scrutiny over compliance and environmental dues poses regulatory and reputational risks for the group's major pumped storage expansion in Maharashtra.",
+    "brief": {
+     "happened": "Maharashtra Chief Minister Devendra Fadnavis ordered a probe into Adani Green Energy Limited regarding its application for the 1,500-megawatt Tarali Pumped Storage Project in Satara district. In an interview with Mumbai Tak, Fadnavis stated the company was 100% at fault for attempting to cut mandatory wildlife conservation payments. The development follows reports that the company revised its project cost down from ₹5,675 crore to ₹56.75 crore in submissions to the Forest Department, lowering its required wildlife conservation liability from ₹227 crore to ₹2.2 crore.",
+     "background": "On November 13, The Indian Express reported that Adani Green Energy had submitted a notarised affidavit reducing the reported project cost. Although situated on non-forest land, the project required Forest Department clearance and a statutory conservation contribution.",
+     "next": "The Maharashtra government will conduct a full investigation into the application and project cost revisions.",
+     "numbers": [
+      "1,500-megawatt project capacity",
+      "Cost slashed to ₹56.75 crore from ₹5,675 crore",
+      "Wildlife contribution cut to ₹2.2 crore from ₹227 crore",
+      "4% statutory project cost contribution required for wildlife conservation"
+     ],
+     "views": [
+      "Devendra Fadnavis says the company is 100% at fault and could not decide lower payments unilaterally",
+      "Indian Express reports the cost reduction was done via a notarised affidavit to the forest department",
+      "Devendra Fadnavis alleges Adani Green paid only 1% of the Detailed Project Report preparation cost citing absence of forest land"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Official findings of the Maharashtra government investigation into the Tarali project application.",
+    "terms": [
+     "DPR"
+    ],
+    "title": "Maharashtra: On Adani project cost revision row, Fadnavis says company was ‘100% at fault’",
+    "url": "https://scroll.in/latest/1097723/maharashtra-on-adani-project-cost-revision-row-fadnavis-says-company-was-100-at-fault",
+    "source": "Scroll.in",
+    "coverage": 15,
+    "also": [
+     {
+      "source": "The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOd3FhR0xSQU1TQzlLU0NicGd1cmU3SFVMY0dnY1U3VFNuNElQcXRsbXJ4ZFVGSHpZak52ZE04VWRxUnloeGxCTllwdXZ2a1EzWlFnRWNhSXJZRkRiLTl3TXBuY1BkS1JXcVBGUG5VbDlfclg4Xy1qS0EwYUtJbmNOZ3Fqbm1WN0dFOXlMNURuVGREY2VJRmU2ZTVaaHVrby1qa01HQVd6Y2pleUJjdG9QeVVYblZQN05aczFUakphMzBsWjR0a3lGNDNPclbSAdMBQVVfeXFMTlhYSUZFcDdXdVlmTmJpVTE3OGxMRExpdXE1dU1RSHBDaTJnWUlpczRiRUFOWk53M1hOMlRqbk9UMzl1YmFveG1JNThiY1M3dkxNWW0xOWo4YkJDRWZuT3JockYwUno0d1R4Y1lhS3duU0p6bFNOVnl5Uk9sTU1veWo3QzU1QmZaMkNFQjhrb0syVVQ1amRabkt3ZlkxRFJDMVV6YWFGYlBVRC1pMk9EckZvRFExblVlN2dxdFlseXFkckEwSjYzMk5KVlRRaExWTXlmYw?oc=5"
+     },
+     {
+      "source": "Deccan Herald",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQMTdEUVZ2eXhuNzVNbDNhMkprTHNZSUk1ZGZ0OTZIVHpnRTFMNkNWeEtHVU55WFMxS0NldXY3d2l0VEZITFNjbmxLeUFJRkhfRE9xYlZyU2tiSnFtOGJvMUpvdlhha3ZzWmFNVm5LMlVDeldtSy1XVHVNUVkwaFFnRjk2SjZ3SGE3WE42NWhQQ2FYR0xiOElQMjhCWGJCZzhiS1J4cEpoc2pvWmNvV0s5amItMGRnZ2JVRjlBQy1PMHRtcnlEY25MZzljOFRWUWRMUjZlcmVWRkxybkVVY092eUZXTGdRR3RoX0FNZ1hJTnJ4LWM?oc=5"
+     },
+     {
+      "source": "The Financial Express",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNc2VWTEpFRHZCMmNnOUZKWGlpbnhINzNzZlhpcVpRZi1xWjkyY3FIVFB4LWR1N2ZYM25INUhxU3k5OEpLd0IwZXhQRU1KNmJwYjVRRkdOanM3bXB0d1RBbmtiaXdWZHlIdWhOR1lMUHREZklEQ2FLdXltc3NMbjhPQ3ROMW9XQnkzZ3dBUVhuMDBYLVJBRkw2UmNreWZoNl9XV2RXZWpvV09aSTZMQTFMbWc4T0VFaDlaN1ozVzNMcHhvWjlSQ2pnbF9XMXVYaGZCYS1TbVQ2OHI5S2RXb1RXZnlqYXV1dmg4ckVLYkxKZkNTVkRrSFZ1U0FR0gGAAkFVX3lxTE96UlJwNjE2dUVGZnVjcHB6YkI5ZjlqeVRPZnJzQ0JMRkVvOGhFWmlMTTBJdlJjNE1ETTVFWGFjdnU4ejlEcHBDUXdRd2lOMENrWVNlRnZUZVpFZkpOVUd2S0lZc3JSRFBrY3NLVEhEeHlEVzdBRFd0NHNPb1FQTUpxU0ZZNE5ZWEFJUC1YNWltQUtlNktNZG5tUzM4TnRIa1Fjdi1neDVrb2VpMENZQl9OeDE2aUxsSV85cmZCWHZPaElQQ0I4MkR3UXpldUljRDNFaXFDS0NUVGhHVm11RDFiYzdJLUM2TnoyWmJLSEthSnJRaE4wRHhmV05NLVFPcXM?oc=5"
+     },
+     {
+      "source": "TheWire.in",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYXk0VEdldmpkcUgwMGZBdHFzY1BNQXo2RS1VdGRXUEdfR2wzbVRvS0Y4UTUwZENZcGljdW9XSURlb1VkcFZ3ejFoY0VuRVhHek5XZzlNUVBfNTlIOTQzM2FWTzlJZDk2WndTN19LWkxvUDVMZ1h6a010YjkyMTA1ZUoyMkY5WERfcXo3TUVJNFlPTWJtazdwSlpILXRDelZZSjlFM0E2RUtwWFdNRFpyM3BhclRSX3o3TmtndVlCONIB0gFBVV95cUxNbnZqZ0tUVmNEckFFRTNvcDh1Vm5aUkUxa1N4dlVNMlVmUVlUZk9YY2lXZmh1OEFrSFNlUXBjRGhGbkhOTkVTWVR3ZWxuOE0ybHJ2NG8tTVQ1U2Q3dDIxNXZmdWJCb0g2Ml94dkRPOUhYT2I2d2doalNhaC1HTkF6SEtOeV9iNGljdnFlU3hnb1lCTFlXZ0d6UjU0WVVMVDhkWmtOQTM0WHV3a3R6ZGxfYUMwN2JGdmplbzFER1hPMFF4cUNCV3BSOHZxbU1UWEdvbWc?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "f517b98608b1",
+    "company": "group",
+    "what": "Adani Group and Reliance Industries emerged as key preferred bidders in the latest commercial coal mine auctions. The auctions included 15 mines across seven states, covering over 13.8 billion tonnes of coal resources.",
+    "why": "Securing primary fuel reserves supports Adani's integrated coal-to-power business and ensures long-term feedstock security.",
+    "brief": {
+     "happened": "Adani Group and Reliance Industries emerged among the key winners in the latest round of commercial coal mine auctions in India. The government offered 15 blocks spread across seven states to both private and public sector entities. The Adani Group secured resources to build out its established coal-to-power operations, alongside Reliance Industries which made a significant entry into commercial mining.",
+     "background": "India has been expanding commercial coal mine auctions to boost domestic energy production and fuel security, drawing major bids from national conglomerates.",
+     "next": "Formal allotment and operational execution timelines will follow the preferred bidder selection.",
+     "numbers": [
+      "15 mines offered across 7 states",
+      "Over 13.8 billion tonnes of estimated coal resources"
+     ],
+     "views": [
+      "Business Standard reports Adani Group and Reliance Industries emerged as preferred bidders",
+      "Business Standard reports the auction puts over 13.8 billion tonnes of resources under commercial ownership"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Mine development timelines and operationalisation schedules for the newly awarded coal blocks.",
+    "terms": [],
+    "title": "Reliance, Adani group expand coal footprint amid India's energy push",
+    "url": "https://www.business-standard.com/industry/news/reliance-adani-group-expand-coal-footprint-amid-india-s-energy-push-126121300747_1.html",
+    "source": "Business Standard",
+    "coverage": 1,
+    "also": []
+   },
+   {
+    "id": "280b6d8060e5",
+    "company": "power",
+    "what": "Brokerage firm Bernstein reported that Adani Power is best positioned to gain from evening bilateral power market prices projected to reach approximately ₹15 per unit in 2027. The advantage is driven by its thermal generation fleet and the upcoming commissioning of its Korba plant.",
+    "why": "Higher evening merchant and bilateral tariffs allow generation utilities to capture wider operating margins during peak deficit hours.",
+    "brief": {
+     "happened": "According to a research report by brokerage Bernstein, Adani Power is identified as the best-positioned power generation company in India to benefit from surging evening electricity prices. Evening power rates in the bilateral market could reach around ₹15 per unit by 2027 as state distribution companies sharply increase power procurement to satisfy peak demand cycles. Adani Power's capacity base and upcoming commissioning of its Korba power facility were highlighted as key operational advantages.",
+     "background": "Electricity procurement demand by distribution companies for 2027 has hit a five-year high, but generation capacity constraints have left several recent peak power procurement tenders undersubscribed.",
+     "next": "Adani Power is set to advance the commissioning of its Korba power facility.",
+     "numbers": [
+      "Around ₹15 per unit projected evening bilateral market price in 2027",
+      "Distribution company demand for 2027 power at 5-year high"
+     ],
+     "views": [
+      "Bernstein report states Adani Power is best placed due to generation scale and the Korba plant commissioning",
+      "BW Businessworld reports bids have failed to attract enough supply even at tariffs of ₹15 per unit"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Commissioning dates for the Korba plant and clearing rates in upcoming peak power supply tenders.",
+    "terms": [
+     "DISCOM"
+    ],
+    "title": "Adani Power Best Placed To Gain From Rs 15 Evening Power Prices: Report",
+    "url": "https://www.businessworld.in/article/adani-power-best-placed-to-gain-from-rs-15-evening-power-prices-report-637306",
+    "source": "BW Businessworld",
+    "coverage": 5,
+    "also": [
+     {
+      "source": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPUEI4VHVfS2NzdnZzV3JzWjBKOEwyWU9JZHg5T0NBUC1mdTMyd1NpX3otOXZMbTc1eHlhLXdBblo5S1JZSUd1b0RRN1ZYUHFKOFJwSEhabEl5NjRtazhXZ0dSbEJLWWo2NFNMazZMWDhxclhrbWJwN2JDUGU5eHBIM1ExS1NoZHNFMjY4RGpDclc4cVI0SldVc0dXakxlSU9ueHFoVGJWTDZsOFRjMzZ3WUdtaTliVWRXSkFUcHpnY1ozUG93czY4VDlLRHE2NVZST0ZKblRKQlpsU1Q3M0RKTzRRS0tQUU5ad0o2T2wyUzdxZnBRWUVsRmI5QUF6eG0wRmVBUtIB_gFBVV95cUxPbVRpODBmbEVmNmdTcUk5RThDWWtqa2UyZVh1dzBkWTgzaHZXanhhNzVEbFM5azJQbFYyMGpEUXlHN0hLT19XVGkxNjlEbzg4M1pzeWlFTERwT0lVcW1iSUNNbFFjeHFRdzk5V253VTVMN2o1ai15TkJwMUtaZEpqUm15NHVYc29pQk5ZbzVkd3pqdHlLVnNRRnp2ZXRIcFFyYmFCMms1MnhKS1ExdWZmY0RTZE1ISkh6QUlQZ1JsQ3dNQkdyZHFNblRRWmhMaXRwZ0laVjN6VG82Y1dLQlktLXIwTlcyVEcxTUtRWWNmN0JUdmtpUnd4YlFFMUl5dw?oc=5"
+     },
+     {
+      "source": "Livemint",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZ1EyS1JVSGxONFItMUtkcW9aOTd6RHNCdld1ZlZScVppNVY2dnZnQnZOMkVNcVVHdWo1bVVXOHM5YmROcmJXZFQ0cVJwODI1czhHQm0xczUya1lGY0lZcmVNQ0stc1ZCQ0FMX1I4Nl8yd0E4T2FzcFZEdXhGQkRCeFZHVDhqZ0JxVjFPSm5QcHlNRS1mVkVJYjdjcGx3Z3NEMVhMWElCcndkWFpfakU4NjBUczhmNTh6bk5qd085NE1xY2luVTlLeEUxaXRiNmYtMzVISW1nWXI4Rk1zMmh4MW1wN19oazJaUVhzOG4yTEpzWDZHaC1YTkp0ZXAzRVXSAYQCQVVfeXFMUHY1ZTNLcGFHcjNOMlBMUENjTF9jV1RjUXc3LUYwYVNHVmZiWUtDWDBQZzhKLWtLVTQtRjFLNGJEcHdUb2ZEc3JIYkVuWGNrMGRPakpWZmI1SXhmYVAyZmVHTFZnZGxsYlVwUmhMSFZvWEpGT3ZjSkJVdDhMNnJKV3c3eTVNSFlKQzdJSHNlTXdqVW9OSzhLT1VvVWVkbm5GbENtLTJZWk9QUXMwa3J5bE1JMy1meHZDa1pRMGR1QzlwVmZkcVFlaHlSZDN3N29jaVQ3aW9sMW1wNXV1SGxtNkhwQjVheEozRWZPNGV3NGhMUFJiMHBLODFWX1hBTGxJYlJHaTM?oc=5"
+     },
+     {
+      "source": "The Tribune",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcm9veERSMUVzMmY5OEFScDdiUmtqTl81OHVpZ0ZfeTk3eU1EMWFuQUhGd2VDdEpUNlFrN2tmaDdRd1doTWxLQV84M3I4WmhDSWtneS1nTWVXSkNDbU8yQl9rVzFUT2ViR3hMLWYyMTU5dUlTODJGem1NZUtFbEVHdG0zNnBmSXFqa0N1RXllRHp3ZkVZYTBVd3hzQlo3RXh0ZG1LUThLbUYzQTlwRlFQWFk2MDZERkVYZWFMN0RyR19zd01hekFTSkctNkxCT2xrYkHSAdIBQVVfeXFMTXJvb3hEUjFFczJmOThBUnA3YlJrak5fNTh1aWdGX3k5N3lNRDFhbkFIRndlQ3RKVDZRazdrZmg3UXdXaE1sS0FfODNyOFpoQ0lrZ3ktZ01lV0pDQ21PMkJfa1cxVE9lYkd4TC1mMjE1OXVJUzgyRnptTWVLRWxFR3RtMzZwZklxamtDdUV5ZUR6d2ZFWWEwVXd4c0JaN0V4dGRtS1E4S21GM0E5cEZRUFhZNjA2REZFWGVhTDdEckdfc3dNYXpBU0pHLTZMQk9sa2JB?oc=5"
+     },
+     {
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONTJ1bnhtb2h1Tl9rT1NvUjNEYnRXM09fdzBjbzJzTW9HYnNVakRPQkZNZGpHUzhaQldyemk0T3VMYlBIOG8zODR4cTE3a3JVa2FjMm1SZEJyTWM2dTBLLWZaRTg0M2htQ3JXS2xsb0M1Mnk3RVl2RUhOelpwemNhV3gtaWVpeC10ZXNhWjZEaGZfYkMwUUdPZ3ppdFl3YUtlalhVTzFuOGpQb3Q2d3N1UnpHeThMMmZnaFh6QWRKWEtWWDVnb1E?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "4f011f3f56e8",
+    "company": "legal",
+    "what": "The Delhi High Court questioned Indian Oil-Adani Gas Private Limited on how it accessed non-public filings in a case filed by Great Eastern Energy Corporation, including an unfiled Petroleum and Natural Gas Regulatory Board affidavit. Counsel for the company explained that the document was obtained clerk-to-clerk.",
+    "why": "Adverse procedural remarks by the High Court bring scrutiny to legal practices within the joint venture's regulatory disputes.",
+    "brief": {
+     "happened": "A Delhi High Court bench comprising Justice Prathiba M Singh and Justice Dinesh Bhatt expressed surprise after discovering that Indian Oil-Adani Gas Private Limited obtained the entire case file in a petition brought by Great Eastern Energy Corporation Limited. The material included an affidavit by the Petroleum and Natural Gas Regulatory Board that was not yet placed on official court record. On December 10, counsel for Indian Oil-Adani Gas stated the file came via the authority counsel's office, remarking that clerk-to-clerk exchanges happen regularly.",
+     "background": "The underlying dispute involves Great Eastern Energy Corporation Limited and regulatory proceedings before the Petroleum and Natural Gas Regulatory Board.",
+     "next": "The High Court is examining the explanations submitted regarding access to non-public regulatory case records.",
+     "views": [
+      "Company counsel stated in court that the document was obtained clerk-to-clerk from authority counsel's office",
+      "Delhi High Court bench raised eyebrows and noted it had never witnessed this practice"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Further court directions or inquiries regarding regulatory document access by the joint venture.",
+    "terms": [],
+    "title": "'Never witnessed this': Delhi HC raises eyebrows over Indian Oil-Adani Gas access to third-party court files",
+    "url": "https://www.nationalheraldindia.com/national/very-strange-delhi-hc-questions-indian-oil-adani-gas-over-access-to-3rd-party-court-records",
+    "source": "Telegraph India",
+    "coverage": 4,
+    "also": [
+     {
+      "source": "National Herald",
+      "url": "https://www.nationalheraldindia.com/national/very-strange-delhi-hc-questions-indian-oil-adani-gas-over-access-to-3rd-party-court-records"
+     },
+     {
+      "source": "Outlook India",
+      "url": "https://www.outlookindia.com/business/very-strange-delhi-hc-on-indian-oil-adani-gas-gaining-access-to-court-record-as-third-party"
+     },
+     {
+      "source": "Daily Excelsior",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNek9ndm1jbk9qODFQb2YyM3YtUE5SRWNCeU8yT0FINE5za3ZVZi1YcU1rT016VEdrZl9hYkM5R19uWERDTUtxTEQzU0VrY3hsbkFKTDZ6Q0UtYWFreFFQeUZZekdteUFvVVQyVzEzeDNHbERNQ093c3RWclA2RVo0TnF2R3MteVdPcGlGZTVTMndNVHlEYlJrcElIb0NOOXRkTVBCaTJCRXNiOWl5a0d1aHl3YlZqYkVTYU0yYmpiMHprNkIz0gHEAUFVX3lxTE16T2d2bWNuT2o4MVBvZjIzdi1QTlJFY0J5TzJPQUg0TnNrdlVmLVhxTWtPTXpUR2tmX2FiQzlHX25YRENNS3FMRDNTRWtjeGxuQUpMNnpDRS1hYWt4UVB5Rll6R215QW9VVDJXMTN4M0dsRE1DT3dzdFZyUDZFWjROcXZHcy15V09waUZlNVMyd01UeURiUmtwSUhvQ045dGRNUEJpMkJFc2I5aXlrR3VoeXdiVmpiRVNhTTJiamIwems2QjM?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "1bfb85629f2f",
+    "company": "power",
+    "what": "Adani Power featured among the top wealth creators between 2021 and 2026 in Motilal Oswal's 31st Annual Wealth Creation Study. The broader study noted India's top 100 creators added ₹122 lakh crore in wealth over the five-year timeframe.",
+    "why": "Provides benchmark data on Adani Power's five-year market performance relative to the wider power infrastructure sector.",
+    "brief": {
+     "happened": "Motilal Oswal released its 31st Annual Wealth Creation Study covering the 2021 to 2026 performance period, featuring Adani Power alongside the fastest corporate wealth creators in India. The study revealed that the top 100 companies added ₹122 lakh crore in aggregate wealth during this period. The overall cohort generated a 23% compound annual growth rate, significantly outpacing the benchmark Sensex index's 8% return.",
+     "background": "The wealth creation study tracks multi-year market capitalization expansion across Indian listed companies, comparing historical sector gains against broader equity indices.",
+     "next": "Adani Power continues commercial execution amid ongoing capital expenditure across its power fleet.",
+     "numbers": [
+      "₹122 lakh crore added by top 100 creators (2021-2026)",
+      "23% CAGR for top creators versus 8% CAGR for the Sensex",
+      "Study benchmarked returns over a 5-year cycle"
+     ],
+     "views": [
+      "Motilal Oswal study notes top wealth creators comfortably outpaced the benchmark index returns"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Sustained return ratios and earnings expansion in upcoming quarterly reports.",
+    "terms": [
+     "CAGR"
+    ],
+    "title": "Adani Power - Up to 99% CAGR in 5 years. Here are the market's 10 fastest wealth creators from 2021-2026",
+    "url": "https://m.economictimes.com/markets/stocks/news/up-to-99-cagr-in-5-years-here-are-the-markets-10-fastest-wealth-creators-from-2021-2026/adani-power/slideshow/136695640.cms",
+    "source": "The Economic Times",
+    "coverage": 1,
+    "also": []
+   },
+   {
+    "id": "e63e9a569256",
+    "company": "group",
+    "what": "Industrialist Gautam Adani visited Nationalist Congress Party leader Sharad Pawar at his Silver Oak residence in Mumbai on December 12 to convey greetings on his 86th birthday.",
+    "why": "Reflects ongoing stakeholder and regional political relationship management in Maharashtra, an essential state for group operations.",
+    "brief": {
+     "happened": "Industrialist Gautam Adani visited Nationalist Congress Party leader Sharad Pawar at his Silver Oak residence in Mumbai on Saturday, December 12, to wish him on his 86th birthday. The meeting took place alongside visits and communications from other high-profile political figures, including Union Home Minister Amit Shah, who spoke to Pawar by phone.",
+     "background": "Senior national and state political leaders visited Mumbai over the weekend to greet Pawar on his 86th birthday celebrations.",
+     "next": "Continued engagement with regional infrastructure and industrial stakeholders in Maharashtra.",
+     "numbers": [
+      "86th birthday of Sharad Pawar",
+      "Meeting held on Saturday, December 12, 2026"
+     ],
+     "views": [
+      "Telegraph India and Mid-Day report Gautam Adani visited Silver Oak alongside other political dignitaries"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Regional stakeholder environment across key Maharashtra-based infrastructure developments.",
+    "terms": [],
+    "title": "Visit from Gautam Adani, phone call from Amit Shah for Sharad Pawar on 86th birthday",
+    "url": "https://www.thehindu.com/news/national/maharashtra/narendra-modi-amit-shah-and-gautam-adani-extend-birthday-greetings-to-sharad-pawar/article71808048.ece",
+    "source": "Telegraph India",
+    "coverage": 9,
+    "also": [
+     {
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/maharashtra/narendra-modi-amit-shah-and-gautam-adani-extend-birthday-greetings-to-sharad-pawar/article71808048.ece"
+     },
+     {
+      "source": "ThePrint",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSmFNSGF2WGhyc1dCQjNOdnIwdHRNRjZfRnJ1SjVZR2VlT25STWh0Y1Npa1ZjMi13YWd4SGRsdXpvbng1N29vNk9oZHRITWxYaFBzbUFTU0ZMMFNoUUNvUDhQdW1nOHJLaEcxaGUwVnBfWWNjRVptbUV4dlZ3NjNMdmJhcUJra1RSLWY0anoyNGp4QWdrc2hTdEJIWXdjSi1rcEVaeE9NaUJEbGM1Y1RfZnRfSHdNX2dIOHZzOTFfbXNoQm5SemVJX3p30gHPAUFVX3lxTFB1enRQRC1GcjdxVmZiOW9qSDM1dWhjVG02OWZKVzF1Y2g2eUlYU3I1aHNUd3FsUno3UjRGMm5BZmxqaUdFeXBLUS16N1UzY0pjVEY4QVVmd04taWJsNlJqVnFWLVVhbmsyb0VRNXdzblhFSGIzR1pYRkJUME5nM1N2ZUI5R01PWjdRalozVlcxVWpib2RfclVMaEc4THJsTVF6UmtUbFBMb1paT2FNOFJfMUJHMEswY1ZDT2tEaUR0dXN5ZXBmWXFoSjY4SVhIcw?oc=5"
+     },
+     {
+      "source": "The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNZXJMVy01X1V4c2pOeEgtNktCOXJYSnpRMXM4S1VZUmU3OExkV3pfeFBndTQtRVNCQ25zVGRpT1JybUlscnJ4M2F3RE45VzA0cUp4NjVwbFVMOFRGUEVtNkRqXzkxN0hPVlFnMEN1WXA5X1RGRVJyU3Y2MVZRTFY3YlhsNURkLThlUlBmM1NqQXdXcDVPWEF3MDU3SDNOOFpaZDhlN1ZqQWtuSHp4OW40YUFQQ3JPM0dvZlZScGE3akp1c2t3MFc2b3hYTThkdVhnV3NPQVFKRGVVX2dQSTg5d0NBQXZNMUFTeEFrckg2aFnSAfYBQVVfeXFMT2hQczJwZFgtRXhFUnRqcmhZNjFpTUg3blJQTXg3aWZuUmNQLVJ2T2JPeVR5Q1g3ZmpfenlxVGN6YTg3WHZmbU8yUjF2Yl9hamNxWS03cmoxeDlXeEFJRXhqM2pwZzRWaEcyal9oSjFyREZPWVlRMEQwT3BsWGc4XzYxMmlDX1ZMV3R3YnhsSy1HSnJJWDFLMnNEQTBxem50bm1OS0k0XzNWRWg1bWIyR196X1JXYVAzMDUxV0dnMlhiX2VJSlEzalRqMWh4TUllMWw2eF9ZaGZhc291OXBFb3VrNS1FLTlMblpacVQ4ZTR3N2J1Zy1R?oc=5"
+     },
+     {
+      "source": "Mid-Day",
+      "url": "https://www.mid-day.com/mumbai/mumbai-news/article/sharad-pawars-birthday-industrialist-gautam-adani-visits-sharad-pawar-on-his-86th-birthday-in-mumbai-watch-video-23663747"
+     }
+    ]
+   }
+  ],
+  "concept": {
+   "term": "Peak Tariff Arbitrage",
+   "explain": "Peak tariff arbitrage occurs when power utilities capitalise on wide price discrepancies between standard baseload hours and high-demand peak intervals, such as evening hours. As distribution utilities face acute shortages during non-solar evening periods, bilateral tariffs can surge to levels like ₹15 per unit. Thermal and flexible generators with uncommitted capacity or timely plant commissionings can deploy output to capture substantial operating margins during these specific deficit windows."
+  },
+  "question": {
+   "q": "How does the projected ₹15 per unit evening power price impact Adani Power's capacity commercialisation strategy for assets like Korba?",
+   "a": "Higher peak evening rates allow generators to capture wider spreads through untied merchant capacity or short-term bilateral contracts rather than locking 100% of capacity into fixed, long-term power purchase agreements. For upcoming units like Korba, timing commissioning to match these peak structural deficits lets the company optimise baseload fuel costs against premium evening tariffs, significantly improving asset return metrics."
+  }
+ },
+ {
   "date": "2026-12-13",
   "headline": "Adani Faces Maharashtra Probe and Court Scrutiny Amid PPA Wins and NCD Demand",
   "summary": "Adani Green Energy faces an investigation and a ₹227 crore conservation demand in Maharashtra, while Delhi High Court scrutinizes IOAGPL over leaked files. Meanwhile, Adani Enterprises closed a heavily oversubscribed ₹1,786.9 crore NCD issue, and Adani Green secured 25-year PPAs for 410 MW.",
