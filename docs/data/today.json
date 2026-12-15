@@ -1,45 +1,139 @@
 {
- "headline": "Maharashtra orders Adani Green probe as coal wins and evening power gains emerge",
- "summary": "Maharashtra Chief Minister Devendra Fadnavis ordered an inquiry into Adani Green Energy over reported cost revisions for a Satara pumped storage project. Meanwhile, Adani Group secured blocks in commercial coal auctions, and Adani Power was noted as well placed for rising evening power tariffs.",
+ "headline": "Adani advances nuclear, capital raising, and data hubs amid state scrutiny in Maharashtra",
+ "summary": "Adani Group businesses saw substantial operational movements across energy, infrastructure, and retail debt issuance. Adani Enterprises drew strong oversubscription for its NCD issue, while Adani Power expanded into nuclear energy corporate structures and Jeet Adani endorsed Google's remarks on the $15 billion Vizag AI hub. Concurrently, Maharashtra ordered an investigation into an Adani Green pumped storage proposal.",
  "stories": [
   {
-   "id": "df0e862293f0",
-   "company": "agel",
-   "what": "Maharashtra Chief Minister Devendra Fadnavis ordered an investigation into Adani Green Energy Limited over alleged irregularities in its Tarali Pumped Storage Project application in Satara. The state alleges the company slashed the project's reported cost from ₹5,675 crore to ₹56.75 crore to lower wildlife conservation dues from ₹227 crore to ₹2.2 crore.",
-   "why": "Scrutiny over compliance and environmental dues poses regulatory and reputational risks for the group's major pumped storage expansion in Maharashtra.",
+   "id": "d73ba3a7f96c",
+   "company": "ael",
+   "what": "Adani Enterprises' fourth public non-convertible debenture (NCD) issue attracted ₹1,786.9 crore in bids across three days. The demand was led by high-net-worth individuals, representing 3.6 times the base issue size of ₹500 crore.",
+   "why": "Demonstrates resilient retail and HNI domestic liquidity support for the group's flagship incubator arm beyond institutional channels.",
    "brief": {
-    "happened": "Maharashtra Chief Minister Devendra Fadnavis ordered a probe into Adani Green Energy Limited regarding its application for the 1,500-megawatt Tarali Pumped Storage Project in Satara district. In an interview with Mumbai Tak, Fadnavis stated the company was 100% at fault for attempting to cut mandatory wildlife conservation payments. The development follows reports that the company revised its project cost down from ₹5,675 crore to ₹56.75 crore in submissions to the Forest Department, lowering its required wildlife conservation liability from ₹227 crore to ₹2.2 crore.",
-    "background": "On November 13, The Indian Express reported that Adani Green Energy had submitted a notarised affidavit reducing the reported project cost. Although situated on non-forest land, the project required Forest Department clearance and a statutory conservation contribution.",
-    "next": "The Maharashtra government will conduct a full investigation into the application and project cost revisions.",
+    "happened": "Adani Enterprises Limited concluded bidding for its fourth public debt offering, securing ₹1,786.9 crore in bids. The base issue size was ₹500 crore, with an overall issue size of ₹1,000 crore including the green shoe option. High-net-worth individuals accounted for the largest share, bidding ₹963 crore. Total bids from individual investors stood at ₹1,106 crore, while corporate and institutional participation contributed ₹680.9 crore.",
+    "background": "The offering represents Adani Enterprises' fourth public non-convertible debenture issuance aimed at raising long-term domestic debt from diverse investor pools.",
+    "next": "Allotment and listing of the non-convertible debentures will proceed on designated stock exchanges.",
     "numbers": [
-     "1,500-megawatt project capacity",
-     "Cost slashed to ₹56.75 crore from ₹5,675 crore",
-     "Wildlife contribution cut to ₹2.2 crore from ₹227 crore",
-     "4% statutory project cost contribution required for wildlife conservation"
+     "₹1,786.9 crore total bids received",
+     "₹500 crore base issue size (3.6x subscription)",
+     "₹1,000 crore total size including green shoe (1.8x subscription)",
+     "₹963 crore contributed by HNIs",
+     "₹680.9 crore from corporate and institutional investors"
     ],
     "views": [
-     "Devendra Fadnavis says the company is 100% at fault and could not decide lower payments unilaterally",
-     "Indian Express reports the cost reduction was done via a notarised affidavit to the forest department",
-     "Devendra Fadnavis alleges Adani Green paid only 1% of the Detailed Project Report preparation cost citing absence of forest land"
+     "BW Businessworld reports exchange data showed strong demand across individual and institutional classes",
+     "Fortune India reports bidding closed on the third day with high-net-worth individuals driving bulk demand"
     ]
    },
    "evidence": "independent",
-   "watch": "Official findings of the Maharashtra government investigation into the Tarali project application.",
+   "watch": "Final basis of allotment and deployment of proceeds into incubating businesses",
    "terms": [
-    "DPR"
+    "NCD",
+    "green shoe option"
    ],
-   "title": "Maharashtra: On Adani project cost revision row, Fadnavis says company was ‘100% at fault’",
-   "url": "https://scroll.in/latest/1097723/maharashtra-on-adani-project-cost-revision-row-fadnavis-says-company-was-100-at-fault",
-   "source": "Scroll.in",
-   "coverage": 15,
+   "title": "Adani Enterprises’ NCD Issue Draws Rs 1,787 Cr Bids, HNIs Pump In Rs 963 Cr",
+   "url": "https://www.businessworld.in/article/adani-enterprises-ncd-issue-draws-rs-1-787-cr-bids-hnis-pump-in-rs-963-cr-637917",
+   "source": "BW Businessworld",
+   "coverage": 16,
    "also": [
     {
-     "source": "The Indian Express",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOd3FhR0xSQU1TQzlLU0NicGd1cmU3SFVMY0dnY1U3VFNuNElQcXRsbXJ4ZFVGSHpZak52ZE04VWRxUnloeGxCTllwdXZ2a1EzWlFnRWNhSXJZRkRiLTl3TXBuY1BkS1JXcVBGUG5VbDlfclg4Xy1qS0EwYUtJbmNOZ3Fqbm1WN0dFOXlMNURuVGREY2VJRmU2ZTVaaHVrby1qa01HQVd6Y2pleUJjdG9QeVVYblZQN05aczFUakphMzBsWjR0a3lGNDNPclbSAdMBQVVfeXFMTlhYSUZFcDdXdVlmTmJpVTE3OGxMRExpdXE1dU1RSHBDaTJnWUlpczRiRUFOWk53M1hOMlRqbk9UMzl1YmFveG1JNThiY1M3dkxNWW0xOWo4YkJDRWZuT3JockYwUno0d1R4Y1lhS3duU0p6bFNOVnl5Uk9sTU1veWo3QzU1QmZaMkNFQjhrb0syVVQ1amRabkt3ZlkxRFJDMVV6YWFGYlBVRC1pMk9EckZvRFExblVlN2dxdFlseXFkckEwSjYzMk5KVlRRaExWTXlmYw?oc=5"
+     "source": "Fortune India",
+     "url": "https://www.fortuneindia.com/markets/adani-enterprises-ncd-issue-subscribed-nearly-36-times-on-day-3-hnis-account-for-bulk-of-demand/175299"
     },
     {
-     "source": "Deccan Herald",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQMTdEUVZ2eXhuNzVNbDNhMkprTHNZSUk1ZGZ0OTZIVHpnRTFMNkNWeEtHVU55WFMxS0NldXY3d2l0VEZITFNjbmxLeUFJRkhfRE9xYlZyU2tiSnFtOGJvMUpvdlhha3ZzWmFNVm5LMlVDeldtSy1XVHVNUVkwaFFnRjk2SjZ3SGE3WE42NWhQQ2FYR0xiOElQMjhCWGJCZzhiS1J4cEpoc2pvWmNvV0s5amItMGRnZ2JVRjlBQy1PMHRtcnlEY25MZzljOFRWUWRMUjZlcmVWRkxybkVVY092eUZXTGdRR3RoX0FNZ1hJTnJ4LWM?oc=5"
+     "source": "The Economic Times",
+     "url": "https://economictimes.indiatimes.com/markets/bonds/adani-enterprises-ncd-issue-oversubscribed-3-6-times-closes-at-rs-1787-crore-as-hnis-drive-demand/articleshow/136655535.cms"
+    },
+    {
+     "source": "Moneycontrol.com",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPeER6MWdDOUNXV0FKUWc4M05scUN0N1AtWDVMcDdmWmluTkZVSXVla29lNUQxNFpfYjJTTEtoaGs2QldFRVpmd0hRbGpRdGxMejM1bHJXVFV1bkxGT0tBNjVmSlg4MTlvbENrdW9kZXpod0d2azB5eGdpZ0pmX0k4bjc0MmNmVWRaSXpua0dFa196bWE0eVRJZWRleWp0OG1neHFEM0pMYjA4YWdFc1lsblNoRE1Db1JJMEhJTzM1UHRHUnpFdE9EU3VyMDkxbTlST0xFY0lyR25rMHBsZjh1bEZUd3pXaUl5YnRKX2tzd1hxVjVLNk1UZy130gH_AUFVX3lxTE1jN3VlT2RYMFAyOGRKcklYWjhKSVo2enI4MEtncDVyMEdKOTFEbkdnRFY3MXEyTXBhRkRNc3cyZ1dnTVA1SmI2d1AtOUIwd2dnNl9ZUmhpNmdpdDFoWHRsS0pDeFBGYUtTZFB4NGk4dUJKWENvMl9MeTFoanZhdFl5c1FodEZQWTFiT0tWbFBnM0pFTlhrV0hfNmJ1Q3dKOGVndjRFLS1lbGJuSW1BcHZ4d1lDdURMRW5JZkgwekZnd0tkc1NER2VnUnUtVWNuYTNhTDE0emxScUkyRHVxMGJfX0hTY0Jac1pWNXpsQzBCMWd5QXZ2eERrY3JBcDlqNA?oc=5"
+    },
+    {
+     "source": "The Tribune",
+     "url": "https://www.tribuneindia.com/news/business/hni-investors-drive-adani-enterprises-rs-1787-crore-ncd-subscription-to-3-66-times/"
+    }
+   ]
+  },
+  {
+   "id": "edc396091423",
+   "company": "power",
+   "what": "Adani Power subsidiary Adani Atomic Energy Ltd incorporated Progressive-Gujarat Atomic Energy Ltd (PGAEL) on 13 December 2026. The new vehicle has an authorised capital of ₹5 lakh to generate, transmit, and distribute nuclear power.",
+   "why": "Positions Adani Power early to capitalise on India's prospective opening of the atomic energy sector to private operators under the SHANTI Act framework.",
+   "brief": {
+    "happened": "Adani Power announced via an exchange filing that its arm Adani Atomic Energy Ltd incorporated a wholly-owned subsidiary named Progressive-Gujarat Atomic Energy Ltd on 13 December 2026. The entity was created with an authorised share capital of ₹5 lakh, split into 50,000 equity shares of ₹10 each. It is chartered to generate, transmit, and distribute power derived from nuclear or atomic energy.",
+    "background": "Adani Power MD Anil Sardana recently highlighted nuclear power safety amid expectations of private sector entry under the SHANTI Act to curb coal dependence.",
+    "next": "Awaiting regulatory clearance and statutory frameworks opening commercial nuclear generation to private firms.",
+    "numbers": [
+     "₹5 lakh authorised capital",
+     "50,000 equity shares of ₹10 each",
+     "Incorporated on 13 December 2026"
+    ],
+    "views": [
+     "Company exchange filing states entity will focus on generation, transmission, and distribution of atomic energy",
+     "Adani Power MD Anil Sardana says nuclear energy has only 0.03 accidents per terawatt-hour globally"
+    ]
+   },
+   "evidence": "independent",
+   "watch": "Policy rollout and guidelines under the SHANTI Act for private atomic ventures",
+   "terms": [
+    "SHANTI Act"
+   ],
+   "title": "Adani Power arm incorporates subsidiary Progressive-Gujarat Atomic Energy",
+   "url": "https://www.thehindubusinessline.com/companies/adani-power-arm-incorporates-subsidiary-progressive-gujarat-atomic-energy/article71813714.ece",
+   "source": "The Hindu BusinessLine",
+   "coverage": 7,
+   "also": [
+    {
+     "source": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX3J6ZGpBS3R1ODUta0tmbnJtaVVqbGRSamVZb20yQUcxMWZQa2pTNHVpTjJLV0tBbTEtZlV4NU9Qc2RkQWJlY0tqa3F4Tzg1T0JwQ1djMFRkbjMxZ1pmU0ZzN21Jcmt2X2czV09SYnBOOUtONmtaRGR5N1BiV3AtR3lWNkQ0b2F3aUpZNGRnNldpMXpuSW0wVkktVlVMV1pfRWJma2s4RUNOcGFneHF6TG5MWGVVLWdxdVp3akFkSDlJWGVtODh2ZTJ6dzZ6UUR3WjhOQjRZb0JEUdIB3wFBVV95cUxNS0ljdERhLThvUWUtN1NWQ3h2MVUxeVlrV0JHeDYxeGZnaFNnWDF2UXpxQk0xNlFsYzQxNWFDRW9XdFFjZEJSMFlHRklWMFpFN2VCbzQ2bm9lT1pIZkpiVWlNaXZ4UWJQYW4wZ2g3cTh4OUtBWnJURjgzRUh2c2lINEZjaUhsbGp3bHpUZ25fQk5sXzhuN1JUYXVmVHpPNXd4ZndfSVZ4VWVCa2lxM1dfTEhyQUxRV0E2WnNTQjhvTnhCY0YyZm1tTkEyRUdmSkdWZ0poWWJhX1ZrS1dlU0Vz?oc=5"
+    },
+    {
+     "source": "BusinessLine",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZ1NVdlFpLWkyaTROQXZSOWxCQzhlSzZQUW91S1BWWlA4RlpNYzZJZTdHd3FUaExDR0x4NnZfOVJYU0FOdkU3bTdKX0YycGxsTTJ6Um9fdy1UVXhNVHFVVGxHME9UTENudC13VkNnV2tjRXlOQjdPVXd4QjE3eWRkRWNZNk8zXzJLQ3ljQmJzNm1QMG15UEtzaUxzMXl1QkQ5RG9GOFBwRlVFVHZ0aHlvd2tfYkJ3SklScU1iX2NoN2dTNERoTTlpaEd6elgzUDRRaFF3d3JvONIB3gFBVV95cUxQV3pBekJoa1hrZy03QkVMSlJCZzczM3BnS0w1dkZPeGFVYi1VNjdZbXdNTWhoTGVKeHgxZDh2Y0xGcVJUWUpuS3RkZ0I1OHlNY1ktMFFlM1pkeVhubURXYXNHY3NHXzlYVlBhZHVlUU9TMFY4cW40ZGxoS1ZxYXNIeFRBcVEwV1F5cVpJT3Z2WEdydGlmZnhReWlhMkhiRDhlbkl1aThjbVFLYjhZNFJSd082Mk1wN1U4S3liU0NpbGlQUVBtQk1hZzA2RDlCQkVBd1ZYc3BkNnJjVThiNEE?oc=5"
+    },
+    {
+     "source": "PSU Connect",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWlZvelRjbXJ5bERETnhWWTFXaFNxcFBCQ3dwRHpkSGhmRmJoT3V2dEpKMVRGZ0kyd1IwY3lvNmRMM3Z4YmlDanNmdjNtYUJuOHlWSU13dVJiLTVLX0lKOG50NWU0SnNFV1FhdFNhSHhyQ0tvNFF6azl2ejE1MUNtRnhJMzRsSUYtLU82cEFOVXBNN2ZrbVFSWWJIRW1IeDducUd6clFjLTIxcHFk?oc=5"
+    },
+    {
+     "source": "Rediff MoneyWiz",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYzY3azBzSExDamVYWEZ6OFBrbjJHTWNMMzh0eGRDY2xQRFZ5ZnhmaVhzOGhzU1ZxSDNWZlhWU05IUTVfYTBRWFBfQmJ4RE5Yck9QeGZTYnVYbFcwd0dCTl9fTGs5RnY1UVk1Vnp4Vk96bkhQOG0xa0xZVnF5UU52eThvTkRyZjlNZzF6VENyTW9BZ2E4ek1HbTJmNjRVR3oxT2EwN2VnbmcwNlJLSXfSAa4BQVVfeXFMTWM2N2swc0hMQ2plWFhGejhQa24yR01jTDM4dHhkQ2NsUERWeWZ4ZmlYczhoc1NWcUgzVmZYVlNOSFE1X2EwUVhQX0JieEROWHJPUHhmU2J1WGxXMHdHQk5fX0xrOUZ2NVFZNVZ6eFZPem5IUDhtMWtMWVZxeVFOdnk4b05EcmY5TWcxelRDck1vQWdhOHpNR20yZjY0VUd6MU9hMDdlZ25nMDZSS0l3?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "964e9d58704a",
+   "company": "agel",
+   "what": "Maharashtra Chief Minister Devendra Fadnavis ordered a state investigation into Adani Green Energy's proposal for the Tarali Pumped Storage Project. The Chief Minister publicly asserted that the company was entirely responsible for irregularities in its application.",
+   "why": "Highlights regulatory and political compliance risks for Adani Green's expanding energy storage portfolio across key states.",
+   "brief": {
+    "happened": "Maharashtra Chief Minister Devendra Fadnavis announced on Friday in Nagpur that the state government will investigate alleged irregularities committed by Adani Green Energy Limited regarding its application for the Tarali Pumped Storage Project. The Chief Minister stated during an interaction at the 'Mumbai Tak' event that the company violated rules and was '100 per cent at fault'.",
+    "background": "Pumped storage projects form a critical component of renewable energy integration to provide grid stability and balancing power in India.",
+    "next": "State government enquiry proceedings and submission of formal findings regarding the Tarali project application.",
+    "numbers": [
+     "100 per cent at fault asserted by the Chief Minister",
+     "Announced 13 December 2026"
+    ],
+    "views": [
+     "Chief Minister Devendra Fadnavis says the company was 100 per cent at fault and violated application rules",
+     "Deccan Herald reports the state will investigate the alleged application irregularities"
+    ]
+   },
+   "evidence": "independent",
+   "watch": "Formal notices or penalties issued by the Maharashtra government",
+   "terms": [
+    "Pumped Storage Project"
+   ],
+   "title": "Maharashtra CM Fadnavis orders probe into Adani Green's Tarali project proposal, says company violated rules",
+   "url": "https://www.deccanherald.com/india/maharashtra/maharashtra-cm-fadnavis-orders-probe-into-adani-greens-tarali-project-proposal-says-company-violated-rules-4252465",
+   "source": "Deccan Herald",
+   "coverage": 20,
+   "also": [
+    {
+     "source": "The New Indian Express",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQUk5MEQ5dFFFS0ZzbTNBMGdOZ1RWZ3pQb2x2YUN0R1VGLVRMQ28yY3kzN0FjTHpCODZHc1YzVlBSamZHSkVnVWNQWFNGeUhGcUJYdnVhaDduYVVYZ2oyY3I5MHdBM2pEMnQ1ckxxZzhWMGd1UF9PMGZvbFRNVklCR2ZJNmtDbml6SWxLcVVtMHlldkVwOUpUTlo0UHdMaXc5ckF6bUhFTEVBYUduTkJoVHJIelFsTTRMWWVuQUlmUlVyRzNJcXlHdnhDR0RIUW55U3Zsb3h6UGxhckZEWmZCbmJ5ZUtVUHBub1F5eGFR0gH7AUFVX3lxTE5peDdkYnFMckJHS2VGUDI5eVB1OTFvZnNJbkVuWDM2ZVhkVlB2UUFQWjNiUldDbW9UMXN1YlVEOXdsYTFNX2dJSjFJMVd0VXpJcjByUXRablMyMmtHNnNEMDJ5U3VJbDBKaEZUb3pNaHJKM1ViMmJiVy1XQmV1LXNORUVoRXBJaDBkRGxYWXNfSnV3aG00U1NvaGhTZUloMmFwVWxWM1dSV2pHT29pbVIyR0F1N2NQVlZzUVAyRnhBVmdYbG91VFg0a1AzcXQwN0RzV0otaU1yV2RVR0tHWjh0Nmp3Y1d2dXJaRTlzTHZoeUdhMUJiT3VvM0t3?oc=5"
+    },
+    {
+     "source": "The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPbkVlRTlzOThzc2k0VHYzTDBYbWtpTlUwd1lrVmZsS29EUEEzSVBDY1JBWTRVWTlyV1ZyeDkzMEQtMVZubzk1R1QybkNsRE1mRW1JX2w1YXVkSGRjM1QxT2ZtSmFXY3Q3U2VKd2FpYjBPankydHBiS2ZCSy1EZXJYdjB2NkpMNW9sRE5HYmZHT3hYLVNPTVpOV05zTk1DSnB2YWNaeUo5OVJNOUVMY3FCRHF4Z18zbzVoQXJ4SWZwS1ZIbFRCTExNWUxkMkxDdnJSSDQ2eElwQk9fQVVVeFpNTUNJZDA3RlpqNHBKS1JfdjExUWlLYl9hOVBHSUdHUdIBgwJBVV95cUxQRXZBUHpONkk0TEFEcmxlZllKa3VTbF9TTHV0WDJHVzZHSkJ6UlMzUnhyYWlIVllZdm1OaWtFQVJVcUZ3ZnBDR0FCWTV1SllOMUhsSmlYY1I4cTRUazMydTl6WjgzMmM2TUVaMUVPMXpjdVQwdmdNNmJUMU4zdzVORHBFRzQzR2VndFN0aWZvNENVUXpaUS12WjVYWTF2NldsdUpCcmVnOUFPSHN2Unkxc01jbVF5akVqYTBSN3FodGlhYWxiaW4zdXNLUTJNaUpLTnhZVHM5VjZDYmx6bFVSendSMlFIZGlVSG1MTW85VnBsUWEwNGFSNUJrRTU2ZDZuUkVz?oc=5"
     },
     {
      "source": "The Financial Express",
@@ -47,206 +141,195 @@
     },
     {
      "source": "TheWire.in",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYXk0VEdldmpkcUgwMGZBdHFzY1BNQXo2RS1VdGRXUEdfR2wzbVRvS0Y4UTUwZENZcGljdW9XSURlb1VkcFZ3ejFoY0VuRVhHek5XZzlNUVBfNTlIOTQzM2FWTzlJZDk2WndTN19LWkxvUDVMZ1h6a010YjkyMTA1ZUoyMkY5WERfcXo3TUVJNFlPTWJtazdwSlpILXRDelZZSjlFM0E2RUtwWFdNRFpyM3BhclRSX3o3TmtndVlCONIB0gFBVV95cUxNbnZqZ0tUVmNEckFFRTNvcDh1Vm5aUkUxa1N4dlVNMlVmUVlUZk9YY2lXZmh1OEFrSFNlUXBjRGhGbkhOTkVTWVR3ZWxuOE0ybHJ2NG8tTVQ1U2Q3dDIxNXZmdWJCb0g2Ml94dkRPOUhYT2I2d2doalNhaC1HTkF6SEtOeV9iNGljdnFlU3hnb1lCTFlXZ0d6UjU0WVVMVDhkWmtOQTM0WHV3a3R6ZGxfYUMwN2JGdmplbzFER1hPMFF4cUNCV3BSOHZxbU1UWEdvbWc?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQak5tMkRUbkhJdkRlMm41YnpkZnJScFZuSjNsdGpPTzVSVVRkWTVZNGo1NWc1WFZzWDg5SlNCVGhkTVk1Uy1nMUsxRWpTZ1FzV3dyRkRLYjN2OVlYQTYtdThQUTRaa3NLRTQtRjE1eVBzTTV6TXpMb1ZubXlqRmZpV29wWnlBZkRBNkNCSVVfNzk1anRNMVdpWUdLTkdGZ1hHV016MUlkS2w5N2N4LXkwbS0zRG9XQXZiSC1mOWk1NzduLWJ0cFRSME56LXPSAdIBQVVfeXFMTW52amdLVFZjRHJBRUUzb3A4dVZuWlJFMWtTeHZVTTJVZlFZVGZPWGNpV2ZodThBa0hTZVFwY0RoRm5ITk5FU1lUd2VsbjhNMmxydjRvLU1UNVNkN3QyMTV2ZnViQm9INjJfeHZETzlIWE9iNndnaGpTYWgtR05BekhLTnlfYjRpY3ZxZVN4Z29ZQkxZV2dHelI1NFlVTFQ4ZFprTkEzNFh1d2t0emRsX2FDMDdiRnZqZW8xREdYTzBReHFDQldwUjh2cW1NVFhHb21n?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "2794e6152a4e",
+   "company": "group",
+   "what": "Adani Group Director Jeet Adani publicly endorsed Google CEO Sundar Pichai's remarks on the $15 billion Visakhapatnam AI hub. Pichai highlighted the project during his meeting with Prime Minister Narendra Modi in Miami.",
+   "why": "Underlines the group's positioning in hyperscale digital infrastructure and high-value partnerships for domestic AI data centers.",
+   "brief": {
+    "happened": "Adani Group Director Jeet Adani noted on Monday that strategic infrastructure acts as a catalyst for India's AI transformation following comments by Google and Alphabet CEO Sundar Pichai. Pichai had discussed the $15 billion Visakhapatnam AI hub with Prime Minister Narendra Modi in Miami. Jeet Adani stated the group is proud to build one of the world's largest sustainable digital gateways via the partnership.",
+    "background": "Adani Group has been expanding into data centre developments and digital infrastructure to support growing domestic enterprise and AI demand.",
+    "next": "Execution and buildout phases of the Visakhapatnam digital infrastructure gateway.",
+    "numbers": [
+     "$15 billion investment scale for the Vizag AI hub"
+    ],
+    "views": [
+     "Jeet Adani says strategic infrastructure is the catalyst for India's AI transformation",
+     "Sundar Pichai highlighted the $15 billion Vizag AI hub during discussions with the Indian Prime Minister"
+    ]
+   },
+   "evidence": "independent",
+   "watch": "Groundbreaking milestones and power supply tie-ups for the Vizag facility",
+   "terms": [],
+   "title": "'Proud to build': Jeet Adani welcomes Sundar Pichai's remarks on $15 bn Vizag AI hub",
+   "url": "https://www.businesstoday.in/latest/corporate/story/proud-to-build-jeet-adani-welcomes-sundar-pichais-remarks-on-15-bn-vizag-ai-hub-573212-2026-12-14",
+   "source": "Business Today",
+   "coverage": 1,
+   "also": []
+  },
+  {
+   "id": "37348bdcfc9f",
+   "company": "airports",
+   "what": "Tata Projects secured multiple civil and engineering contracts from the Adani Group across airports, real estate, urban renewal, and thermal power. Engagements include works at Lucknow International Airport and the 2,400 MW Pirpainti power plant in Bihar.",
+   "why": "Reflects execution outsourcing across key infrastructure verticals to institutional EPC partners to hit delivery timelines.",
+   "brief": {
+    "happened": "Tata Projects Limited secured multiple engineering, procurement, and construction contracts spanning Adani Group verticals. The mandates cover City Side Development at Lucknow International Airport, premium residential towers in Bandra, Mumbai, redevelopment of Motilal Nagar I in Goregaon West, and civil and infrastructure works for the 2,400 MW Pirpainti Ultra Super Critical Thermal Power Project located in Bihar.",
+    "background": "Adani Group maintains massive multi-sector capital expenditure requiring top-tier EPC contractors to execute complex projects simultaneously.",
+    "next": "Execution and staged delivery of infrastructure packages across the airport, real estate, and power sites.",
+    "numbers": [
+     "2,400 MW capacity for Pirpainti Ultra Super Critical project"
+    ],
+    "views": [
+     "ET Infra reports the deals strengthen ties between Tata Projects and Adani Group across diverse sectors"
+    ]
+   },
+   "evidence": "independent",
+   "watch": "Execution progress on the Pirpainti thermal project and Lucknow airport city-side real estate",
+   "terms": [
+    "EPC",
+    "Ultra Super Critical"
+   ],
+   "title": "Tata Projects bags infrastructure, power sectors, and real estate projects from Adani Group",
+   "url": "https://www.millenniumpost.in/business/adani-group-entrusts-tata-projects-with-key-infra-development-projects-across-sectors-686948",
+   "source": "ET Infra",
+   "coverage": 3,
+   "also": [
+    {
+     "source": "Realty Plus Magazine",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUmh6d1dZcFJvOFhVTVdoUGc2bk1HZVdvQ2pkY2h3aW9UUUdCWnZWRnFxbXJXaEJETU5zRTFkWm1xc25MVE5DUk9Qb0pDUEs2OENiMHZUWWQ1OWdIZVFibU9FMXYtcVAwV0c2R2RkZ2xDdGlaZkR1RzBBdVpHR2hQREk4ck9pMDhpVG1zc3I0c19JWWVoZDRURFZFM3ZUeXRnam83MGxWR3dHREl5OUZrcmVWMWw?oc=5"
+    },
+    {
+     "source": "MillenniumPost",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYmVNMWxURGxWU2NLVGFHS2VlNEJPTkotR2JSS212V2V0d2xxX2xNeTFBMWhTRFdCQ0xBXzQ1VkpmVWlxN0lIdDQyQXhqZ2hpcnNFS3pBMXloUU1kamZ4X24taEVZLTFIelJJOENLQVZaWnc2OUFCZmFEVE9LeVlOci1va2Q0c1B5YkpSQThqNUYzTDY2WGVZaWJ5YWZRdUxmNHRLUUJ6cVV4M3NIUU02bGRtYXdlaWYwcWxpdTlrcUk3Wi04U21yQmY1b9IB0AFBVV95cUxPNWpzUXI3TXVTRC1wWWVvYVlXQzc5ajByWENidVRVbVQyaFFZdmxWcjdSVmM4RnF2bU91QXhyQS1vdHEtZDNPQXEwWWc5R0dwa1E3X0tUbklDUkpZSnBpZ0xHMEt2WnZHNElOdk02UF96ajFMV0ItR3hyWlV3cS1mR2dXcnhoOFZOeHNhdld0Q0NfbVN3UkVyRjFzUTl3S0FpSGpRWkZRSml5cEVZcTI5VU1LQ25NaDJkVFo5Uk11dTJ4andJTnhyQXg0MWRVYzZm?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "481ffbcf149c",
+   "company": "apsez",
+   "what": "Adani Krishnapatnam Port mechanised coal handling at North Berth-5 in Nellore, executed by Adani Infra India. Separately, APSEZ acquired 100% of Karanja Terminal & Logistics via insolvency resolution for an upfront payment of ₹682.01 crore.",
+   "why": "Increases handling efficiency and turn-around times on the eastern coast while completing opportunistic distressed terminal acquisitions.",
+   "brief": {
+    "happened": "Adani Krishnapatnam Port Limited announced the completion of coal handling mechanisation at North Berth-5 in SPSR Nellore district, with installation executed by Adani Infra India Limited. Additionally, legal advisers confirmed that Adani Ports and Special Economic Zone acquired 100% shareholding in Karanja Terminal & Logistics Pvt Ltd through a corporate insolvency resolution plan for ₹682.01 crore upfront.",
+    "background": "Karanja Terminal & Logistics underwent a corporate insolvency resolution process before the Committee of Creditors approved APSEZ's acquisition plan.",
+    "next": "Operational integration of Karanja Terminal assets into the APSEZ port network.",
+    "numbers": [
+     "₹682.01 crore upfront payment for 100% of Karanja Terminal & Logistics"
+    ],
+    "views": [
+     "Adani Krishnapatnam Port announced completion of mechanisation at North Berth-5",
+     "ET LegalWorld reports Shardul Amarchand Mangaldas advised the CoC on the CIRP resolution plan"
+    ]
+   },
+   "evidence": "independent",
+   "watch": "Capacity addition and volume integration from the newly acquired Karanja Terminal",
+   "terms": [
+    "CIRP",
+    "CoC"
+   ],
+   "title": "Adani Krishnapatnam Port mechanises coal handling operations at North Berth-5",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/adani-krishnapatnam-port-mechanises-coal-handling-operations-at-north-berth-5/article71814336.ece",
+   "source": "The Hindu",
+   "coverage": 7,
+   "also": [
+    {
+     "source": "ET LegalWorld",
+     "url": "https://legal.economictimes.indiatimes.com/news/corporate-business/shardul-amarchand-mangaldas-advises-coc-as-adani-ports-acquires-karanja-port-for-682-crore/136722532"
+    },
+    {
+     "source": "ETLegalWorld",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeUltRzBhdVZhVGxfQXJWcV9NQWRFLXQ1Mkp4WFFWdnpxODBQNERiV1ZYUVRIcUxPd2NPVk1IbjdqbVVIZmxPY0hsd2xHUU9JZHFwRmlPOVQwZU14ODRKUm51WlJFNk5LcWcwdzV0eHVrTklqYTRSaDZfenFidk9NX0dTcFZaZ04zN0kyNEVGcVExallsMXl6NDV4dXJYVzNzcEx5VWNDQTh3Sk5CeTRtYUd3RGNDWW0zM1RwWUtFeG9XN2NuTHhUTlhsN1ZBUko5WUxsZ1RDeWZpV0JfdW5xUHA2VW1ISllNTUp6OU5DRjhXRXU5MEs4WEprY9IBgAJBVV95cUxNWFhBbGRSbTJuQXUzWFYyejdfdW1BRUhJd2VtbkFFNWR4dnpMdjZkMWhuQUJ0OWtGMEZDQlBHaFZCZFdxRHVGTk5UdXdCbmkyaDJGWGlzUUxEM2h6QnVRMFkwMzVJcURmaVdBcjQ2R3RNS3JXdEZqQkxuTDJYak1neUxsTFFIM1FZLUNjN0xWZU16d2JjOW1DZVBfNVVoSFVTbGltTFhVcEVaSTM5TDRhN2p2WENKOS1EWEJ3bDJiTS1SalZZMjVhUElCamU0enVya0F4QjEydFJFQ3ZlSVNqU2FOOVgwR3dwekl0SkNYTnBGcHVmODdydWtZSmxVSzZm?oc=5"
+    },
+    {
+     "source": "Maritime Gateway",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMGFxVkJYbUpVVmVxZ1o4Z2lycl8xdFBtZ2cxNWZlald5NnRHMzRzeXRVTWdHQzZTTXBnaTg2Q1lDdjhVaWM5UUxIMnZwbndBV0o4Szk1U21IM2t3S0R1VmJmZDlNUERFczNwd0Q1Wk8yZnRZU21YYnU5YUlYZVFUbktIVjBsWDlGeGI1YWNmV2pWUmFBUXppaGlR?oc=5"
+    },
+    {
+     "source": "SCC Online",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZF9YRng5Q0dPRlU0UHowRnJ5LUt6X0stejJiUmdZQlVxazlhaWt0bmVpcUJnQXBRYmdYY2ZmMFU3NlVhbm83ZmpoR3k2cDNvbkVLYWdFMUoxdjFLX3VXYTF3aG40MU9mQ0xfWVJVaW14QTBwVEp6VE5RdmV5SC1zZU54d0JCSlpGd2k3QXhMNzBmcjI1VGdvS0RZUTItVzZWck5SdEFuS3BlQnUx?oc=5"
     }
    ]
   },
   {
    "id": "f517b98608b1",
    "company": "group",
-   "what": "Adani Group and Reliance Industries emerged as key preferred bidders in the latest commercial coal mine auctions. The auctions included 15 mines across seven states, covering over 13.8 billion tonnes of coal resources.",
-   "why": "Securing primary fuel reserves supports Adani's integrated coal-to-power business and ensures long-term feedstock security.",
+   "what": "Adani Group and Reliance Industries emerged as key preferred bidders in the latest commercial coal block auctions covering 15 mines across seven states. The auctioned blocks cumulatively hold more than 13.8 billion tonnes of coal resources.",
+   "why": "Secures raw material reserves to support captive power, commercial supply, and power generation expansions amidst high national demand.",
    "brief": {
-    "happened": "Adani Group and Reliance Industries emerged among the key winners in the latest round of commercial coal mine auctions in India. The government offered 15 blocks spread across seven states to both private and public sector entities. The Adani Group secured resources to build out its established coal-to-power operations, alongside Reliance Industries which made a significant entry into commercial mining.",
-    "background": "India has been expanding commercial coal mine auctions to boost domestic energy production and fuel security, drawing major bids from national conglomerates.",
-    "next": "Formal allotment and operational execution timelines will follow the preferred bidder selection.",
+    "happened": "Adani Group and Reliance Industries emerged as preferred bidders in India's latest commercial coal block auction round. The auction offered 15 commercial coal mines distributed across seven states. The total resources across these auctioned blocks are estimated to exceed 13.8 billion tonnes, expanding domestic resource footprints for the country's major corporate groups.",
+    "background": "India has been running successive commercial coal auctions to increase domestic production and reduce import dependency across power and industrial sectors.",
+    "next": "Final mine allocation vesting orders and statutory environmental approvals for mine operationalisation.",
     "numbers": [
-     "15 mines offered across 7 states",
-     "Over 13.8 billion tonnes of estimated coal resources"
+     "15 coal mines auctioned",
+     "7 states covered",
+     "Over 13.8 billion tonnes in estimated coal resources"
     ],
     "views": [
-     "Business Standard reports Adani Group and Reliance Industries emerged as preferred bidders",
-     "Business Standard reports the auction puts over 13.8 billion tonnes of resources under commercial ownership"
+     "Business Standard reports Adani Group added major resources to its established coal-to-power operations",
+     "Business Standard reports Reliance Industries made a major push into commercial mining"
     ]
    },
    "evidence": "independent",
-   "watch": "Mine development timelines and operationalisation schedules for the newly awarded coal blocks.",
+   "watch": "Final operational clearances and capital outlay plans for the awarded coal blocks",
    "terms": [],
    "title": "Reliance, Adani group expand coal footprint amid India's energy push",
    "url": "https://www.business-standard.com/industry/news/reliance-adani-group-expand-coal-footprint-amid-india-s-energy-push-126121300747_1.html",
    "source": "Business Standard",
-   "coverage": 1,
+   "coverage": 3,
    "also": []
   },
   {
-   "id": "280b6d8060e5",
-   "company": "power",
-   "what": "Brokerage firm Bernstein reported that Adani Power is best positioned to gain from evening bilateral power market prices projected to reach approximately ₹15 per unit in 2027. The advantage is driven by its thermal generation fleet and the upcoming commissioning of its Korba plant.",
-   "why": "Higher evening merchant and bilateral tariffs allow generation utilities to capture wider operating margins during peak deficit hours.",
+   "id": "8478f8e1a4e2",
+   "company": "airports",
+   "what": "Mumbai International Airport Ltd sought urgent intervention from the Andheri Regional Transport Officer over a revised prepaid taxi fare structure. Decreased fares across roughly 400 destinations caused driver refusals and operational disruptions.",
+   "why": "Presents immediate operational and passenger satisfaction challenges at the flagship Mumbai airport hub needing municipal resolution.",
    "brief": {
-    "happened": "According to a research report by brokerage Bernstein, Adani Power is identified as the best-positioned power generation company in India to benefit from surging evening electricity prices. Evening power rates in the bilateral market could reach around ₹15 per unit by 2027 as state distribution companies sharply increase power procurement to satisfy peak demand cycles. Adani Power's capacity base and upcoming commissioning of its Korba power facility were highlighted as key operational advantages.",
-    "background": "Electricity procurement demand by distribution companies for 2027 has hit a five-year high, but generation capacity constraints have left several recent peak power procurement tenders undersubscribed.",
-    "next": "Adani Power is set to advance the commissioning of its Korba power facility.",
+    "happened": "Mumbai International Airport Limited (MIAL) addressed a letter on Monday to the Regional Transport Office of Andheri seeking immediate intervention. A fare revision implemented in November resulted in reduced prepaid fares to approximately 400 destinations, triggering driver strikes, passenger refusals, and disturbances at terminal prepaid counters that impaired operations and passenger service.",
+    "background": "Prepaid taxi and auto-rickshaw counters at airports operate under regulated fare matrices periodically updated by regional transport authorities.",
+    "next": "RTO response and potential review or upward adjustment of the disputed prepaid taxi fare schedule.",
     "numbers": [
-     "Around ₹15 per unit projected evening bilateral market price in 2027",
-     "Distribution company demand for 2027 power at 5-year high"
+     "Approximately 400 destinations saw decreased fares under the November revision"
     ],
     "views": [
-     "Bernstein report states Adani Power is best placed due to generation scale and the Korba plant commissioning",
-     "BW Businessworld reports bids have failed to attract enough supply even at tariffs of ₹15 per unit"
+     "MIAL says fare cuts led to driver dissatisfaction, refusals, and operational disturbances",
+     "Telegraph India reports airport operator requested urgent intervention to protect passenger convenience"
     ]
    },
    "evidence": "independent",
-   "watch": "Commissioning dates for the Korba plant and clearing rates in upcoming peak power supply tenders.",
+   "watch": "Resolution meetings between Andheri RTO, taxi unions, and MIAL management",
    "terms": [
-    "DISCOM"
+    "RTO"
    ],
-   "title": "Adani Power Best Placed To Gain From Rs 15 Evening Power Prices: Report",
-   "url": "https://www.businessworld.in/article/adani-power-best-placed-to-gain-from-rs-15-evening-power-prices-report-637306",
-   "source": "BW Businessworld",
-   "coverage": 5,
-   "also": [
-    {
-     "source": "The Economic Times",
-     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPUEI4VHVfS2NzdnZzV3JzWjBKOEwyWU9JZHg5T0NBUC1mdTMyd1NpX3otOXZMbTc1eHlhLXdBblo5S1JZSUd1b0RRN1ZYUHFKOFJwSEhabEl5NjRtazhXZ0dSbEJLWWo2NFNMazZMWDhxclhrbWJwN2JDUGU5eHBIM1ExS1NoZHNFMjY4RGpDclc4cVI0SldVc0dXakxlSU9ueHFoVGJWTDZsOFRjMzZ3WUdtaTliVWRXSkFUcHpnY1ozUG93czY4VDlLRHE2NVZST0ZKblRKQlpsU1Q3M0RKTzRRS0tQUU5ad0o2T2wyUzdxZnBRWUVsRmI5QUF6eG0wRmVBUtIB_gFBVV95cUxPbVRpODBmbEVmNmdTcUk5RThDWWtqa2UyZVh1dzBkWTgzaHZXanhhNzVEbFM5azJQbFYyMGpEUXlHN0hLT19XVGkxNjlEbzg4M1pzeWlFTERwT0lVcW1iSUNNbFFjeHFRdzk5V253VTVMN2o1ai15TkJwMUtaZEpqUm15NHVYc29pQk5ZbzVkd3pqdHlLVnNRRnp2ZXRIcFFyYmFCMms1MnhKS1ExdWZmY0RTZE1ISkh6QUlQZ1JsQ3dNQkdyZHFNblRRWmhMaXRwZ0laVjN6VG82Y1dLQlktLXIwTlcyVEcxTUtRWWNmN0JUdmtpUnd4YlFFMUl5dw?oc=5"
-    },
-    {
-     "source": "Livemint",
-     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZ1EyS1JVSGxONFItMUtkcW9aOTd6RHNCdld1ZlZScVppNVY2dnZnQnZOMkVNcVVHdWo1bVVXOHM5YmROcmJXZFQ0cVJwODI1czhHQm0xczUya1lGY0lZcmVNQ0stc1ZCQ0FMX1I4Nl8yd0E4T2FzcFZEdXhGQkRCeFZHVDhqZ0JxVjFPSm5QcHlNRS1mVkVJYjdjcGx3Z3NEMVhMWElCcndkWFpfakU4NjBUczhmNTh6bk5qd085NE1xY2luVTlLeEUxaXRiNmYtMzVISW1nWXI4Rk1zMmh4MW1wN19oazJaUVhzOG4yTEpzWDZHaC1YTkp0ZXAzRVXSAYQCQVVfeXFMUHY1ZTNLcGFHcjNOMlBMUENjTF9jV1RjUXc3LUYwYVNHVmZiWUtDWDBQZzhKLWtLVTQtRjFLNGJEcHdUb2ZEc3JIYkVuWGNrMGRPakpWZmI1SXhmYVAyZmVHTFZnZGxsYlVwUmhMSFZvWEpGT3ZjSkJVdDhMNnJKV3c3eTVNSFlKQzdJSHNlTXdqVW9OSzhLT1VvVWVkbm5GbENtLTJZWk9QUXMwa3J5bE1JMy1meHZDa1pRMGR1QzlwVmZkcVFlaHlSZDN3N29jaVQ3aW9sMW1wNXV1SGxtNkhwQjVheEozRWZPNGV3NGhMUFJiMHBLODFWX1hBTGxJYlJHaTM?oc=5"
-    },
-    {
-     "source": "The Tribune",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcm9veERSMUVzMmY5OEFScDdiUmtqTl81OHVpZ0ZfeTk3eU1EMWFuQUhGd2VDdEpUNlFrN2tmaDdRd1doTWxLQV84M3I4WmhDSWtneS1nTWVXSkNDbU8yQl9rVzFUT2ViR3hMLWYyMTU5dUlTODJGem1NZUtFbEVHdG0zNnBmSXFqa0N1RXllRHp3ZkVZYTBVd3hzQlo3RXh0ZG1LUThLbUYzQTlwRlFQWFk2MDZERkVYZWFMN0RyR19zd01hekFTSkctNkxCT2xrYkHSAdIBQVVfeXFMTXJvb3hEUjFFczJmOThBUnA3YlJrak5fNTh1aWdGX3k5N3lNRDFhbkFIRndlQ3RKVDZRazdrZmg3UXdXaE1sS0FfODNyOFpoQ0lrZ3ktZ01lV0pDQ21PMkJfa1cxVE9lYkd4TC1mMjE1OXVJUzgyRnptTWVLRWxFR3RtMzZwZklxamtDdUV5ZUR6d2ZFWWEwVXd4c0JaN0V4dGRtS1E4S21GM0E5cEZRUFhZNjA2REZFWGVhTDdEckdfc3dNYXpBU0pHLTZMQk9sa2JB?oc=5"
-    },
-    {
-     "source": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONTJ1bnhtb2h1Tl9rT1NvUjNEYnRXM09fdzBjbzJzTW9HYnNVakRPQkZNZGpHUzhaQldyemk0T3VMYlBIOG8zODR4cTE3a3JVa2FjMm1SZEJyTWM2dTBLLWZaRTg0M2htQ3JXS2xsb0M1Mnk3RVl2RUhOelpwemNhV3gtaWVpeC10ZXNhWjZEaGZfYkMwUUdPZ3ppdFl3YUtlalhVTzFuOGpQb3Q2d3N1UnpHeThMMmZnaFh6QWRKWEtWWDVnb1E?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "4f011f3f56e8",
-   "company": "legal",
-   "what": "The Delhi High Court questioned Indian Oil-Adani Gas Private Limited on how it accessed non-public filings in a case filed by Great Eastern Energy Corporation, including an unfiled Petroleum and Natural Gas Regulatory Board affidavit. Counsel for the company explained that the document was obtained clerk-to-clerk.",
-   "why": "Adverse procedural remarks by the High Court bring scrutiny to legal practices within the joint venture's regulatory disputes.",
-   "brief": {
-    "happened": "A Delhi High Court bench comprising Justice Prathiba M Singh and Justice Dinesh Bhatt expressed surprise after discovering that Indian Oil-Adani Gas Private Limited obtained the entire case file in a petition brought by Great Eastern Energy Corporation Limited. The material included an affidavit by the Petroleum and Natural Gas Regulatory Board that was not yet placed on official court record. On December 10, counsel for Indian Oil-Adani Gas stated the file came via the authority counsel's office, remarking that clerk-to-clerk exchanges happen regularly.",
-    "background": "The underlying dispute involves Great Eastern Energy Corporation Limited and regulatory proceedings before the Petroleum and Natural Gas Regulatory Board.",
-    "next": "The High Court is examining the explanations submitted regarding access to non-public regulatory case records.",
-    "views": [
-     "Company counsel stated in court that the document was obtained clerk-to-clerk from authority counsel's office",
-     "Delhi High Court bench raised eyebrows and noted it had never witnessed this practice"
-    ]
-   },
-   "evidence": "independent",
-   "watch": "Further court directions or inquiries regarding regulatory document access by the joint venture.",
-   "terms": [],
-   "title": "'Never witnessed this': Delhi HC raises eyebrows over Indian Oil-Adani Gas access to third-party court files",
-   "url": "https://www.nationalheraldindia.com/national/very-strange-delhi-hc-questions-indian-oil-adani-gas-over-access-to-3rd-party-court-records",
+   "title": "Adani-owned Mumbai airport seeks RTO intervention after revised prepaid taxi fares spark driver protests",
+   "url": "https://m.dailyhunt.in/news/india/english/the+telegraph-epaper-thtlgrph/adaniowned+mumbai+airport+seeks+rto+intervention+after+revised+prepaid+taxi+fares+spark+driver+protests-newsid-n736778845?listname\\u003dtopicsList\\u0026topic\\u003dfor%20you\\u0026index\\u003d1\\u0026topicIndex\\u003d0\\u0026mode\\u003dpwa\\u0026action\\u003dclick",
    "source": "Telegraph India",
-   "coverage": 4,
+   "coverage": 2,
    "also": [
     {
-     "source": "National Herald",
-     "url": "https://www.nationalheraldindia.com/national/very-strange-delhi-hc-questions-indian-oil-adani-gas-over-access-to-3rd-party-court-records"
-    },
-    {
-     "source": "Outlook India",
-     "url": "https://www.outlookindia.com/business/very-strange-delhi-hc-on-indian-oil-adani-gas-gaining-access-to-court-record-as-third-party"
-    },
-    {
-     "source": "Daily Excelsior",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNek9ndm1jbk9qODFQb2YyM3YtUE5SRWNCeU8yT0FINE5za3ZVZi1YcU1rT016VEdrZl9hYkM5R19uWERDTUtxTEQzU0VrY3hsbkFKTDZ6Q0UtYWFreFFQeUZZekdteUFvVVQyVzEzeDNHbERNQ093c3RWclA2RVo0TnF2R3MteVdPcGlGZTVTMndNVHlEYlJrcElIb0NOOXRkTVBCaTJCRXNiOWl5a0d1aHl3YlZqYkVTYU0yYmpiMHprNkIz0gHEAUFVX3lxTE16T2d2bWNuT2o4MVBvZjIzdi1QTlJFY0J5TzJPQUg0TnNrdlVmLVhxTWtPTXpUR2tmX2FiQzlHX25YRENNS3FMRDNTRWtjeGxuQUpMNnpDRS1hYWt4UVB5Rll6R215QW9VVDJXMTN4M0dsRE1DT3dzdFZyUDZFWjROcXZHcy15V09waUZlNVMyd01UeURiUmtwSUhvQ045dGRNUEJpMkJFc2I5aXlrR3VoeXdiVmpiRVNhTTJiamIwems2QjM?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "1bfb85629f2f",
-   "company": "power",
-   "what": "Adani Power featured among the top wealth creators between 2021 and 2026 in Motilal Oswal's 31st Annual Wealth Creation Study. The broader study noted India's top 100 creators added ₹122 lakh crore in wealth over the five-year timeframe.",
-   "why": "Provides benchmark data on Adani Power's five-year market performance relative to the wider power infrastructure sector.",
-   "brief": {
-    "happened": "Motilal Oswal released its 31st Annual Wealth Creation Study covering the 2021 to 2026 performance period, featuring Adani Power alongside the fastest corporate wealth creators in India. The study revealed that the top 100 companies added ₹122 lakh crore in aggregate wealth during this period. The overall cohort generated a 23% compound annual growth rate, significantly outpacing the benchmark Sensex index's 8% return.",
-    "background": "The wealth creation study tracks multi-year market capitalization expansion across Indian listed companies, comparing historical sector gains against broader equity indices.",
-    "next": "Adani Power continues commercial execution amid ongoing capital expenditure across its power fleet.",
-    "numbers": [
-     "₹122 lakh crore added by top 100 creators (2021-2026)",
-     "23% CAGR for top creators versus 8% CAGR for the Sensex",
-     "Study benchmarked returns over a 5-year cycle"
-    ],
-    "views": [
-     "Motilal Oswal study notes top wealth creators comfortably outpaced the benchmark index returns"
-    ]
-   },
-   "evidence": "independent",
-   "watch": "Sustained return ratios and earnings expansion in upcoming quarterly reports.",
-   "terms": [
-    "CAGR"
-   ],
-   "title": "Adani Power - Up to 99% CAGR in 5 years. Here are the market's 10 fastest wealth creators from 2021-2026",
-   "url": "https://m.economictimes.com/markets/stocks/news/up-to-99-cagr-in-5-years-here-are-the-markets-10-fastest-wealth-creators-from-2021-2026/adani-power/slideshow/136695640.cms",
-   "source": "The Economic Times",
-   "coverage": 1,
-   "also": []
-  },
-  {
-   "id": "e63e9a569256",
-   "company": "group",
-   "what": "Industrialist Gautam Adani visited Nationalist Congress Party leader Sharad Pawar at his Silver Oak residence in Mumbai on December 12 to convey greetings on his 86th birthday.",
-   "why": "Reflects ongoing stakeholder and regional political relationship management in Maharashtra, an essential state for group operations.",
-   "brief": {
-    "happened": "Industrialist Gautam Adani visited Nationalist Congress Party leader Sharad Pawar at his Silver Oak residence in Mumbai on Saturday, December 12, to wish him on his 86th birthday. The meeting took place alongside visits and communications from other high-profile political figures, including Union Home Minister Amit Shah, who spoke to Pawar by phone.",
-    "background": "Senior national and state political leaders visited Mumbai over the weekend to greet Pawar on his 86th birthday celebrations.",
-    "next": "Continued engagement with regional infrastructure and industrial stakeholders in Maharashtra.",
-    "numbers": [
-     "86th birthday of Sharad Pawar",
-     "Meeting held on Saturday, December 12, 2026"
-    ],
-    "views": [
-     "Telegraph India and Mid-Day report Gautam Adani visited Silver Oak alongside other political dignitaries"
-    ]
-   },
-   "evidence": "independent",
-   "watch": "Regional stakeholder environment across key Maharashtra-based infrastructure developments.",
-   "terms": [],
-   "title": "Visit from Gautam Adani, phone call from Amit Shah for Sharad Pawar on 86th birthday",
-   "url": "https://www.thehindu.com/news/national/maharashtra/narendra-modi-amit-shah-and-gautam-adani-extend-birthday-greetings-to-sharad-pawar/article71808048.ece",
-   "source": "Telegraph India",
-   "coverage": 9,
-   "also": [
-    {
-     "source": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/maharashtra/narendra-modi-amit-shah-and-gautam-adani-extend-birthday-greetings-to-sharad-pawar/article71808048.ece"
-    },
-    {
-     "source": "ThePrint",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSmFNSGF2WGhyc1dCQjNOdnIwdHRNRjZfRnJ1SjVZR2VlT25STWh0Y1Npa1ZjMi13YWd4SGRsdXpvbng1N29vNk9oZHRITWxYaFBzbUFTU0ZMMFNoUUNvUDhQdW1nOHJLaEcxaGUwVnBfWWNjRVptbUV4dlZ3NjNMdmJhcUJra1RSLWY0anoyNGp4QWdrc2hTdEJIWXdjSi1rcEVaeE9NaUJEbGM1Y1RfZnRfSHdNX2dIOHZzOTFfbXNoQm5SemVJX3p30gHPAUFVX3lxTFB1enRQRC1GcjdxVmZiOW9qSDM1dWhjVG02OWZKVzF1Y2g2eUlYU3I1aHNUd3FsUno3UjRGMm5BZmxqaUdFeXBLUS16N1UzY0pjVEY4QVVmd04taWJsNlJqVnFWLVVhbmsyb0VRNXdzblhFSGIzR1pYRkJUME5nM1N2ZUI5R01PWjdRalozVlcxVWpib2RfclVMaEc4THJsTVF6UmtUbFBMb1paT2FNOFJfMUJHMEswY1ZDT2tEaUR0dXN5ZXBmWXFoSjY4SVhIcw?oc=5"
-    },
-    {
-     "source": "The Times of India",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNZXJMVy01X1V4c2pOeEgtNktCOXJYSnpRMXM4S1VZUmU3OExkV3pfeFBndTQtRVNCQ25zVGRpT1JybUlscnJ4M2F3RE45VzA0cUp4NjVwbFVMOFRGUEVtNkRqXzkxN0hPVlFnMEN1WXA5X1RGRVJyU3Y2MVZRTFY3YlhsNURkLThlUlBmM1NqQXdXcDVPWEF3MDU3SDNOOFpaZDhlN1ZqQWtuSHp4OW40YUFQQ3JPM0dvZlZScGE3akp1c2t3MFc2b3hYTThkdVhnV3NPQVFKRGVVX2dQSTg5d0NBQXZNMUFTeEFrckg2aFnSAfYBQVVfeXFMT2hQczJwZFgtRXhFUnRqcmhZNjFpTUg3blJQTXg3aWZuUmNQLVJ2T2JPeVR5Q1g3ZmpfenlxVGN6YTg3WHZmbU8yUjF2Yl9hamNxWS03cmoxeDlXeEFJRXhqM2pwZzRWaEcyal9oSjFyREZPWVlRMEQwT3BsWGc4XzYxMmlDX1ZMV3R3YnhsSy1HSnJJWDFLMnNEQTBxem50bm1OS0k0XzNWRWg1bWIyR196X1JXYVAzMDUxV0dnMlhiX2VJSlEzalRqMWh4TUllMWw2eF9ZaGZhc291OXBFb3VrNS1FLTlMblpacVQ4ZTR3N2J1Zy1R?oc=5"
-    },
-    {
-     "source": "Mid-Day",
-     "url": "https://www.mid-day.com/mumbai/mumbai-news/article/sharad-pawars-birthday-industrialist-gautam-adani-visits-sharad-pawar-on-his-86th-birthday-in-mumbai-watch-video-23663747"
+     "source": "Dailyhunt",
+     "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxOQXF1MUJqQU5qVHdQOFphc0RDdG1DSVg2bFpKZXd6SHB1ZUllYUMxU2Z0al9oSEdKUGdFZWUtSXNydFFteGlQMzRPUnpEOHFLQ054dV9sUGZMN1VCc2xIRTBnNXowdmtBZ0R1eWtCY29yZGRzY0doaDlpMUJ1SXZBTEE3WUpNMUUzaFFFdFdsTGdCTTctYkgyLVo5Z3FhcC1Lc3EwV2RCU2VIdU4wMG15eG9pekxUVzFxZ2g2dHhxWWpVY3dfMHNJcTdEODJDTXh0dkFFcVdzUXRSRTFOWFphY2VsYWJUQXNPSTh6Z1RTRFh4T2pJX2JNb29pOExmNlo2a0JodGxKSGt0c1hiZ3ByenJndW9vOFZocnhLNVhFRElndkxKX1JTU3ZQM0F2V1lhd1o0bWhYTFNPc21ub2VIcHRSM3dPVEJvLVgxVkZYTVVZTkRmWVZRRG1DWEtfbU9adjBKbnotSjhpaUs4YkgwX0hHNlFFbENzZDdKZFBpQy1FMjNuZDF3?oc=5"
     }
    ]
   }
  ],
  "concept": {
-  "term": "Peak Tariff Arbitrage",
-  "explain": "Peak tariff arbitrage occurs when power utilities capitalise on wide price discrepancies between standard baseload hours and high-demand peak intervals, such as evening hours. As distribution utilities face acute shortages during non-solar evening periods, bilateral tariffs can surge to levels like ₹15 per unit. Thermal and flexible generators with uncommitted capacity or timely plant commissionings can deploy output to capture substantial operating margins during these specific deficit windows."
+  "term": "Green Shoe Option",
+  "explain": "A green shoe option is an over-allotment provision that allows an issuer to retain capital raised above the base issue size if investor demand exceeds targets. In Adani Enterprises' public debt issuance today, the base issue was ₹500 crore, but the green shoe provision enabled the total retention size to double to ₹1,000 crore. This gives companies flexibility to absorb strong market appetite without having to launch an entirely new issuance process."
  },
  "question": {
-  "q": "How does the projected ₹15 per unit evening power price impact Adani Power's capacity commercialisation strategy for assets like Korba?",
-  "a": "Higher peak evening rates allow generators to capture wider spreads through untied merchant capacity or short-term bilateral contracts rather than locking 100% of capacity into fixed, long-term power purchase agreements. For upcoming units like Korba, timing commissioning to match these peak structural deficits lets the company optimise baseload fuel costs against premium evening tariffs, significantly improving asset return metrics."
+  "q": "Why would Adani Power set up a dedicated atomic subsidiary like PGAEL before commercial nuclear energy is fully deregulated in India?",
+  "a": "Setting up a focused atomic entity allows Adani Power to create the regulatory, legal, and operational framework required to respond immediately once the SHANTI Act is operationalised. It establishes an early corporate vehicle for joint ventures, technology partnerships, or preliminary site evaluations ahead of competitors."
  },
- "script": "Good morning, Aashish. Here is your Adani briefing for Monday, 14 December. We begin today with regulatory developments in western India. Maharashtra Chief Minister Devendra Fadnavis has announced a state investigation into Adani Green Energy Limited over the clearance process for its 1,500-megawatt Tarali Pumped Storage Project in Satara district. Chief Minister Fadnavis told Mumbai Tak that the company was 100 percent at fault for slashing its reported project cost from 5,675 crore rupees down to 56.75 crore rupees. This cost reduction sharply lowered the mandatory statutory wildlife conservation contribution from 227 crore rupees to 2.2 crore rupees. The Chief Minister emphasised that while the project is on non-forest land, wildlife clearances were required, and the company could not unilaterally lower its contribution. Turning to the group's fuel supply operations, Adani Group and Reliance Industries have emerged as preferred bidders in the central government's latest commercial coal block auctions. The round offered 15 mines across seven states, representing over 13.8 billion tonnes of coal resources. For Adani, securing these blocks strengthens primary feedstock integration for its nationwide power portfolio. In thermal generation, a new report from brokerage firm Bernstein highlights Adani Power as the best-positioned generator to capture rising electricity prices in the bilateral market. Bilateral evening tariffs are projected to hit around 15 rupees per unit by 2027 as state power distribution companies, or DISCOMs, face severe supply deficits during evening peak hours. Bernstein points to Adani Power's existing thermal fleet and the forthcoming commissioning of its Korba facility as key operational drivers to monetise this demand. In legal news, the Delhi High Court raised eyebrows over proceedings involving Indian Oil-Adani Gas Private Limited. A bench of Justices Prathiba M. Singh and Dinesh Bhatt questioned how the joint venture obtained non-public court records, including an unfiled affidavit from the Petroleum and Natural Gas Regulatory Board, in a matter filed by Great Eastern Energy Corporation. Counsel for the company told the court the documents were obtained clerk-to-clerk from authority counsel. On the capital markets front, Motilal Oswal's 31st Annual Wealth Creation Study identified Adani Power among the leading corporate wealth creators between 2021 and 2026, a five-year period where India's top 100 firms created 122 lakh crore rupees in total wealth. Finally, on the corporate and regional front, Gautam Adani visited Nationalist Congress Party leader Sharad Pawar at his Mumbai residence on Saturday to extend personal greetings for his 86th birthday. Today's concept of the day is Peak Tariff Arbitrage, which describes how thermal power producers benefit when power prices spike during non-solar evening hours. Generators with flexible or uncommitted capacity can sell into these bilateral deficit windows at tariffs near 15 rupees per unit. Here is the question to think about today: How does the structural gap between daytime solar supply and peak evening demand influence how Adani Power allocates capacity between long-term contracts and short-term bilateral markets? Have a productive day ahead.",
+ "script": "Good morning, Aashish. Here is your Adani briefing for Tuesday, 15 December. We have several significant developments spanning retail debt, nuclear power, green energy probes, and major digital partnerships. First, in capital markets, Adani Enterprises Limited, A-E-L, saw robust domestic demand for its fourth public non-convertible debenture issue. Bidding closed on the third day with total applications reaching 1,786.9 crore rupees. That is nearly 3.6 times the base issue size of 500 crore rupees, or 1.8 times the 1,000 crore rupee target that includes the green shoe option. High-net-worth individuals were the primary driver, putting in 963 crore rupees. Second, in energy transition, Adani Power has incorporated a wholly-owned subsidiary named Progressive-Gujarat Atomic Energy Limited. Established on 13 December with an authorised capital of 5 lakh rupees under Adani Atomic Energy Limited, the new firm is positioned to generate, transmit, and distribute nuclear energy. This follows remarks by Adani Power Managing Director Anil Sardana on opening nuclear generation under the SHANTI Act framework. On the renewable front, however, Adani Green Energy faces regulatory headwinds in Maharashtra. Chief Minister Devendra Fadnavis announced that the state will investigate alleged irregularities in the company's application for the Tarali Pumped Storage Project, publicly asserting that the company was entirely at fault. In digital infrastructure, Adani Group Director Jeet Adani publicly welcomed remarks from Google Chief Executive Officer Sundar Pichai regarding their partnership on the 15 billion dollar Visakhapatnam AI hub, highlighted during Pichai's meeting with Prime Minister Narendra Modi. On the project execution side, Tata Projects Limited has bagged a series of multi-sector contracts from the Adani Group. These include City Side Development at Lucknow International Airport, residential projects in Bandra and Goregaon West in Mumbai, and civil works for the 2,400 megawatt Pirpainti Ultra Super Critical Thermal Power Project in Bihar. In port infrastructure, A-P-S-E-Z, Adani Ports and Special Economic Zone, announced the mechanisation of coal handling operations at North Berth-5 of Krishnapatnam Port. Concurrently, legal reports confirmed that APSEZ completed the acquisition of Karanja Terminal & Logistics for an upfront payment of 682 crore rupees via the corporate insolvency resolution process. In upstream resources, Adani Group and Reliance Industries emerged as preferred bidders in commercial coal auctions covering 15 mines across seven states, unlocking access to over 13.8 billion tonnes in estimated resources. Finally, at Mumbai International Airport, airport management has formally sought urgent intervention from the Andheri Regional Transport Office after a November fare revision decreased taxi fares across 400 destinations, causing driver protests and service disruptions. Today's concept of the day is the Green Shoe Option. It is an over-allotment provision that permits an issuer to retain additional capital above the base issue when demand is strong, as seen in Adani Enterprises' NCD issue. The question to think about: Why is Adani Power setting up an atomic subsidiary before nuclear energy is fully deregulated? The answer lies in preparing the legal and structural groundwork early so the group can move swiftly when the SHANTI Act takes effect. Have a productive day ahead.",
  "_model": "gemini-3.8-flash",
- "date": "2026-12-14",
- "generated": "2026-12-14T08:28:56.117347+05:30",
+ "date": "2026-12-15",
+ "generated": "2026-12-15T08:22:21.918755+05:30",
  "counts": {
-  "fresh": 38,
-  "archive": 651
+  "fresh": 39,
+  "archive": 677
  }
 }

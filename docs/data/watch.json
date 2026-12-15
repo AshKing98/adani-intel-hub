@@ -1,7 +1,7 @@
 {
  "pages": {
   "leadership": {
-   "hash": "2636b6dae56bd8ac076e1d2606ab4ff37e2e9853",
+   "hash": "18b7ebce4c2f425a44e9e5ac4e1e152ed9d64963",
    "lines": [
     "Our Leadership",
     "We are a team of over 48,000 people across the globe, working for a common purpose. We are led by one of India&#39;s most visionary chairmen, supported by a talented and experienced management team.",
@@ -45,7 +45,7 @@
     "Jugeshinder (‘Robbie’) Singh",
     "Group CFO",
     "Sudipta Bhattacharya",
-    "Chief Transformation Officer",
+    "Chief Transformation Officer, Adani Group",
     "Sanjay Pandita",
     "Executive Director & CEO, Adani Total Gas Ltd",
     "Dr. Vinay Prakash",
@@ -53,7 +53,7 @@
     "Vneet S. Jaain",
     "Managing Director, Adani Green Energy Ltd and CEO, Adani New Industries Ltd"
    ],
-   "checked": "2026-12-14T08:31:10.449861+05:30"
+   "checked": "2026-12-15T08:24:15.509618+05:30"
   },
   "investors": {
    "hash": "13ae5eb5350d5a0efd71b3aec3fe3604e10379fb",
@@ -70,10 +70,21 @@
     "NDTV Ltd",
     "Orient Cement Ltd"
    ],
-   "checked": "2026-12-14T08:31:11.972873+05:30"
+   "checked": "2026-12-15T08:24:16.767706+05:30"
   }
  },
  "events": [
+  {
+   "page": "leadership",
+   "url": "https://www.adani.com/about-us/leadership",
+   "date": "2026-12-15",
+   "added": [
+    "Chief Transformation Officer, Adani Group"
+   ],
+   "removed": [
+    "Chief Transformation Officer"
+   ]
+  },
   {
    "page": "leadership",
    "url": "https://www.adani.com/about-us/leadership",
