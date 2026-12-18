@@ -1,5 +1,201 @@
 [
  {
+  "date": "2026-12-18",
+  "headline": "Adani faces airport slot friction, cement merger approval, and strategic power distribution bids",
+  "summary": "Adani Group faces operational scrutiny as foreign airlines protest slot cancellations at Mumbai airport, while NCLT approves the Ambuja-Orient Cement merger. Meanwhile, reports emerge of talks to launch an airline venture, and the Goa government deliberate on Adani Energy Solutions' state-wide power distribution bid.",
+  "stories": [
+   {
+    "id": "9354a0d234cf",
+    "company": "airports",
+    "what": "Foreign airlines wrote a third reminder to Adani-owned Mumbai International Airport Ltd (MIAL) protesting the cancellation of historical departure slots.",
+    "why": "Slot allocation controversies can lead to regulatory interventions and reputational strain for Adani's airport management business.",
+    "brief": {
+     "happened": "A dozen foreign airlines, including 11 from West Asia, have written a third reminder this month to Adani Airport Holdings Ltd (MIAL), seeking an explanation for the cancellation of their historical departure slots from Mumbai airport. The affected carriers state that their flying rights to and from Mumbai stand cancelled starting April next year. The Airline Operators Committee (AOC) of Mumbai sent the reminder seeking the immediate restoration of summer slots.",
+     "background": "Adani Airport Holdings Ltd operates Mumbai International Airport Ltd, managing high-density air traffic and slot allocations.",
+     "next": "MIAL is expected to respond to the Airline Operators Committee regarding slot restoration.",
+     "numbers": [
+      "12 foreign airlines affected",
+      "11 West Asian carriers facing cancelled flying rights starting April next year",
+      "3 reminders sent by airlines this month"
+     ],
+     "views": [
+      "Mint reports foreign airlines cry foul over arbitrary cancellation of historical departure slots",
+      "The Indian Express reports the Airline Operators Committee sent a third reminder seeking slot restoration"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Response from MIAL and potential intervention by India's civil aviation regulator",
+    "terms": [
+     "historical slots",
+     "flying rights"
+    ],
+    "title": "No slots, no response: foreign airlines cry foul over Adani's Mumbai airport silence",
+    "url": "https://www.livemint.com/companies/news/adani-navi-mumbai-airport-foreign-airlines-flights-slots-11797516449780.html",
+    "source": "Mint",
+    "coverage": 1,
+    "also": []
+   },
+   {
+    "id": "1b3694cf9593",
+    "company": "cement",
+    "what": "The NCLT approved the merger of Ambuja Cements with Orient Cement as part of Adani Group's consolidation plan.",
+    "why": "Simplifies corporate structure and operational synergies across Adani's expanding cement portfolio.",
+    "brief": {
+     "happened": "The National Company Law Tribunal (NCLT) approved the merger scheme between Ambuja Cements and Orient Cement. Ambuja Cements' board had previously approved the scheme on 22 December 2025. Following an NCLT order dated 20 July 2026 directing companies to convene shareholder meetings, Orient Cement shareholders met and approved the proposal on 28 September.",
+     "background": "The merger aligns with Adani Group's strategic initiative to consolidate its cement assets under a single corporate umbrella.",
+     "next": "Final corporate filings and operational integration of Orient Cement into Ambuja Cements.",
+     "numbers": [
+      "Board approval granted on 22 December 2025",
+      "NCLT order issued on 20 July 2026",
+      "Shareholder meeting held on 28 September"
+     ],
+     "views": [
+      "CNBCTV18 reports NCLT approval paves the way to combine Adani cement companies",
+      "Bar and Bench reported NCLT directions for shareholder meetings"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Completion of regulatory filings and completion of legal merger procedures",
+    "terms": [
+     "NCLT",
+     "scheme of merger"
+    ],
+    "title": "NCLT approves Ambuja Cements merger with Orient Cement, paves way for Adani companies to combine",
+    "url": "https://www.cnbctv18.com/market/nclt-approves-ambuja-cements-merger-with-orient-cement-paves-way-for-adani-companies-to-combine-share-price-20056305.htm",
+    "source": "CNBCTV18",
+    "coverage": 10,
+    "also": [
+     {
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/nclt-approves-orient-cement-merger-with-ambuja-cements-clears-way-for-adani-group-consolidation-14106044.html"
+     },
+     {
+      "source": "CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbXZvT0ZSeTN2dEJiNko0NzBxaVdleXRVY0FQWl9TTXhpVDl6d3c1X2ZoYW9Eb0s0UnRVYjVwM21udVFETEhXTm0yNlBocVNMNUthN2tBdUdQQWVJaGJsMjJjb294ZFlWX19jOE5kYXZGNWtiVnZlQXNjQnhfNG1jSFFxTUYtckRuSHc0X3k2UXJzS0p1QjFsVC1qWWx2RHlrWXB4NU9kV3pYbDVYXzdQOFZlVnpqT2VuY3BVOWNFNUZ2Y2ZWdDNUakRaenVYU1BBcC1vVXRPZDFvQ3FTYnMxX0N2a3hTMEXSAewBQVVfeXFMUHRJSTZTNEt0UzFmamlZM012eTRPUUxJSmItbl9rdVJ3NmllX1g2aU9nVVFVeGVMV2dFVlMyNzNBN1R0NFJvVTFPMVc5WEplQ3B4VEhKckhmZ1YwVHpXSWJNZ0M3OGprYzRJQ1hBc1RsS0ctdEt3ODBOcWptTWdORmJ0MVY5R01KS2hqdmpUcnpxN05CVXhibkQ4ZlRXN2N2U3ZXSDhxRmowcktxOURfY3QwTHFEY3hvcEU4MEFqSDJHMFFjWXhRUmljVGVFSkdRWW9ab1VvVDNBZHhQZTNCWUlsVTAyMXltN2VvWUg?oc=5"
+     },
+     {
+      "source": "Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUGRIZG5JTERiMmdhVjIxU0lsNTVLYVVidXJIWlNmZHo4YWRoQ1BwYkxUQkJEdXpZTDVXbkhjRV9DSkFrV1NJYjdmOFJxbzQ5VmlLYzFValdTYV9PT0ZXTF9GVjVsUnB5X25JYjN2dkVudjZtekNKeG9YWHVxTnlRSTF2TXBaMlV0LThBbFUzUmR3UTFyaDBrOTBnOThCcDFydkpOUlo4X19fa3FZMHZzdGNmbURSdDNRSTBaWVp1cW1QT3JLakJ3aWc2RzlnR3c3eUdiZktZZDMwbVhRTnZlUlpFTXQ2S0nSAewBQVVfeXFMTnhOanpyM1RHVjBpTWxORDh5eU90WUg1aWdTNGFKNWVNa3VxMjdONEQ2R0I1Q0FtVnVCVWQ5ay0zbTVkRWlpNUsyN0JUb3lJcVpSNmdUaG9aZF9nemhqdTRRWHhCcnJRVl93WTZWZGxBY0pTZkxVMW9xM1BFODNwb2ZSTDdiZU9NZkswbmFnN1RHeGZJNG01anBOUXFhVFQ3OVQxMkNiWVhuQkFQbWtRQkdqYzYtc0lzZmdHeWMtamw0SWV1RUljdHlRbU9SRUhvU1NDaVNKY0FWVnZVZDFhdzdlTWtNZ1BraHE1Rjg?oc=5"
+     },
+     {
+      "source": "Rediff Money",
+      "url": "https://money.rediff.com/news/market/nclt-approves-ambuja-cements-orient-cement-merger/60274320261217"
+     }
+    ]
+   },
+   {
+    "id": "9d63faf3aa9b",
+    "company": "group",
+    "what": "Adani Group is reportedly in discussions with IndiGo co-founder Rakesh Gangwal regarding a potential new airline venture.",
+    "why": "A potential entry into airline operations would vertically integrate with Adani's growing airport portfolio.",
+    "brief": {
+     "happened": "Billionaire Gautam Adani's group is reportedly considering launching a new airline venture and is holding talks with IndiGo co-founder Rakesh Gangwal.",
+     "background": "Adani Group currently manages multiple major airports across India through Adani Airport Holdings Ltd.",
+     "next": "Official confirmation or denial from Adani Group regarding the airline venture talks.",
+     "views": [
+      "Moneycontrol reports Adani is in talks with IndiGo co-founder Gangwal over an airline venture"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Official corporate announcements regarding aviation expansion plans",
+    "terms": [
+     "vertical integration"
+    ],
+    "title": "Adani in talks with IndiGo co-founder Gangwal over airline venture: Report",
+    "url": "https://www.moneycontrol.com/news/business/companies/adani-in-talks-with-indigo-co-founder-gangwal-over-airline-venture-report-14106395.html",
+    "source": "Moneycontrol",
+    "coverage": 31,
+    "also": [
+     {
+      "source": "Mint",
+      "url": "https://www.livemint.com/news/india/adani-explores-entry-into-airline-business-explores-partnership-with-indigo-co-founder-rakesh-gangwal-report-says-11797516354016.html"
+     },
+     {
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/adani-in-talks-with-indigo-co-founder-rakesh-gangwal-for-airline-entry-report/articleshow/136824154.cms"
+     },
+     {
+      "source": "CNBCTV18",
+      "url": "https://www.cnbctv18.com/business/aviation/adani-group-aviation-plans-talks-with-indigo-co-founder-rakesh-gangwal-sources-20056593.htm"
+     },
+     {
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/industry/aviation/adani-in-talks-with-indigo-co-founder-rakesh-gangwal-over-airline-venture-126121701360_1.html"
+     }
+    ]
+   },
+   {
+    "id": "67ef7ac2eb4a",
+    "company": "group",
+    "what": "Goa Chief Minister Pramod Sawant stated no decision has been made on Adani Energy Solutions' application for a state-wide power distribution licence.",
+    "why": "Securing state distribution licences expands Adani Energy Solutions' retail power presence beyond existing metropolitan circles.",
+    "brief": {
+     "happened": "Goa Chief Minister Pramod Sawant stated that the Goa government has not yet taken a decision on applications filed by Adani Energy Solutions Ltd and A-One Energy Networks Ltd. Both companies have applied for a power distribution licence covering the entire state of Goa.",
+     "background": "Adani Energy Solutions has been actively seeking to expand its parallel power distribution footprint across multiple geographies in India.",
+     "next": "Decision by the Goa state government and electricity regulatory commission on licence issuance.",
+     "numbers": [
+      "1 state-wide distribution licence under consideration",
+      "2 applicant companies named"
+     ],
+     "views": [
+      "Times of India reports CM Pramod Sawant said government is yet to decide on distribution bids"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Goa Electricity Regulatory Commission hearings on distribution licence applications",
+    "terms": [
+     "power distribution licence"
+    ],
+    "title": "Govt yet to decide on Adani, A-One bids for power distribution nod: CM",
+    "url": "https://timesofindia.indiatimes.com/city/goa/govt-yet-to-decide-on-adani-a-one-bids-for-power-distribution-nod-cm/articleshow/136831844.cms",
+    "source": "The Times of India",
+    "coverage": 1,
+    "also": []
+   },
+   {
+    "id": "b874c3a4f898",
+    "company": "agel",
+    "what": "The Economic Times listed Adani Green Energy among top wealth eroders over a 5-year period, citing market capitalisation drops.",
+    "why": "Highlights multi-year market valuation shifts impacting green energy stocks within the broader portfolio.",
+    "brief": {
+     "happened": "An analysis published by The Economic Times placed Adani Green Energy among the top ten wealth eroders over a five-year period, within a broader list of companies that collectively erased large amounts of market capitalisation.",
+     "background": "Adani Green Energy experienced significant equity valuation swings over recent multi-year market cycles.",
+     "next": "Upcoming quarterly financial disclosures to track valuation and operating performance.",
+     "numbers": [
+      "₹1.17 lakh crore mentioned in headline reference",
+      "₹9.2 lakh crore total market wipeout reported across top eroders over 5 years"
+     ],
+     "views": [
+      "The Economic Times reports Adani Green is among top 10 biggest wealth eroders over 5 years"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Adani Green Energy's upcoming earnings reports and capacity additions",
+    "terms": [
+     "market capitalisation"
+    ],
+    "title": "Rs 1.17 lakh crore wipeout! TCS, Adani Green, among top 10 biggest wealth eroders in 5 years",
+    "url": "https://m.economictimes.com/markets/stocks/news/rs-1-17-lakh-crore-wipeout-tcs-adani-green-among-top-10-biggest-wealth-eroders-in-5-years/taking-stock/slideshow/136809731.cms",
+    "source": "The Economic Times",
+    "coverage": 2,
+    "also": [
+     {
+      "source": "Inventiva",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNRm9ITVRNSWJFSUs0WEhiLU9FdTFQRjhDb3JtVmJ1T1VOb3RYS28wNEdNU0VTcTF1TnlwUDJvODR5THlBQUtwdFZkaDN5aUNOenBranhKel9hZEVwRWl3Q3pQaExBOUtlSExhczNObFhEM2tJZ1hTSWl6NEtOeTgzdUpKcDhDU1NBWVpjbnJOblpmQjgzbXRDSGNWRGkzNXdjZDc2M0hWYTJwbEJxT2tMR29zc0kwQmpnYUFUZTlJV3hPZGdoZmpEdHRUUUxJeXh2dW5oVklOOXFReG9FYUE1dUk3Rm5EaC0tYktWUmxDV0RrcmtWRDJ3cVRqTVpheW1TMldzN1owRlRCa2RHWU8wRXY2bDY?oc=5"
+     }
+    ]
+   }
+  ],
+  "concept": {
+   "term": "Historical Slot Rights",
+   "explain": "Historical slot rights, often referred to as grandfather rights in aviation, grant airlines the right to retain specific arrival and departure times at an airport if they operated them successfully in previous seasons. Airport operators managing constrained runway capacity must balance these legacy allocations against structural scheduling adjustments. Today's news at Mumbai airport highlights operational tension between airport managers and international carriers when these slot allocations are altered."
+  },
+  "question": {
+   "q": "How does MIAL's slot dispute with foreign airlines impact Adani Group's broader aviation business strategy?",
+   "a": "Slot disputes threaten international airline relations and could trigger regulatory intervention by aviation authorities. However, optimizing slot allocations allows the airport operator to maximize peak-hour efficiency and align traffic with overall domestic and international throughput goals. Balancing airline relationships with capacity optimization is essential for MIAL's yield management."
+  }
+ },
+ {
   "date": "2026-12-17",
   "headline": "Adani Group Mourns A.M. Naik, AEL NCDs Draw Strong Demand, US DOJ Seeks Co-Defendant Dismissal",
   "summary": "The Adani Group mourns the passing of Larsen and Toubro Chairman Emeritus A.M. Naik, while Adani Enterprises draws strong public debt demand reaching ₹1,786.9 crore. Meanwhile, US prosecutors move to drop bribery conspiracy charges against Gautam Adani's co-defendants.",

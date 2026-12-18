@@ -1,234 +1,203 @@
 {
- "headline": "Adani Group Mourns A.M. Naik, AEL NCDs Draw Strong Demand, US DOJ Seeks Co-Defendant Dismissal",
- "summary": "The Adani Group mourns the passing of Larsen and Toubro Chairman Emeritus A.M. Naik, while Adani Enterprises draws strong public debt demand reaching ₹1,786.9 crore. Meanwhile, US prosecutors move to drop bribery conspiracy charges against Gautam Adani's co-defendants.",
+ "headline": "Adani faces airport slot friction, cement merger approval, and strategic power distribution bids",
+ "summary": "Adani Group faces operational scrutiny as foreign airlines protest slot cancellations at Mumbai airport, while NCLT approves the Ambuja-Orient Cement merger. Meanwhile, reports emerge of talks to launch an airline venture, and the Goa government deliberate on Adani Energy Solutions' state-wide power distribution bid.",
  "stories": [
   {
-   "id": "d73ba3a7f96c",
-   "company": "ael",
-   "what": "Adani Enterprises' fourth public non-convertible debenture issue closed with total bids of ₹1,786.9 crore, achieving 3.6 times subscription against its ₹500 crore base size. High-net-worth individuals led the demand by pumping in ₹963 crore.",
-   "why": "Demonstrates robust retail and HNI debt market appetite and confidence for the group's flagship incubator's capital-raising exercises.",
+   "id": "9354a0d234cf",
+   "company": "airports",
+   "what": "Foreign airlines wrote a third reminder to Adani-owned Mumbai International Airport Ltd (MIAL) protesting the cancellation of historical departure slots.",
+   "why": "Slot allocation controversies can lead to regulatory interventions and reputational strain for Adani's airport management business.",
    "brief": {
-    "happened": "Adani Enterprises' fourth public non-convertible debenture issue closed on its third day of bidding, drawing total bids worth ₹1,786.9 crore. This represents nearly 3.6 times the base issue size of ₹500 crore. Including the green shoe option, the total issue size stands at ₹1,000 crore, against which subscription reached nearly 1.8 times. High-net-worth individuals emerged as the largest investor category, accounting for ₹963 crore of the bids. Corporate and institutional participation contributed an additional ₹680.9 crore.",
-    "background": "The company launched its fourth public debt offering to raise funds through non-convertible debentures, drawing heavy participation from individual and institutional investors alike.",
-    "next": "Allotment and listing details for the non-convertible debenture issue are expected to follow exchange procedures.",
+    "happened": "A dozen foreign airlines, including 11 from West Asia, have written a third reminder this month to Adani Airport Holdings Ltd (MIAL), seeking an explanation for the cancellation of their historical departure slots from Mumbai airport. The affected carriers state that their flying rights to and from Mumbai stand cancelled starting April next year. The Airline Operators Committee (AOC) of Mumbai sent the reminder seeking the immediate restoration of summer slots.",
+    "background": "Adani Airport Holdings Ltd operates Mumbai International Airport Ltd, managing high-density air traffic and slot allocations.",
+    "next": "MIAL is expected to respond to the Airline Operators Committee regarding slot restoration.",
     "numbers": [
-     "₹1,786.9 crore total bids received",
-     "3.6 times subscription against ₹500 crore base size",
-     "₹963 crore from high-net-worth individuals",
-     "₹680.9 crore from corporate and institutional participants",
-     "1.8 times subscription including the green shoe option"
+     "12 foreign airlines affected",
+     "11 West Asian carriers facing cancelled flying rights starting April next year",
+     "3 reminders sent by airlines this month"
     ],
     "views": [
-     "BW Businessworld reports high-net-worth individuals accounted for the bulk of the demand.",
-     "Exchange data shows combined individual investor demand reached ₹1,106 crore."
+     "Mint reports foreign airlines cry foul over arbitrary cancellation of historical departure slots",
+     "The Indian Express reports the Airline Operators Committee sent a third reminder seeking slot restoration"
     ]
    },
    "evidence": "independent",
-   "watch": "Final allotment and post-listing trading performance of the NCDs",
+   "watch": "Response from MIAL and potential intervention by India's civil aviation regulator",
    "terms": [
-    "non-convertible debentures",
-    "green shoe option",
-    "HNIs"
+    "historical slots",
+    "flying rights"
    ],
-   "title": "Adani Enterprises’ NCD Issue Draws Rs 1,787 Cr Bids, HNIs Pump In Rs 963 Cr",
-   "url": "https://www.businessworld.in/article/adani-enterprises-ncd-issue-draws-rs-1-787-cr-bids-hnis-pump-in-rs-963-cr-637917",
-   "source": "BW Businessworld",
-   "coverage": 16,
+   "title": "No slots, no response: foreign airlines cry foul over Adani's Mumbai airport silence",
+   "url": "https://www.livemint.com/companies/news/adani-navi-mumbai-airport-foreign-airlines-flights-slots-11797516449780.html",
+   "source": "Mint",
+   "coverage": 1,
+   "also": []
+  },
+  {
+   "id": "1b3694cf9593",
+   "company": "cement",
+   "what": "The NCLT approved the merger of Ambuja Cements with Orient Cement as part of Adani Group's consolidation plan.",
+   "why": "Simplifies corporate structure and operational synergies across Adani's expanding cement portfolio.",
+   "brief": {
+    "happened": "The National Company Law Tribunal (NCLT) approved the merger scheme between Ambuja Cements and Orient Cement. Ambuja Cements' board had previously approved the scheme on 22 December 2025. Following an NCLT order dated 20 July 2026 directing companies to convene shareholder meetings, Orient Cement shareholders met and approved the proposal on 28 September.",
+    "background": "The merger aligns with Adani Group's strategic initiative to consolidate its cement assets under a single corporate umbrella.",
+    "next": "Final corporate filings and operational integration of Orient Cement into Ambuja Cements.",
+    "numbers": [
+     "Board approval granted on 22 December 2025",
+     "NCLT order issued on 20 July 2026",
+     "Shareholder meeting held on 28 September"
+    ],
+    "views": [
+     "CNBCTV18 reports NCLT approval paves the way to combine Adani cement companies",
+     "Bar and Bench reported NCLT directions for shareholder meetings"
+    ]
+   },
+   "evidence": "independent",
+   "watch": "Completion of regulatory filings and completion of legal merger procedures",
+   "terms": [
+    "NCLT",
+    "scheme of merger"
+   ],
+   "title": "NCLT approves Ambuja Cements merger with Orient Cement, paves way for Adani companies to combine",
+   "url": "https://www.cnbctv18.com/market/nclt-approves-ambuja-cements-merger-with-orient-cement-paves-way-for-adani-companies-to-combine-share-price-20056305.htm",
+   "source": "CNBCTV18",
+   "coverage": 10,
    "also": [
     {
-     "source": "Fortune India",
-     "url": "https://www.fortuneindia.com/markets/adani-enterprises-ncd-issue-subscribed-nearly-36-times-on-day-3-hnis-account-for-bulk-of-demand/175299"
+     "source": "Moneycontrol",
+     "url": "https://www.moneycontrol.com/news/business/nclt-approves-orient-cement-merger-with-ambuja-cements-clears-way-for-adani-group-consolidation-14106044.html"
     },
     {
-     "source": "The Economic Times",
-     "url": "https://economictimes.indiatimes.com/markets/bonds/adani-enterprises-ncd-issue-oversubscribed-3-6-times-closes-at-rs-1787-crore-as-hnis-drive-demand/articleshow/136655535.cms"
+     "source": "CNBC TV18",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbXZvT0ZSeTN2dEJiNko0NzBxaVdleXRVY0FQWl9TTXhpVDl6d3c1X2ZoYW9Eb0s0UnRVYjVwM21udVFETEhXTm0yNlBocVNMNUthN2tBdUdQQWVJaGJsMjJjb294ZFlWX19jOE5kYXZGNWtiVnZlQXNjQnhfNG1jSFFxTUYtckRuSHc0X3k2UXJzS0p1QjFsVC1qWWx2RHlrWXB4NU9kV3pYbDVYXzdQOFZlVnpqT2VuY3BVOWNFNUZ2Y2ZWdDNUakRaenVYU1BBcC1vVXRPZDFvQ3FTYnMxX0N2a3hTMEXSAewBQVVfeXFMUHRJSTZTNEt0UzFmamlZM012eTRPUUxJSmItbl9rdVJ3NmllX1g2aU9nVVFVeGVMV2dFVlMyNzNBN1R0NFJvVTFPMVc5WEplQ3B4VEhKckhmZ1YwVHpXSWJNZ0M3OGprYzRJQ1hBc1RsS0ctdEt3ODBOcWptTWdORmJ0MVY5R01KS2hqdmpUcnpxN05CVXhibkQ4ZlRXN2N2U3ZXSDhxRmowcktxOURfY3QwTHFEY3hvcEU4MEFqSDJHMFFjWXhRUmljVGVFSkdRWW9ab1VvVDNBZHhQZTNCWUlsVTAyMXltN2VvWUg?oc=5"
     },
     {
      "source": "Moneycontrol.com",
-     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPeER6MWdDOUNXV0FKUWc4M05scUN0N1AtWDVMcDdmWmluTkZVSXVla29lNUQxNFpfYjJTTEtoaGs2QldFRVpmd0hRbGpRdGxMejM1bHJXVFV1bkxGT0tBNjVmSlg4MTlvbENrdW9kZXpod0d2azB5eGdpZ0pmX0k4bjc0MmNmVWRaSXpua0dFa196bWE0eVRJZWRleWp0OG1neHFEM0pMYjA4YWdFc1lsblNoRE1Db1JJMEhJTzM1UHRHUnpFdE9EU3VyMDkxbTlST0xFY0lyR25rMHBsZjh1bEZUd3pXaUl5YnRKX2tzd1hxVjVLNk1UZy130gH_AUFVX3lxTE1jN3VlT2RYMFAyOGRKcklYWjhKSVo2enI4MEtncDVyMEdKOTFEbkdnRFY3MXEyTXBhRkRNc3cyZ1dnTVA1SmI2d1AtOUIwd2dnNl9ZUmhpNmdpdDFoWHRsS0pDeFBGYUtTZFB4NGk4dUJKWENvMl9MeTFoanZhdFl5c1FodEZQWTFiT0tWbFBnM0pFTlhrV0hfNmJ1Q3dKOGVndjRFLS1lbGJuSW1BcHZ4d1lDdURMRW5JZkgwekZnd0tkc1NER2VnUnUtVWNuYTNhTDE0emxScUkyRHVxMGJfX0hTY0Jac1pWNXpsQzBCMWd5QXZ2eERrY3JBcDlqNA?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUGRIZG5JTERiMmdhVjIxU0lsNTVLYVVidXJIWlNmZHo4YWRoQ1BwYkxUQkJEdXpZTDVXbkhjRV9DSkFrV1NJYjdmOFJxbzQ5VmlLYzFValdTYV9PT0ZXTF9GVjVsUnB5X25JYjN2dkVudjZtekNKeG9YWHVxTnlRSTF2TXBaMlV0LThBbFUzUmR3UTFyaDBrOTBnOThCcDFydkpOUlo4X19fa3FZMHZzdGNmbURSdDNRSTBaWVp1cW1QT3JLakJ3aWc2RzlnR3c3eUdiZktZZDMwbVhRTnZlUlpFTXQ2S0nSAewBQVVfeXFMTnhOanpyM1RHVjBpTWxORDh5eU90WUg1aWdTNGFKNWVNa3VxMjdONEQ2R0I1Q0FtVnVCVWQ5ay0zbTVkRWlpNUsyN0JUb3lJcVpSNmdUaG9aZF9nemhqdTRRWHhCcnJRVl93WTZWZGxBY0pTZkxVMW9xM1BFODNwb2ZSTDdiZU9NZkswbmFnN1RHeGZJNG01anBOUXFhVFQ3OVQxMkNiWVhuQkFQbWtRQkdqYzYtc0lzZmdHeWMtamw0SWV1RUljdHlRbU9SRUhvU1NDaVNKY0FWVnZVZDFhdzdlTWtNZ1BraHE1Rjg?oc=5"
     },
     {
-     "source": "The Tribune",
-     "url": "https://www.tribuneindia.com/news/business/hni-investors-drive-adani-enterprises-rs-1787-crore-ncd-subscription-to-3-66-times/"
+     "source": "Rediff Money",
+     "url": "https://money.rediff.com/news/market/nclt-approves-ambuja-cements-orient-cement-merger/60274320261217"
     }
    ]
   },
   {
-   "id": "7ef2c68127a6",
-   "company": "legal",
-   "what": "US prosecutors asked a federal appeals court to throw out remaining bribery conspiracy charges against five co-defendants indicted alongside Gautam Adani. The Department of Justice filed the request following the earlier dismissal of the criminal case against Gautam Adani himself.",
-   "why": "Resolving outstanding legal overhangs across co-defendants helps stabilize sentiment around the international profile and compliance standing of the group.",
+   "id": "9d63faf3aa9b",
+   "company": "group",
+   "what": "Adani Group is reportedly in discussions with IndiGo co-founder Rakesh Gangwal regarding a potential new airline venture.",
+   "why": "A potential entry into airline operations would vertically integrate with Adani's growing airport portfolio.",
    "brief": {
-    "happened": "US prosecutors asked a federal appeals court to throw out bribery conspiracy and other charges hanging over five men indicted alongside Gautam Adani. The Justice Department filed a petition with the U.S. Court of Appeals for the Second Circuit in New York to overturn a lower court's refusal to dismiss the counts against the five co-defendants, four months after a judge ended the criminal case against Gautam Adani. The government initially petitioned the appeals court for a writ of mandamus to compel the lower court judge to drop the charges.",
-    "background": "The development follows earlier proceedings in the United States District Court in Brooklyn regarding an indictment involving alleged bribery conspiracies.",
-    "next": "The Second Circuit Court of Appeals will review the Justice Department's mandamus petition.",
-    "numbers": [
-     "Five co-defendants involved in the appeal",
-     "Filing dated December 15, 2026"
-    ],
+    "happened": "Billionaire Gautam Adani's group is reportedly considering launching a new airline venture and is holding talks with IndiGo co-founder Rakesh Gangwal.",
+    "background": "Adani Group currently manages multiple major airports across India through Adani Airport Holdings Ltd.",
+    "next": "Official confirmation or denial from Adani Group regarding the airline venture talks.",
     "views": [
-     "US prosecutors state that the remaining charges against the co-defendants should be dismissed.",
-     "Global Investigations Review reports on the Second Circuit proceedings."
+     "Moneycontrol reports Adani is in talks with IndiGo co-founder Gangwal over an airline venture"
     ]
    },
-   "evidence": "other",
-   "watch": "Second Circuit ruling on the government's mandamus petition",
+   "evidence": "independent",
+   "watch": "Official corporate announcements regarding aviation expansion plans",
    "terms": [
-    "writ of mandamus"
+    "vertical integration"
    ],
-   "title": "US prosecutors seek to drop charges against Indian billionaire Gautam Adani's co-defendants",
-   "url": "https://www.billionaires.africa/2026/12/16/us-prosecutors-seek-to-drop-charges-against-indian-billionaire-gautam-adanis-co-defendants/",
-   "source": "billionaires",
+   "title": "Adani in talks with IndiGo co-founder Gangwal over airline venture: Report",
+   "url": "https://www.moneycontrol.com/news/business/companies/adani-in-talks-with-indigo-co-founder-gangwal-over-airline-venture-report-14106395.html",
+   "source": "Moneycontrol",
+   "coverage": 31,
+   "also": [
+    {
+     "source": "Mint",
+     "url": "https://www.livemint.com/news/india/adani-explores-entry-into-airline-business-explores-partnership-with-indigo-co-founder-rakesh-gangwal-report-says-11797516354016.html"
+    },
+    {
+     "source": "The Times of India",
+     "url": "https://timesofindia.indiatimes.com/business/india-business/adani-in-talks-with-indigo-co-founder-rakesh-gangwal-for-airline-entry-report/articleshow/136824154.cms"
+    },
+    {
+     "source": "CNBCTV18",
+     "url": "https://www.cnbctv18.com/business/aviation/adani-group-aviation-plans-talks-with-indigo-co-founder-rakesh-gangwal-sources-20056593.htm"
+    },
+    {
+     "source": "Business Standard",
+     "url": "https://www.business-standard.com/industry/aviation/adani-in-talks-with-indigo-co-founder-rakesh-gangwal-over-airline-venture-126121701360_1.html"
+    }
+   ]
+  },
+  {
+   "id": "67ef7ac2eb4a",
+   "company": "group",
+   "what": "Goa Chief Minister Pramod Sawant stated no decision has been made on Adani Energy Solutions' application for a state-wide power distribution licence.",
+   "why": "Securing state distribution licences expands Adani Energy Solutions' retail power presence beyond existing metropolitan circles.",
+   "brief": {
+    "happened": "Goa Chief Minister Pramod Sawant stated that the Goa government has not yet taken a decision on applications filed by Adani Energy Solutions Ltd and A-One Energy Networks Ltd. Both companies have applied for a power distribution licence covering the entire state of Goa.",
+    "background": "Adani Energy Solutions has been actively seeking to expand its parallel power distribution footprint across multiple geographies in India.",
+    "next": "Decision by the Goa state government and electricity regulatory commission on licence issuance.",
+    "numbers": [
+     "1 state-wide distribution licence under consideration",
+     "2 applicant companies named"
+    ],
+    "views": [
+     "Times of India reports CM Pramod Sawant said government is yet to decide on distribution bids"
+    ]
+   },
+   "evidence": "independent",
+   "watch": "Goa Electricity Regulatory Commission hearings on distribution licence applications",
+   "terms": [
+    "power distribution licence"
+   ],
+   "title": "Govt yet to decide on Adani, A-One bids for power distribution nod: CM",
+   "url": "https://timesofindia.indiatimes.com/city/goa/govt-yet-to-decide-on-adani-a-one-bids-for-power-distribution-nod-cm/articleshow/136831844.cms",
+   "source": "The Times of India",
+   "coverage": 1,
+   "also": []
+  },
+  {
+   "id": "b874c3a4f898",
+   "company": "agel",
+   "what": "The Economic Times listed Adani Green Energy among top wealth eroders over a 5-year period, citing market capitalisation drops.",
+   "why": "Highlights multi-year market valuation shifts impacting green energy stocks within the broader portfolio.",
+   "brief": {
+    "happened": "An analysis published by The Economic Times placed Adani Green Energy among the top ten wealth eroders over a five-year period, within a broader list of companies that collectively erased large amounts of market capitalisation.",
+    "background": "Adani Green Energy experienced significant equity valuation swings over recent multi-year market cycles.",
+    "next": "Upcoming quarterly financial disclosures to track valuation and operating performance.",
+    "numbers": [
+     "₹1.17 lakh crore mentioned in headline reference",
+     "₹9.2 lakh crore total market wipeout reported across top eroders over 5 years"
+    ],
+    "views": [
+     "The Economic Times reports Adani Green is among top 10 biggest wealth eroders over 5 years"
+    ]
+   },
+   "evidence": "independent",
+   "watch": "Adani Green Energy's upcoming earnings reports and capacity additions",
+   "terms": [
+    "market capitalisation"
+   ],
+   "title": "Rs 1.17 lakh crore wipeout! TCS, Adani Green, among top 10 biggest wealth eroders in 5 years",
+   "url": "https://m.economictimes.com/markets/stocks/news/rs-1-17-lakh-crore-wipeout-tcs-adani-green-among-top-10-biggest-wealth-eroders-in-5-years/taking-stock/slideshow/136809731.cms",
+   "source": "The Economic Times",
    "coverage": 2,
    "also": [
     {
-     "source": "Billionaires.Africa",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSTBSd1JPVlBjY3Q4RDR4UXZCM3Q1c2hySEk4bEtjWFFNVFdHMDFYejZ0R2gxSTlQWWFoXzdxd2RXQThUb0dyS2VnYnhjVlo1Sjl4a0poZUZKNUhCMTlCZkNsSUhiblJSX19hcm51STYzTE02UHdkY1JBeDVaWXRneWxQZlVKU0duNHFSclFIVWRIM0VvVDh3a3hDeGJRbXRoWDVXaGtoTVQ1aUJNQmYzem9nVzVQTlpueWdjSmdzWGhQSUp6OV94cEhLLXRtRkk?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "f6d0de19d1ec",
-   "company": "atgl",
-   "what": "Adani Total Gas reported consolidated net sales of ₹1,943.72 crore for the quarter ended September 2026, marking a 33.93% year-on-year increase. Net profit rose 5.98% to ₹173.27 crore.",
-   "why": "Reflects steady top-line expansion and operational volume growth within the city gas distribution business.",
-   "brief": {
-    "happened": "Adani Total Gas announced its consolidated financial results for the quarter ending September 2026, posting net sales of ₹1,943.72 crore, which is up 33.93% compared to ₹1,451.26 crore in September 2025. Quarterly net profit stood at ₹173.27 crore, representing a 5.98% increase from ₹163.49 crore in the corresponding period of the previous year.",
-    "background": "The company operates city gas distribution networks across various Indian cities, supplying piped natural gas and compressed natural gas.",
-    "next": "Management commentary on volume growth and capital expenditure plans will follow.",
-    "numbers": [
-     "₹1,943.72 crore consolidated net sales",
-     "33.93% year-on-year growth in net sales",
-     "₹173.27 crore quarterly net profit",
-     "5.98% year-on-year growth in net profit"
-    ],
-    "views": [
-     "Moneycontrol reports consolidated quarterly numbers based on exchange filings."
-    ]
-   },
-   "evidence": "independent",
-   "watch": "Volume growth and CNG station rollout pace",
-   "terms": [
-    "consolidated net sales"
-   ],
-   "title": "Adani Total Gas Consolidated September 2026 Net Sales at Rs 1,943.72 crore, up 33.93% Y-o-Y",
-   "url": "https://www.moneycontrol.com/news/business/earnings/adani-total-gas-consolidated-september-2026-net-sales-at-rs-1943-72-crore-up-33-93-y-o-y-14104990.html",
-   "source": "Moneycontrol",
-   "coverage": 3,
-   "also": [
-    {
-     "source": "Moneycontrol.com",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWTVlZVRUdUFvbGxsUkFEMDFPeFBnTnoyTWp6a1JrZlpxRElsTENCd003UHNabnd3VzhpcGZoT3lkY1ZtY1JHYUR6SlVzLTlqeGFzNGpiOWsxZU1wemwxbVBVVUtHSDhBX3FzT3U0ZHdvd2l6eUZ6OEFwRXREUFFYWkNOSVJZQzFVZUFyQkgwTkE0eEU0R3RYZ2RIQ1U4STA1c2FuTjNPU0dlSDMxX0VseTJ4b2o5a3BXZHNLY0EzSktpeTRINXhKRGI3eVhtV0x4V1JqY1c3aHJucXFabGNyZDFyeE1TZXAtRmfSAe8BQVVfeXFMUHRBal9NWllBQjVjQ0tyYko3bFJObXVobmo4emdrbWl4Mk9wUmxZb1lHZ241R20tNHZFYUxxSVdTYWd1VjFGaDVDWGtSVXQ4ZFl1N2dnaVJQckJkR1ctUkVFZ0VwWUVJdkZBd2Z6Y2lzclBZVTlaMHYxTkhtb0U2OUNQWVc4Mm1faFlSamlQQ3FRQ0Z3blEyckhQV2xNWkJ1OG1pVzhHbWVkRUhTQk1wQnNyVlQ1N0JRT3IyM1pYVWZOQUpNZ1FmazVYem9MLUFPWkxJTkQ1MGhkUzhwX1dnbW9WVENyUy1pQnVHRkN5Ujg?oc=5"
-    },
-    {
-     "source": "FlipItMoney",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUJrMlVNa29BSU5GcWJMRTJoanl6SVlRbnpFc2NoQmpoWTN4OTdFaEpsRXV2dGNVRldlcU9IZnFKRUVEdWV4d3ZSZUNHbFdfVmlaTmZwSGtadllQUHZkYm9QMzJGVjZpRlNqVlQ1bVpOUm9yd3hXamVVcW1xY0lPcjRkTFB2eDdNa19uMFl2OGZwUQ?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "c0ca3b17b389",
-   "company": "group",
-   "what": "Adani Group Chairman Gautam Adani expressed deep grief over the passing of Larsen and Toubro Chairman Emeritus A.M. Naik at the age of 84. He praised Naik's entrepreneurial spirit and contributions to building a stronger India.",
-   "why": "Highlights industry statesman relationships and the group's acknowledgment of legacy engineering titans in India.",
-   "brief": {
-    "happened": "Adani Group Chairman Gautam Adani expressed deep grief over the passing of Larsen and Toubro's Chairman Emeritus, A.M. Naik, who passed away in Mumbai at the age of 84. In a social media post, Gautam Adani highlighted L&T's longstanding partnership with the Adani Group and praised how Naik led a professionally managed institution with founder-like entrepreneurial spirit and a profound sense of ownership.",
-    "background": "A.M. Naik served as a veteran leader of Larsen and Toubro, steering its growth into a premier Indian engineering and construction conglomerate.",
-    "next": "Memorial tributes and industry commemorations are underway.",
-    "numbers": [
-     "A.M. Naik passed away at age 84"
-    ],
-    "views": [
-     "Gautam Adani stated that every meeting with Naik left a lasting inspiration regarding wisdom and commitment to building a stronger India.",
-     "The Economic Times and Lokmat Times report the industry tributes."
-    ]
-   },
-   "evidence": "independent",
-   "watch": "",
-   "terms": [],
-   "title": "PM Modi, Gautam Adani, Sajjan Jindal mourn AM Naik's death; hail L&T veteran as industry titan",
-   "url": "https://www.lokmattimes.com/national/india-has-lost-a-titan-ive-lost-a-dear-friend-gautam-adani-on-lts-am-naiks-demise-a001-w02/",
-   "source": "The Economic Times",
-   "coverage": 8,
-   "also": [
-    {
-     "source": "thehawk",
-     "url": "https://www.thehawk.in/news/states-and-uts/gujarat/india-has-lost-a-titan-ive-lost-a-dear-friend-gautam-adani-on-lts-am-naiks-demise"
-    },
-    {
-     "source": "Lokmat Times",
-     "url": "https://www.lokmattimes.com/national/india-has-lost-a-titan-ive-lost-a-dear-friend-gautam-adani-on-lts-am-naiks-demise-a001-w02/"
-    },
-    {
-     "source": "Social News XYZ",
-     "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQRVJZRFFJaHEzQlRSLVp0a2V1bmhtMHp5MUhBR3BKMUttdWxJbk94QXBBTnJuOHNZS3JPTEJHRzl0Q3RtRTQtWFQ3al9rNVhqMDM1MGtyT3RaYS1PTnMtbmczUUVmZWI3dzhtb0xmZC1KTDMxc0kybTBoV3ZSX01Gdm01ZzBrSWNSSlZfd0F5eFlvaWtkMWFya09WbTlPbDRqU2tyTDJvR0g2SUNMTURhR1VjZnB6NndBVUluazIwZnplbjZIZklOZmN2ejlsaUthdkhsbWlBRG5mdUpTSERROVNOazF3R0tWcEZJS3EzbW5nRllwR1BCREFsN0NQV2RwMUU2YURNYXNKR3FMSXlnM1lOR0pYN2NzN2RfTDdZMld5RXAzZlVKS1JFbEhTZ1kxX0VNZEpYRmV1aW5adnliQjJkb3RnQW5EaFIwMDNKWDFfbFpCV1JPTWE5b01Ha3Bja0xZ0gHjAkFVX3lxTFBFUllEUUlocTNCVFItWnRrZXVuaG0wenkxSEFHcEoxS211bEluT3hBcEFOcm44c1lLck9MQkdHOXRDdG1FNC1YVDdqX2s1WGowMzUwa3JPdFphLU9Ocy1uZzNRRWZlYjd3OG1vTGZkLUpMMzFzSTJtMGhXdlJfTUZ2bTVnMGtJY1JKVl93QXl4WW9pa2QxYXJrT1ZtOU9sNGpTa3JMMm9HSDZJQ0xNRGFHVWNmcHo2d0FVSW5rMjBmemVuNkhmSU5mY3Z6OWxpS2F2SGxtaUFEbmZ1SlNIRFE5U05rMXdHS1ZwRklLcTNtbmdGWXBHUEJEQWw3Q1BXZHAxRTZhRE1hc0pHcUxJeWczWU5HSlg3Y3M3ZF9MN1kyV3lFcDNmVUpLUkVsSFNnWTFfRU1kSlhGZXVpblp2eWJCMmRvdGdBbkRoUjAwM0pYMV9sWkJXUk9NYTlvTUdrcGNrTFk?oc=5"
-    },
-    {
-     "source": "IANS LIVE",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQzNGUEJLOGN2MF9OTmcyZkJDTmNnMmpMdUpRVDhxdjVjWGlORWZHal9uSVZjRjJvN0pidUZTUFhjd3laYllCR2ZhU1dBazU0SEZjYWtQd3g0SHNNSnNYSXlaWHdkTF93QXd1ckxRMWZ5UDZYZEdCOWcwamZMMUxFU3FTeE9NbUdpZXhHNHV4LVBGSFFlWjVwbl9TTXhBaXZhbWJZRU9qN0p2emR0UGlWV3RMWmd6WDBI?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "9e9f0b692d7d",
-   "company": "airports",
-   "what": "Khushi Advertising launched a multi-airport campaign for the OPPO Find X10 Series across five key Adani Airports and select Tier 2 city airports. The campaign features large-format travellators, arrival arch gates, and digital screens.",
-   "why": "Showcases non-aeronautical revenue monetization and high-impact experiential branding partnerships across airport infrastructure.",
-   "brief": {
-    "happened": "Khushi Advertising delivered a multi-airport campaign for the OPPO Find X10 Series across five key Adani Airports and select Tier 2 city airports. The campaign features large-format travellator installations at Mumbai Terminal 2, arrival arch gates at Ahmedabad, Jaipur, Trivandrum, and Guwahati, and an extended digital screen network across Aurangabad, Kolhapur, Surat, Kannur, and Jamnagar airports. OPPO branding is also integrated across DigiYatra gates at all five primary Adani airports.",
-    "background": "The campaign leverages high-footfall aviation infrastructure to transform airport spaces into visual galleries showcasing smartphone camera capabilities.",
-    "next": "Expansion of similar experiential advertising campaigns across the airport portfolio.",
-    "numbers": [
-     "Five key Adani Airports included in the core campaign",
-     "Multiple Tier 2 city airports featuring extended digital networks"
-    ],
-    "views": [
-     "Hindustan Times reports the campaign transforms airport spaces into visual galleries."
-    ]
-   },
-   "evidence": "independent",
-   "watch": "Non-aeronautical revenue growth from advertising partnerships",
-   "terms": [
-    "DigiYatra"
-   ],
-   "title": "Khushi Advertising Delivers First-of-its-Kind Multi-Airport Campaign for OPPO Find X10 Series Across Adani Airports",
-   "url": "https://www.hindustantimes.com/genesis/khushi-advertising-delivers-first-of-its-kind-multi-airport-campaign-for-oppo-find-x10-series-across-adani-airports-101797416303911.html",
-   "source": "Hindustan Times",
-   "coverage": 11,
-   "also": [
-    {
-     "source": "Construction World",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNd3lJYkpJLWxlc2g2eVJKXzZjMUJGY0VCcVhVUk1qUjRobmJjVXZlY3lQSERDSjctWFN4bzJYa3R5UnA0Y1VCLXEzcG5TMFZEWHh0UXpMWkNnb3VNc2JqMkpvc2VaTWlRTVItZ3h5U2s5TnpiZHkzWG1SU2RXNlliWURNbVpiOXdZRGlrVVg5Tmo1TXpMZ3FtN1dNTTlHdlBDcWljUEdhdjFjRFdjUDFTcnVKdThyR0EzaGdtdW92SDRQZ1RXZ1lBOVRKeVp5RHZSMldOQWFTelJsaHM?oc=5"
-    },
-    {
-     "source": "https://safariindia.com/",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBxSlZ3UWxjNG15cEozU3RuRUNIcnJUNTZ2SFp2N3FWV3dIaHFDVDZWclBqNnBOOHJaWlZldjMtem1Oc25BMm9SbHppVzVFMnk1c2FuMU0tc09GN3pvUkdQZ0ltUTVkX3Y2Z1lYTHdxRWZaMU13Vzd5TTc2OVI1QQ?oc=5"
-    },
-    {
-     "source": "Urban Acres",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAyOFpSQUdfU3ljLWJ6a01KSEJEWklkMGwyc2g5X1llZVhoU1kwLWNPMTk0R1ZTZkdkd3RNeWRrM1plODl6aVhVSXZ2S3h4TDRBTjFCNGI3b0p2Nnh6NU00X0c2R0hSWWFOZ2lqanVRemQyeUVnUGR2cGN3?oc=5"
-    },
-    {
-     "source": "BeritaJejaring.co.id",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8yZjVwdFBZWG0ycVNqTGVQX3BncTJmbXN1RUozY1FhVkZ4aGxQSHgxSjhLNDNDaUZLUmtnWTdEUHRMN0gwSHdnd2YzOXNzU2YwT25CMTB0Rl9xS1BNdS0yWjFFd0loSjBCYzNqMWVqdUVzOW05?oc=5"
+     "source": "Inventiva",
+     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNRm9ITVRNSWJFSUs0WEhiLU9FdTFQRjhDb3JtVmJ1T1VOb3RYS28wNEdNU0VTcTF1TnlwUDJvODR5THlBQUtwdFZkaDN5aUNOenBranhKel9hZEVwRWl3Q3pQaExBOUtlSExhczNObFhEM2tJZ1hTSWl6NEtOeTgzdUpKcDhDU1NBWVpjbnJOblpmQjgzbXRDSGNWRGkzNXdjZDc2M0hWYTJwbEJxT2tMR29zc0kwQmpnYUFUZTlJV3hPZGdoZmpEdHRUUUxJeXh2dW5oVklOOXFReG9FYUE1dUk3Rm5EaC0tYktWUmxDV0RrcmtWRDJ3cVRqTVpheW1TMldzN1owRlRCa2RHWU8wRXY2bDY?oc=5"
     }
    ]
   }
  ],
  "concept": {
-  "term": "Non-Convertible Debentures",
-  "explain": "Non-convertible debentures are fixed-income instruments issued by companies to raise long-term capital from the public and institutional investors. Unlike convertible debentures, they cannot be converted into equity shares and typically offer higher interest rates to compensate investors. For infrastructure and conglomerate groups, public NCD issues serve as an effective tool to diversify debt funding sources beyond traditional bank loans."
+  "term": "Historical Slot Rights",
+  "explain": "Historical slot rights, often referred to as grandfather rights in aviation, grant airlines the right to retain specific arrival and departure times at an airport if they operated them successfully in previous seasons. Airport operators managing constrained runway capacity must balance these legacy allocations against structural scheduling adjustments. Today's news at Mumbai airport highlights operational tension between airport managers and international carriers when these slot allocations are altered."
  },
  "question": {
-  "q": "How do public NCD issues like Adani Enterprises' recent offering impact the group's capital structure and funding mix?",
-  "a": "Public NCD issues broaden the investor base by tapping into high-net-worth individuals and retail markets, reducing reliance on traditional bank financing. This diversifies the debt maturity profile and optimizes the cost of capital for ongoing incubator investments."
+  "q": "How does MIAL's slot dispute with foreign airlines impact Adani Group's broader aviation business strategy?",
+  "a": "Slot disputes threaten international airline relations and could trigger regulatory intervention by aviation authorities. However, optimizing slot allocations allows the airport operator to maximize peak-hour efficiency and align traffic with overall domestic and international throughput goals. Balancing airline relationships with capacity optimization is essential for MIAL's yield management."
  },
- "script": "Good morning, Aashish. Here is your Adani briefing for Thursday, 17 December. We begin with leadership and financial markets news across the portfolio. Adani Group Chairman Gautam Adani expressed deep grief over the passing of Larsen and Toubro Chairman Emeritus A.M. Naik, who passed away in Mumbai at the age of 84, praising his visionary leadership and partnership with the group. In capital markets, Adani Enterprises closed its fourth public non-convertible debenture issue with total demand reaching ₹1,786.9 crore, achieving 3.6 times subscription against its base size, led heavily by high-net-worth individuals. In the energy segment, Adani Total Gas reported consolidated net sales of ₹1,943.72 crore for the quarter ended September 2026, marking a 33.93% year-on-year increase alongside a net profit of ₹173.27 crore. In aviation, Khushi Advertising rolled out a multi-airport campaign for the OPPO Find X10 Series across five key Adani Airports and several Tier 2 hubs, utilizing travellators and DigiYatra gates to boost non-aeronautical visibility. On the legal front, US prosecutors asked the Second Circuit Court of Appeals to dismiss remaining bribery conspiracy charges against Gautam Adani's co-defendants following the earlier termination of the case against Mr. Adani. Today's business concept is Non-Convertible Debentures, which are fixed-income instruments used to raise capital from public and institutional investors without equity dilution. To think about for today: How do public debt issues like Adani Enterprises' recent offering impact the group's capital structure and funding mix?",
- "_model": "gemini-3.5-flash-lite",
- "date": "2026-12-17",
- "generated": "2026-12-17T07:27:26.908054+05:30",
+ "script": "Good morning, Aashish. Here is your Adani briefing for Friday, 18 December. Today we cover key developments across airports, cement consolidation, power distribution, and equity markets. We begin at Adani Airport Holdings Limited. A dozen foreign airlines, including eleven carriers from West Asia, have issued a third reminder to Mumbai International Airport Limited, known as M-I-A-L. The airlines are protesting what they describe as the arbitrary cancellation of their historical departure slots starting April next year. The Airline Operators Committee of Mumbai has formally requested the immediate restoration of these summer slots. This operational friction highlights the delicate balance between managing airport capacity and maintaining carrier relationships. Staying in aviation, Moneycontrol reports that the Adani Group is exploring a potential new airline venture and is in discussions with IndiGo co-founder Rakesh Gangwal. If pursued, operating an airline alongside its major airport network would mark a major vertical integration move for the group. Moving to cement, National Company Law Tribunal, or N-C-L-T, approval has been granted for the merger of Ambuja Cements and Orient Cement. Ambuja Cements' board approved the scheme back in December 2025, and Orient Cement shareholders voted in favour in September. This approval advances the group's strategy to consolidate its cement operations under a unified corporate structure. In power distribution, Goa Chief Minister Pramod Sawant stated that the state government has not yet decided on applications for a state-wide distribution licence. Both Adani Energy Solutions Limited and A-One Energy Networks Limited have submitted bids to operate power distribution across Goa. Finally, in equity news, The Economic Times highlighted Adani Green Energy Limited among top market capitalisation eroders over a five-year period in a broader market review of long-term stock movements. Today's business concept is Historical Slot Rights, which protect an airline's recurring schedule at capacity-constrained airports. A key question a senior executive might ask today is: How should M-I-A-L resolve slot constraints with foreign carriers without triggering regulatory pushback? That wraps up your morning briefing. Good luck with your day ahead.",
+ "_model": "gemini-3.6-flash",
+ "date": "2026-12-18",
+ "generated": "2026-12-18T07:27:45.745164+05:30",
  "counts": {
-  "fresh": 39,
-  "archive": 722
+  "fresh": 44,
+  "archive": 750
  }
 }

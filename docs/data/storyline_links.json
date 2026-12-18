@@ -1,6 +1,14 @@
 {
  "tarali": [
   {
+   "id": "d5efc1e77164",
+   "title": "Three Red Flags For Adani. One Red Carpet From CM Fadnavis",
+   "source": "BW Businessworld",
+   "tier": "independent",
+   "date": "2026-12-17T00:58:00+05:30",
+   "url": "https://www.ahmedabadmirror.com/adanis-tarali-project-fadnavis-orders-probe/81928073.html"
+  },
+  {
    "id": "964e9d58704a",
    "title": "Maharashtra CM Fadnavis orders probe into Adani Green's Tarali project proposal, says company violated rules",
    "source": "Deccan Herald",
@@ -233,6 +241,22 @@
   }
  ],
  "business-moves": [
+  {
+   "id": "1b3694cf9593",
+   "title": "NCLT approves Ambuja Cements merger with Orient Cement, paves way for Adani companies to combine",
+   "source": "CNBCTV18",
+   "tier": "independent",
+   "date": "2026-12-17T05:02:00+05:30",
+   "url": "https://www.cnbctv18.com/market/nclt-approves-ambuja-cements-merger-with-orient-cement-paves-way-for-adani-companies-to-combine-share-price-20056305.htm"
+  },
+  {
+   "id": "3a41817ebb78",
+   "title": "adani ports and SEZ",
+   "source": "The Financial Express",
+   "tier": "independent",
+   "date": "2026-12-16T21:30:00+05:30",
+   "url": "https://www.financialexpress.com/about/adani-ports-and-sez/"
+  },
   {
    "id": "c55ab68064cf",
    "title": "Cyril Amarchand Mangaldas advises Adani Ports on Rs 682 crore Karanja Terminal acquisition under IBC",
