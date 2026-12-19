@@ -1,5 +1,224 @@
 [
  {
+  "date": "2026-12-19",
+  "headline": "Adani seals major Bengal clean power pact while facing political scrutiny in Bihar",
+  "summary": "Adani Group has signed a 25-year, 2.5 GW round-the-clock green power deal with West Bengal committing over ₹50,000 crore. Concurrently, political pushback emerged over thermal power tariffs in Bihar, alongside reports of civil aviation slot reforms.",
+  "stories": [
+   {
+    "id": "3ac9eb663257",
+    "company": "agel",
+    "what": "Powerpulse Trading Solutions Ltd, an Adani subsidiary, signed a 25-year Power Purchase Agreement to supply 2.5 GW round-the-clock renewable energy to West Bengal. The group plans to invest over ₹50,000 crore to back the supply contract.",
+    "why": "It dramatically scales Adani's utility-scale renewable supply footprint in eastern India, helping support its portfolio target of 50 GW clean capacity by 2030.",
+    "brief": {
+     "happened": "Powerpulse Trading Solutions Ltd, a subsidiary of Adani Energy Solutions, entered into a 25-year Power Purchase Agreement with West Bengal State Electricity Distribution Company Ltd. The agreement was signed at the state secretariat Seva Bhavan in the presence of West Bengal Chief Minister Suvendu Adhikari and Karan Adani, Managing Director of Adani Ports and Special Economic Zone Ltd. The deal commits Adani to supplying 2.5 gigawatts of round-the-clock renewable energy, underpinned by an investment exceeding ₹50,000 crore in renewable assets.",
+     "background": "West Bengal aims to increase its renewable energy share from 10% to 30%. The Adani Group has previously built over 20 GW of renewable energy assets and targets 50 GW by 2030.",
+     "next": "Adani will roll out project development and generation infrastructure to supply the contracted 2.5 GW capacity.",
+     "numbers": [
+      "₹50,000 crore investment planned by Adani Group",
+      "2.5 GW round-the-clock renewable power contracted",
+      "25-year term for the Power Purchase Agreement",
+      "₹5.65 per unit tariff fixed via transparent bidding",
+      "10% to 30% targeted increase in Bengal's renewable share"
+     ],
+     "views": [
+      "Karan Adani calls the agreement a defining milestone in West Bengal's clean energy transition",
+      "Business Standard reports WBSEDCL will purchase power at ₹5.65 per unit",
+      "Chief Minister Suvendu Adhikari says the tariff was finalized following a transparent bidding process"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Commissioning schedules for generation assets supplying the 2.5 GW round-the-clock load",
+    "terms": [
+     "PPA",
+     "round-the-clock renewable energy",
+     "tariff"
+    ],
+    "title": "Adani Group to invest over ₹50,000 crore in 2.5 GW renewable power deal with West Bengal",
+    "url": "https://www.thehindubusinessline.com/companies/adani-group-to-invest-over-50000-crore-in-25-gw-renewable-power-deal-with-west-bengal/article71830868.ece",
+    "source": "The Hindu BusinessLine",
+    "coverage": 21,
+    "also": [
+     {
+      "source": "Business Today",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNak5BcWNSUndYbnZkdlhFTmVxWE55RjcxVFZObUo2RTFZN2xCc1VZbDVqSG4yaDBtUkh2N3I4dHBSYlUzRW8yUUN1NzRmLTd2c29ERzNodUk3SUFNSFFQdi0zUFpiU0VTUU9rc0ZHNEMwT2dtUnN2X1VLRXBoTmVvNGpqWGx6ejdROFRTOXMyRE9oQmhLLS1qSGpGNVYxOGFBM2FnQUoybERTUWZmUTlzRzFLSi1vSmNZMVJwT3AzOWw0b0dLRUxEZDdxLU1Bc0NnV0JTeGVvOGNuZmE1N3ZwN2dkVkVoN3Q0UmhNWUdzeTFRVzdiMlZZ0gH8AUFVX3lxTE9HWFM4dHg1RVM5RlV2TVNtWkJFMFVQWXRaZzRWNmtaRXRyTVNJV09VVW5RWUVvd2ZNeWg4cERVaXBJVnNYNUtBT2cyeWRZSlo3WjlNdnB2bjhxdFA1ZUowLVRNYk5LSVhna3duUHBCdWo1WTlSbFN0RGMyTFZGZmkzVjZiY2Q1bmZtZm9yU0xmQ1d2b3RkYXdvYkFoaEgwVWFucUJFanZLakRSWjBGaDMzaEhNRTgxUWFTTm53OGMyS1ZWa2J6UmpMRG5vYWxuQU42X1E3bUhLaW5aWDVOenE5Z0d4bi05NGtETmxSNlAwOGZLaDlsNVhaU0lpSQ?oc=5"
+     },
+     {
+      "source": "The New Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWlIyVE5CVnloWFJSWFB0Y2diaHZIRERBVXExaUhEOHRBVVE3VklVSVdDS2ZiSUVQZW1qeGtzVGRHLW50cmcycWk0MUFpcmJzd3dyVFFMOUZtamx3T2x3QUtlMllaZjhPQ2FHbDA1MUxlR1Rhd2lIRjI5eGFTa0hldmdWa0JTd0FROFJSTTJ0OFJfZ0Rwd3VlMUJBaVc5UThyeTZ0V201RE9kMXZwZklGZjhPaFhrOTY5Y0VhY0JzSjVIcFdOZjZvMWM4bWlBZVZRZG8wWEtQWlRjOUpyekpIS1cxbHk0SmNzVVB5RlJNWdIB_AFBVV95cUxNSFVUNWtUUVJ2VjZfaGRUb1dMMnNSVEpKU2xTV2lCMzlreE1RMW5maVpka25BdjR3M2psbi0tS0xPa2g5bC1tWEhKaVNQQlhXTUkwR0NJR1FtY3J5RUoxdnU3bHU3MnRyUmNrdE15NXBhMlJDS2xEWk1xXzlqUkI2TjdVWVVlWm9QTVlZbTZOVVY5cjRjdjRLRUx0NlBnM2ZvRmxwdFF5UXJNUnFUZ0RCZ1dSRWU5Z2pad2I2aGhmbEhubWFzdkFvR3JqbjlxR3NZSng0YlFfQS1tVndWT1ZRdV8zbUd6VWdJSzV1MGtPUE90eUw0LWZjQlZTZWU?oc=5"
+     },
+     {
+      "source": "BusinessLine",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSEdiWE5fU2hwNzBmamczcUZSbDhacUxWSEZWTkUwZjVCUXFxY05jcnJ1VzNQbE5TUmN0dWZQZHNnT0lhSEI2ZHF3LWVvbEpZaGEyal9vZVNmVFZXSnJySG1DQ2x6cUhpa3pNa1J5ZzkwTDNabjdwZHFQcENTelRNRno1TExIdlIzUlMyOG90NGh0WVIxalhHOVJUSk1kUV9FcEFVZFFPS21MaTUzaU9Nb3VudnpPcVoxaHo5aUh3cHJKeXJsa3JiT0lCYmoyNm9RbW43QWdmSE4zMG9nNUJENFpVSFJyU2vSAe4BQVVfeXFMTVpyaUFxZEdDSGYyRHNILXktZWwweGVTYWpoWkV0UldKOFVuel90ZWpZWjZqQXlnX3NQbVRMVThqVGc3Y3dKenhRWVF5X1JWc1o5dzlGYkd5QnQtc3poM2NMdExBRkpodkJnSDBqR204RU5fcm1iVGNZc2dJTklpSTRfZzEwb0FNM21QUTU2RllFdFY3Q0d0SUk2VUlHSjVNeU0xMkg2bS1ua0tweG9Xci1uV1ppQ3kzNWNYVU1nb2N3SUNjQ0ZvV3JqVDhfM0xIaVZfQ1d5LUIzRk1oREcyZTVSSm5EcF84RFBaY1lnZw?oc=5"
+     },
+     {
+      "source": "The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZUNocndEVlBPZG9nZFJWdEdWN0NRd0N5S29PN2kxeF9UT2wxaW1KMEJrZFpRSVhqVEVvblc5WXVFTHRBTFBhOHVLWm1pNG9wa2I4anlWU1FmaUJ0SDV2TWs4c1plSkxrZEJDbEdaNFB4UjBvVi1rUDhveGpZSV81dFlNU3pHQVlScmx5WURIamw4bmhMcHV0TkFsSkdzU3oxbGV1OWRDdTJ2MXBwZmpvWmFXN1BUbHdOR0Y3dHRPLTFwcm14WW5PT0R2ZXVsMUEwOHA0Y05B0gHWAUFVX3lxTE1lQ2hyd0RWUE9kb2dkUlZ0R1Y3Q1F3Q3lLb083aTF4X1RPbDFpbUowQmtkWlFJWGpURW9uVzlZdUVMdEFMUGE4dUtabWk0b3BrYjhqeVZTUWZpQnRINXZNazhzWmVKTGtkQkNsR1o0UHhSMG9WLWtQOG94allJXzV0WU1TekdBWVJybHlZREhqbDhuaExwdXROQWxKR3NTejFsZXU5ZEN1MnYxcHBmam9aYVc3UFRsd05HRjd0dE8tMXBybXhZbk9PRHZldWwxQTA4cDRjTkE?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "36fc503db29e",
+    "company": "power",
+    "what": "Jan Suraaj founder Prashant Kishor alleged that Bihar's power deal with Adani's 2,400 MW Pirpainti thermal project will impose an extra ₹51,000 crore burden on the state over 25 years. He claimed Adani received land and infrastructure at concessional rates.",
+    "why": "Political scrutiny over thermal tariffs and concessional agreements introduces headline and reputational friction across state-level power projects.",
+    "brief": {
+     "happened": "Jan Suraaj party founder and Bankipur MLA Prashant Kishor challenged the Bihar government over a power contract for Adani's proposed 2,400 MW thermal power plant at Pirpainti in Bhagalpur district. Kishor alleged that Bihar currently buys electricity at ₹4.73 per unit but agreed to pay ₹6.10 per unit for electricity from the upcoming Adani facility over the next 25 years, generating over ₹51,000 crore in additional costs for the state.",
+     "background": "The project involves an upcoming 2,400 MW thermal plant located at Pirpainti in Bihar's Bhagalpur district.",
+     "next": "The Bihar state government's formal response to the tariff and concession allegations.",
+     "numbers": [
+      "₹51,000 crore alleged additional cost over 25 years",
+      "₹6.10 per unit alleged purchase rate from Adani plant",
+      "₹4.73 per unit current electricity purchase rate cited",
+      "2,400 MW capacity for proposed Pirpainti thermal plant"
+     ],
+     "views": [
+      "Prashant Kishor alleges contract non-transparency, high tariffs, and land concessions",
+      "The Times of India reports Kishor has demanded answers regarding landowner compensation"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "State regulatory review or clarification on the Pirpainti thermal PPA structure",
+    "terms": [
+     "PPA",
+     "tariff",
+     "thermal power"
+    ],
+    "title": "Prashant Kishor challenges Bihar's Adani power deal, cites Rs 51,000 crore cost to consumers",
+    "url": "https://www.uniindia.com/east-india/prashant-kishor-questions-adani-power-deal-alleges-rs-51000-crore-extra-burden-on-bihar/281896",
+    "source": "The Economic Times",
+    "coverage": 3,
+    "also": [
+     {
+      "source": "United News of India",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOd05Hb0dxaC13aklvd1Z0c1JBbURhR3lxZFVzbzVGVmpVZk1VdFQtbUVvRXh2UFd3T1NEX0I0T2dpdFZjSlZTYkdSWWZ5OW5vVjJYTFJLaEN4NmFTel9MVDBiN3pTeTM3UHlmTGdLSzg1YjVuVFhLbldISXIwa3ZHY09OUVctLTJCMzBoaklCem5weW1IWllubEp1a0dFYnJjSmRnb0VMcWJEZDlMd0xFRUtFaWZfYklXN2gzYjhnLU4wbkdQdlctY2Rn?oc=5"
+     },
+     {
+      "source": "The Federal",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUFc5ZVdKWjUtNzdXTll4RkM1U2h5bDZVd09OaWk4RWlrZGlDTHJhRWN1TDJydUY3WXlBQ0REM01BYnhGdnZuVUJvMkZOMlc3TldyeFFTT2E5SUJUQ0VOVUhielp4THpXZkY3Y1FsR0tRMTdVYWRIYXQ5azk5d1gwQi0xQUIzazN1ODMybFB1NEpmTmFDMFBMMWlkODhyemJmWDN3b2hYSHZwX2ZNMnFlX3dSblp1Q0M0d1VjOTA0MVFDNHZ0dDIzaw?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "186e9307b64b",
+    "company": "airports",
+    "what": "The Ministry of Civil Aviation proposed reserving up to 5% of landing and take-off slots at busy airports for new airlines, which may require carriers like IndiGo and Air India to vacate peak-hour slots.",
+    "why": "Slot allocation policies directly influence passenger movement, airline mix, and gate utilization across Adani-operated airport hubs.",
+    "brief": {
+     "happened": "According to a government document reported by The Hindu, the Ministry of Civil Aviation has proposed a regulatory shake-up reserving up to 5% of take-off and landing slots at congested airports for new airline entrants. If implemented, established carriers including IndiGo and Air India would be required to relinquish valuable peak-hour operational slots.",
+     "background": "Congested metro airports face tight capacity constraints during peak operating windows, limiting options for newer carriers.",
+     "next": "Finalization and stakeholder feedback on the Ministry of Civil Aviation draft slot policy.",
+     "numbers": [
+      "5% reserved take-off and landing slots proposed for new airlines"
+     ],
+     "views": [
+      "The Hindu reports the proposal could force dominant carriers to surrender prized peak-hour slots",
+      "Media reports note Adani is eyeing entry into the aviation market"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Final civil aviation slot allocation guidelines and airport operator impacts",
+    "terms": [
+     "airport slots",
+     "peak-hour slots"
+    ],
+    "title": "Civil Aviation Ministry proposes airport slot shake-up to help new airlines as Adani eyes entry",
+    "url": "https://www.thehindu.com/business/Industry/india-proposes-airport-slot-shake-up-to-help-new-airlines-as-adani-eyes-entry/article71831084.ece",
+    "source": "The Hindu",
+    "coverage": 6,
+    "also": [
+     {
+      "source": "Telegraph India",
+      "url": "https://www.telegraphindia.com/business/centre-proposes-giving-new-airlines-up-to-5-per-cent-of-slots-at-busy-airports-as-adani-eyes-entry/cid/2195022"
+     },
+     {
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/india/india-mulls-easing-airport-slot-rules-new-airlines-document-shows-2026-12-18/"
+     },
+     {
+      "source": "Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVHBDTWNDelBjOHlUempOb2EzLTNTcnZ3TWMxMDRVVm9XVmpMU29KaUZCdFVxbFZoeTJpNHJ4SEVFNWpRVjZEcDFCbjBxdk0xck1oSVQ1NlhLcmdsVUFXNzBHVTU4OUg3TExIV2FMYkZYMWFhM01vcWFYRHpkZGRRNXZqX3lJaWVEQ1h2bW1rcGlreU5vdEpaaENEYTcyWHQzOVU0R0p1VVRGdTFnQ1dPaVV3Mm5SOHJMV0FOT2xjZzZkdVNqR2ppamEyTHRsbFktaktyblR6SkM4Z1lkMFU4UWV2MnVQUdIB5gFBVV95cUxNVHBDTWNDelBjOHlUempOb2EzLTNTcnZ3TWMxMDRVVm9XVmpMU29KaUZCdFVxbFZoeTJpNHJ4SEVFNWpRVjZEcDFCbjBxdk0xck1oSVQ1NlhLcmdsVUFXNzBHVTU4OUg3TExIV2FMYkZYMWFhM01vcWFYRHpkZGRRNXZqX3lJaWVEQ1h2bW1rcGlreU5vdEpaaENEYTcyWHQzOVU0R0p1VVRGdTFnQ1dPaVV3Mm5SOHJMV0FOT2xjZzZkdVNqR2ppamEyTHRsbFktaktyblR6SkM4Z1lkMFU4UWV2MnVQUQ?oc=5"
+     },
+     {
+      "source": "ET TravelWorld",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNazJFZ2Zkd2F6clZfUUxqRU1fSnluYndtWkJMaWc3Unh5dDFHb1Z5cVNMLW1vaTBpOGFGdl9aVE5maEtWUUFhOE8zekI3QnlGN0RiUVdUaWkzYlFJMDlWN05LS1Rmd3ZzUEtYaTJuUHAwLUJoRWx1MndBSy1GZVh5dmpJNjVtMEpfal9rajFIbnRaWTJ4U0dLWkxuclhOUUtYbmloVS16YmRkeWJWcVd2d2dQTGVVal9jVlk1Y1lSYTljMXlVT3dMV1pkY2I2ekc1TjN3MzZVV0pndUNYY19GbTNKRXg5U3Z0NGNF0gHwAUFVX3lxTFBMWFVCdXNzbDNQWnZjZVJWdUpNS3REN1h2SG5YTlROVjVETW9DOXVBWXdHLW16RDk5M0pTdkN0MlM0ZjdCQUROU21mZDhFMGJlcG4tcmVCZmtqcXhndTlSU0hSTWdUeXliNTA2WE9DZEVvVjkyVE5JSHZTWEF1aUVWM2NGWFRNeTc4U1FybnZ6a1lTelZzSDMzY2k2dGJvNktkNGtaOFlyb1dReTFVWHdPMXBZUmNkU200ZFpCaWxhc1NCemE5MTVkbDl6SWlQWHhCcDNXNTM3ZmsxMUI4bmtMdDBfbVJZcEh3RlQxcGhDSA?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "80bb862948ed",
+    "company": "apsez",
+    "what": "Former Kerala ports minister Ahamed Devarkovil served legal notices to three individuals over allegations that he received ₹10 crore from the Adani Group.",
+    "why": "Port developments frequently face regional political friction; legal rebuttals curb unsubstantiated bribery allegations tied to port concessions.",
+    "brief": {
+     "happened": "Former minister and senior Indian National League functionary Ahamed Devarkovil sent legal notices to Shameer Payyanangadi, Ashraf Ali, and Sulaiman. The three individuals had alleged that Devarkovil received ₹10 crore from the Adani Group.",
+     "background": "Devarkovil previously handled the ports portfolio in the Kerala government.",
+     "next": "Responses or court filings following the delivery of the legal notices.",
+     "numbers": [
+      "₹10 crore alleged payment mentioned in the dispute"
+     ],
+     "views": [
+      "Times of India reports Devarkovil initiated formal legal notices against his accusers"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Whether the dispute escalates into formal defamation proceedings in court",
+    "terms": [],
+    "title": "Former ports minister Ahamed Devarkovil sends legal notices to three over Adani fund allegations",
+    "url": "https://timesofindia.indiatimes.com/city/kozhikode/former-ports-minister-ahamed-devarkovil-sends-legal-notices-to-three-over-adani-fund-allegations/articleshow/136858065.cms",
+    "source": "The Times of India",
+    "coverage": 1,
+    "also": []
+   },
+   {
+    "id": "ca25698aec86",
+    "company": "group",
+    "what": "Adani Group launched a brand campaign titled 'Sapne' under its #HumKarkeDikhateHain banner, developed with Ogilvy India to showcase its infrastructure and clean energy assets.",
+    "why": "Sustained corporate communications reinforce brand positioning as a nation-building infrastructure developer.",
+    "brief": {
+     "happened": "The Adani Group unveiled 'Sapne', a brand campaign developed by Ogilvy India under the tagline #HumKarkeDikhateHain. Rolled out across broadcast, digital, and social channels, the campaign features a narrative around a child whose paper crafts symbolize renewable generation and port networks.",
+     "background": "The campaign continues the group's corporate branding initiative highlighting infrastructure development across India.",
+     "next": "Broadcast and digital distribution of the campaign across national media.",
+     "views": [
+      "ET BrandEquity reports the campaign links everyday aspirations with large-scale infrastructure"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Public and consumer sentiment impact from ongoing multi-channel branding efforts",
+    "terms": [],
+    "title": "Adani Group banks on big ambitions with Sapne campaign",
+    "url": "https://brandequity.economictimes.indiatimes.com/amp/news/research/advertising/adani-group-banks-on-big-ambitions-with-sapne-campaign/136839135",
+    "source": "ET BrandEquity",
+    "coverage": 5,
+    "also": [
+     {
+      "source": "MediaNews4U",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb2w1RVRUWG1zWDhVcXRFcFkwYzZrY0o3bkUtNS04T0JUQTlGQU5ja3FNal9sbUlUcnkyekR6RXlTWUdMYnYxMEJqWUhKWk5kVmNjVVI1R25DVXBxVVFCdXpBTlM2YThxR1FIcDJZZF9WY3FtYjVQU29YY1EwbzhEa0g3MzM2dTlRdmRRcjlQa1B6eE1hcEwySHVCWEE?oc=5"
+     },
+     {
+      "source": "MediaBrief",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZGVPUXNWOWxkRV9mbWtzc1R4cjlfcWRzeS1RbUlLd2pJYWRRXzR2ZlNsOURpUVN3alZ0ckhTMjJNdGtsWG9rVkRnMGp2ZmxfQi1qbkJnbTF6NUZzVnhXLXZmMUx2VVFORDkxT210NGZETVhJQ0Z6NGJmNHVNTzJPdg?oc=5"
+     },
+     {
+      "source": "Adgully",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORHdYaW0xWWhhTERCOGNUd3hTLW5JcjF1R21yVFRfNGJvaGlySFdvQlBWTjExa3FDcEFRSGFCV1RBT0g4MjVLVEd0RkZYTlNZYm5Xblp0S29oMVdndFVDak5fNmwzbTVkTHVoNHpKb013VUZaLWdHMGNEMFFJZkd2cmIxWmhaVkZRaFBHRVlxSzg3ZERkaEZMTWFtOVYyaFhhVGNRRF96NS0ydw?oc=5"
+     },
+     {
+      "source": "NDTV",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOV85ZEExR1JWcmZFdXd5LXNUaG9UUkpLd1Vuay1OX3BKWkV4Wk1iT3VGQTdnd0dWME10SjVxSFBxMGlwTDNaWnAzbWZMUk0zcFRDb3lmWUFiX0NzTk0zZUliVDBmdnIwbDZJUFowdFpVTTJ3elU4VWtHNlhJYTJNSzJxUjFqR0xXTk1nM1hUdXFXS3M0eW5BY3I5aktMaGFCcmc?oc=5"
+     }
+    ]
+   }
+  ],
+  "concept": {
+   "term": "Power Purchase Agreement (PPA)",
+   "explain": "A Power Purchase Agreement is a long-term contract between an electricity generator and a buyer, typically lasting 20 to 25 years. It predetermines the tariff, delivery volume, and performance standards, providing revenue predictability to finance multi-thousand-crore assets. Today's West Bengal deal illustrates this, guaranteeing Adani a 25-year revenue stream at ₹5.65 per unit for 2.5 GW."
+  },
+  "question": {
+   "q": "Why would West Bengal agree to a ₹5.65 per unit tariff for renewable power when traditional standalone solar tariffs are often much lower?",
+   "a": "Because this contract is for round-the-clock (RTC) power, not intermittent solar. Providing uninterrupted green power requires combining solar and wind generation with energy storage or backup mechanisms, which carries a higher blended cost than standard daytime solar."
+  }
+ },
+ {
   "date": "2026-12-18",
   "headline": "Adani faces airport slot friction, cement merger approval, and strategic power distribution bids",
   "summary": "Adani Group faces operational scrutiny as foreign airlines protest slot cancellations at Mumbai airport, while NCLT approves the Ambuja-Orient Cement merger. Meanwhile, reports emerge of talks to launch an airline venture, and the Goa government deliberate on Adani Energy Solutions' state-wide power distribution bid.",
