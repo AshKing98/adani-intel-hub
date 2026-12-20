@@ -82,6 +82,14 @@
  "kenya": [],
  "west-bengal": [
   {
+   "id": "67735e0fd857",
+   "title": "West Bengal signs pact with Adani for 2,500 MW green power; group announces ₹50,000 cr investment",
+   "source": "ET Infra",
+   "tier": "independent",
+   "date": "2026-12-19T21:15:00+05:30",
+   "url": "https://www.oneindia.com/india/west-bengal-wbsedcl-adani-renewable-energy-ppa-2-5gw-012-8293297.html"
+  },
+  {
    "id": "e7782c8a386b",
    "title": "DH Evening Brief: Chinakuri mine blast, Canada FDI & Adani aviation",
    "source": "Deccan Herald",
@@ -112,14 +120,6 @@
    "tier": "independent",
    "date": "2026-12-18T13:56:45+05:30",
    "url": "https://www.business-standard.com/india-news/west-bengal-discom-signs-pact-with-adani-group-firm-to-buy-renewable-energy-126121800438_1.html"
-  },
-  {
-   "id": "3ac9eb663257",
-   "title": "Adani Group to invest over ₹50,000 crore in 2.5 GW renewable power deal with West Bengal",
-   "source": "The Hindu BusinessLine",
-   "tier": "independent",
-   "date": "2026-12-18T02:49:00+05:30",
-   "url": "https://www.thehindubusinessline.com/companies/adani-group-to-invest-over-50000-crore-in-25-gw-renewable-power-deal-with-west-bengal/article71830868.ece"
   },
   {
    "id": "11ca70ff1dd3",
@@ -274,12 +274,12 @@
  ],
  "business-moves": [
   {
-   "id": "1b3694cf9593",
-   "title": "NCLT approves Ambuja Cements merger with Orient Cement, paves way for Adani companies to combine",
-   "source": "CNBCTV18",
+   "id": "445c46ea3757",
+   "title": "NCLT approves merger of Orient Cement with Ambuja Cements",
+   "source": "ET Realty",
    "tier": "independent",
-   "date": "2026-12-17T05:02:00+05:30",
-   "url": "https://www.cnbctv18.com/market/nclt-approves-ambuja-cements-merger-with-orient-cement-paves-way-for-adani-companies-to-combine-share-price-20056305.htm"
+   "date": "2026-12-18T13:45:00+05:30",
+   "url": "https://www.equitybulls.com/news/380958/lcc-projects-wins-service-orders-worth-565-07"
   },
   {
    "id": "3a41817ebb78",
