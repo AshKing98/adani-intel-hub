@@ -1,327 +1,261 @@
 {
- "headline": "Adani expands energy and port assets while facing Maharashtra hydro scrutiny",
- "summary": "Adani Ports secured NCLT approval for the Tuticorin Coal Terminal takeover, while Adani Power and green units advanced massive generation commitments in West Bengal, Odisha, and internal group contracts. Meanwhile, Maharashtra announced an investigation into Adani Green's Tarali project application fees, and IndiGo clarified it is unaware of airline talks with Rakesh Gangwal.",
+ "headline": "GQG pares Adani Enterprises stake; AESL signs major power pact and port expansion weighed",
+ "summary": "GQG Partners divested a significant stake in flagship Adani Enterprises via block deals, causing the stock to slide. Meanwhile, Adani Energy Solutions secured a 2,500 MW round-the-clock renewable power pact in West Bengal, and APSEZ is evaluating an expansion into Panama's Samba Bonita Port. The Group also clarified it has no material engagement regarding an airline partnership with Rakesh Gangwal.",
  "stories": [
   {
-   "id": "658bf66105a7",
-   "company": "group",
-   "what": "The Adani Group committed over ₹50,000 crore in renewable energy infrastructure to support power supplies to West Bengal. The commitment backs a 2.5 GW round-the-clock power purchase agreement signed with state discom WBSEDCL.",
-   "why": "It strengthens the group's utility-scale clean energy pipeline and aligns with West Bengal's goal to triple its renewable energy mix to 30% in two years.",
+   "id": "eb36727e8c87",
+   "company": "ael",
+   "what": "GQG Partners executed large block deals in Adani Enterprises, selling equity valued up to ₹10,682 crore. The stock fell between 5% and 9% during trading as approximately 4.94 crore shares (3.5% equity) traded at an average price of ₹2,250 apiece.",
+   "why": "Large-scale institutional stake sales by anchor foreign investors like GQG impact short-term flagship valuation, market liquidity, and secondary market sentiment across the group.",
    "brief": {
-    "happened": "On 18 December 2026, Karan Adani announced in Kolkata that the Adani Group has committed over ₹50,000 crore in renewable energy infrastructure. The capital will support power supply under a signed 2.5 GW renewable energy round-the-clock (RE-RTC) power purchase agreement with West Bengal State Electricity Distribution Company Ltd (WBSEDCL). The group aims to install capacity across barren regions of India to supply the state.",
-    "background": "The agreement comes as West Bengal looks to triple the share of renewable energy in its overall energy mix from 10% to 30% over the next two years.",
-    "next": "Adani will develop the dedicated green generation capacity across designated regions to meet WBSEDCL supply timelines.",
+    "happened": "On 21 December 2026, Adani Enterprises shares fell up to 9% after massive block transactions took place on the exchanges. Data showed about 4.94 crore shares, or 3.5% of outstanding equity, changed hands at an average price of ₹2,250 per share, totaling ₹10,682 crore. The Hindu BusinessLine and CNBCTV18 identified GQG Partners and its affiliate Goldman Sachs GQG Partners International Opportunities Fund as the major sellers, offloading significant holdings. The stock recovered partially during the trading session to trade down around 5.25% to 6% on the National Stock Exchange.",
+    "background": "The transaction follows earlier large block trades in Adani Group firms, including Adani Power shares worth ₹13,650 crore that changed hands on 8 December. A disclosure indicated that GQG's combined holding in Adani Enterprises had previously declined to 3.35% as of 30 November.",
+    "next": "Regulatory exchange filings are expected to reflect updated institutional shareholding patterns following the open market sales.",
     "numbers": [
-     "₹50,000 crore committed renewable energy investment",
-     "2.5 GW renewable energy round-the-clock (RE-RTC) PPA capacity",
-     "10% to 30% target share of renewables in West Bengal over next 2 years"
+     "₹10,682 crore total transaction value for 4.94 crore shares",
+     "₹2,250 per share average transaction price",
+     "₹6,702 crore sold via 3.06 crore shares (2.27%) by GQG and Goldman Sachs fund affiliate",
+     "85.39 lakh shares (0.63%) offloaded directly by GQG Partners",
+     "3.35% combined GQG holding as of 30 November"
     ],
     "views": [
-     "Karan Adani says investments back supplies from barren regions and catalyze green infrastructure",
-     "The Indian Express reports the pact targets tripling West Bengal's clean power mix"
+     "CNBCTV18 reports GQG Partners was the seller in the transaction, offloading shares worth over ₹10,150 crore",
+     "The Hindu BusinessLine reports GQG and an affiliate fund offloaded 3.06 crore shares for ₹6,702 crore",
+     "BusinessLine reports buyers and sellers were not officially identified initially on exchange sheets"
     ]
    },
    "evidence": "independent",
-   "watch": "Execution milestones and inter-state transmission connectivity for the 2.5 GW RTC supply.",
+   "watch": "Subsequent exchange shareholding disclosures detailing GQG's remaining equity balance in Adani Enterprises.",
    "terms": [
-    "PPA",
-    "RTC"
+    "block deal"
    ],
-   "title": "Bengal signs pact with Adani for 2,500MW green power; group announces Rs 50,000cr investment",
-   "url": "https://www.businesstoday.in/latest/corporate/story/mega-green-infrastructure-karan-adani-announces-rs50000-crore-plus-investment-for-bengal-power-574373-2026-12-18",
-   "source": "The Indian Express",
-   "coverage": 23,
+   "title": "Adani Enterprises shares fall 6% after equity worth ₹10,682 crore changes hands in block deal",
+   "url": "https://www.cnbctv18.com/market/adani-enterprises-share-price-block-deal-over-10000-crore-buyer-seller-size-gqg-shareholding-trimming-stake-20057900.htm",
+   "source": "CNBCTV18",
+   "coverage": 25,
    "also": [
     {
-     "source": "Business Today",
-     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNak5BcWNSUndYbnZkdlhFTmVxWE55RjcxVFZObUo2RTFZN2xCc1VZbDVqSG4yaDBtUkh2N3I4dHBSYlUzRW8yUUN1NzRmLTd2c29ERzNodUk3SUFNSFFQdi0zUFpiU0VTUU9rc0ZHNEMwT2dtUnN2X1VLRXBoTmVvNGpqWGx6ejdROFRTOXMyRE9oQmhLLS1qSGpGNVYxOGFBM2FnQUoybERTUWZmUTlzRzFLSi1vSmNZMVJwT3AzOWw0b0dLRUxEZDdxLU1Bc0NnV0JTeGVvOGNuZmE1N3ZwN2dkVkVoN3Q0UmhNWUdzeTFRVzdiMlZZ0gH8AUFVX3lxTE9HWFM4dHg1RVM5RlV2TVNtWkJFMFVQWXRaZzRWNmtaRXRyTVNJV09VVW5RWUVvd2ZNeWg4cERVaXBJVnNYNUtBT2cyeWRZSlo3WjlNdnB2bjhxdFA1ZUowLVRNYk5LSVhna3duUHBCdWo1WTlSbFN0RGMyTFZGZmkzVjZiY2Q1bmZtZm9yU0xmQ1d2b3RkYXdvYkFoaEgwVWFucUJFanZLakRSWjBGaDMzaEhNRTgxUWFTTm53OGMyS1ZWa2J6UmpMRG5vYWxuQU42X1E3bUhLaW5aWDVOenE5Z0d4bi05NGtETmxSNlAwOGZLaDlsNVhaU0lpSQ?oc=5"
-    },
-    {
-     "source": "The New Indian Express",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWlIyVE5CVnloWFJSWFB0Y2diaHZIRERBVXExaUhEOHRBVVE3VklVSVdDS2ZiSUVQZW1qeGtzVGRHLW50cmcycWk0MUFpcmJzd3dyVFFMOUZtamx3T2x3QUtlMllaZjhPQ2FHbDA1MUxlR1Rhd2lIRjI5eGFTa0hldmdWa0JTd0FROFJSTTJ0OFJfZ0Rwd3VlMUJBaVc5UThyeTZ0V201RE9kMXZwZklGZjhPaFhrOTY5Y0VhY0JzSjVIcFdOZjZvMWM4bWlBZVZRZG8wWEtQWlRjOUpyekpIS1cxbHk0SmNzVVB5RlJNWdIB_AFBVV95cUxNSFVUNWtUUVJ2VjZfaGRUb1dMMnNSVEpKU2xTV2lCMzlreE1RMW5maVpka25BdjR3M2psbi0tS0xPa2g5bC1tWEhKaVNQQlhXTUkwR0NJR1FtY3J5RUoxdnU3bHU3MnRyUmNrdE15NXBhMlJDS2xEWk1xXzlqUkI2TjdVWVVlWm9QTVlZbTZOVVY5cjRjdjRLRUx0NlBnM2ZvRmxwdFF5UXJNUnFUZ0RCZ1dSRWU5Z2pad2I2aGhmbEhubWFzdkFvR3JqbjlxR3NZSng0YlFfQS1tVndWT1ZRdV8zbUd6VWdJSzV1MGtPUE90eUw0LWZjQlZTZWU?oc=5"
-    },
-    {
-     "source": "BusinessLine",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeFFtTDVzcFFLRi1md3VacXhyRFpaVFdxdEFkLTFQdUxYMEtfN3E5NDFWT3JQSGhqaXNmUlo4N3FZdG90VW01aU5rTXU3N0dmUUlXQXFLUnlRM3NqNFVPcTVRTVIwMUdUOUNVaHJkWlJOMEw5UFYwOTlXU05tbWZWVVRGUzhmVkROLWZ1ZldScTNDWUNoNHVCcXh1czhMeXNNZW5CcjZYSWVId1l5YndNSXB5cmxUTzM0eFVYRWQtYksyWmZXQmNQWkdZbnlEeHlOU1HSAdgBQVVfeXFMT0NrakEtbXVPTkRIN1VWVmtSd1ZxZ2R0SFNSUzNRVGJWamJsd28yTlZuOFRlWWRDQkstX0NocFNUaXpjTFRBV1BnQkZDRnJBLXZxejEyMWdjcWZlb1AwNkVNYUZIY2tlYjNFU0pKRGdoNUxvMDRWdFhoN0lLeWxzZng1ekRPTjJsRW5NakxoeDgybXhNZjVNd2hESzNja0NvOHZ2ZFFNcEZPaTJKYlE2T0w4MElESVkxS0pkcTFKb250VnBVNHd6NjhERmtfX2VhRzNfcWFNR09u?oc=5"
-    },
-    {
-     "source": "The Times of India",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQV0RoaG5FbHFWTVhiaGZqa1o5aDNVaTBJbktGNmF1UEVZMlVsTTFpWUZuQ0ZPc0ZlM2lyZzA2c2Q4UW5iNjU2dG04ZUE2ZmR5ci10Q0hvSTB5eE9ya3lyVnhST0dJcG5LQzB0RTdWX1N2VlJOd0Rjdy1pVEdyd092ajRnSnFKOHJTZkFMVlhOOVBZdDBLM2RrUXM0Y04xZm9NalpBVU1TMk1xdVhKeUNXMmVMcktXMG5pWV93a1dJWmJSM3ZOOE1MLVBPT0Y4MDJ60gHWAUFVX3lxTE1lQ2hyd0RWUE9kb2dkUlZ0R1Y3Q1F3Q3lLb083aTF4X1RPbDFpbUowQmtkWlFJWGpURW9uVzlZdUVMdEFMUGE4dUtabWk0b3BrYjhqeVZTUWZpQnRINXZNazhzWmVKTGtkQkNsR1o0UHhSMG9WLWtQOG94allJXzV0WU1TekdBWVJybHlZREhqbDhuaExwdXROQWxKR3NTejFsZXU5ZEN1MnYxcHBmam9aYVc3UFRsd05HRjd0dE8tMXBybXhZbk9PRHZldWwxQTA4cDRjTkE?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "95e545affaf9",
-   "company": "apsez",
-   "what": "The NCLT approved Adani Ports and Special Economic Zone's ₹85 crore resolution plan to acquire 100% of debt-ridden Tuticorin Coal Terminal against ₹373 crore in claims. The acquisition involves a ₹1 crore equity infusion.",
-   "why": "This continues APSEZ's playbook of using insolvency proceedings to acquire strategic coastal infrastructure at a fraction of replacement costs.",
-   "brief": {
-    "happened": "On 18 December 2026, the National Company Law Tribunal Mumbai bench approved APSEZ's ₹85 crore resolution plan for Tuticorin Coal Terminal Pvt Ltd against total claims of ₹373 crore. APSEZ acquires 100% ownership via a ₹1 crore equity infusion following unanimous approval from creditors. The dry-bulk terminal at VO Chidambaranar Port in Tamil Nadu had been stalled and idle since 2018.",
-    "background": "Insolvency proceedings for the terminal started in 2020 after Bank of India moved the NCLT. Earlier resolution attempts failed before APSEZ secured creditor backing.",
-    "next": "APSEZ must secure consent from the VO Chidambaranar Port Authority before completing acquisition and operationalizing the terminal.",
-    "numbers": [
-     "₹85 crore total resolution plan value",
-     "₹373 crore total claims resolved",
-     "₹1 crore equity infusion for 100% ownership",
-     "Terminal idle since 2018"
-    ],
-    "views": [
-     "Company says Mumbai bench approved plan via order dated December 18 in exchange filing",
-     "The New Indian Express reports APSEZ is using the IBC to acquire distressed port assets below replacement cost",
-     "Moneycontrol reports plan covers Tuticorin Coal Terminal's debt resolution following unanimous creditor approval"
-    ]
-   },
-   "evidence": "independent",
-   "watch": "Receipt of formal approval from VO Chidambaranar Port Authority.",
-   "terms": [
-    "IBC",
-    "NCLT"
-   ],
-   "title": "NCLT clears Adani Ports' Rs 85 crore takeover of debt-ridden Tuticorin Coal Terminal against Rs 373 crore claims",
-   "url": "https://www.moneycontrol.com/news/business/nclt-clears-adani-ports-rs-85-crore-takeover-of-debt-ridden-tuticorin-coal-terminal-against-rs-373-crore-claims-14107674.html",
-   "source": "Moneycontrol",
-   "coverage": 9,
-   "also": [
-    {
-     "source": "BusinessLine",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMGJRMjV0Q084VlhiV3hJMHI0ZS0tOWNJbmZuRjVpdjZCUnVSOGViX05HT3pYSUxBTUVqUTFVbWVFTFpVRVFJLXFFZTEyaVZta01BQTFDRlozdVpWN1NqZ0RxQjkyNGVPQnpVVXEtaXJfeDRpZ21vTTRSNk5EWmFRMXRoTTFqZjhtSUNMbFZNblNVYzVpcUNoUWdVRFBQYm93X0dhV0MyX0F3SmJIMTM5cEV5by1MakFQZHpPZ1RqNEdNU1JMbkkyQkt4U1ljX1I1eTlKQUEzU0NEQjRhTFRGenBR0gHoAUFVX3lxTFBnb0E0Q3ZYaDBIQ1o5VFlLY3kxQXFrLUo0YlZkTE02MmhQemVOWmRCRFZiT01Tak9tR3ExSEYzT0ZaeHdFblgwTXJybFpyZHFfVXpPY1FIYWZsS0hhbUVKRWQ0UnR0SXNJMjJqVXRheUxqa0F0T09vVWlXSUhLa2ZWaURJbTVaMHNnOWFBajZjMm16RHB1UWt0TVZ0LTA1UThIMFQ2MDJFY3JLRGxXdzgtTFZjcjJ4RnBIbjNwOWlneU53alppN25jMEczQTRUczNNR1BsYUhzeXhfRmpXRUtveGtTS0pMRkM?oc=5"
+     "source": "CNBC TV18",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORWNNeExHUDJlbUpQNkRVSlJlblBSc1czbWJaSFVybFpMa1BSQnN0bU9tUnB0VnItQWZoc25RbVFUM2V0UENteHhkdVZaQno5Z1V4RUFUMkJhbE5fbkRjc1VOSFJReEpFMmNzUzJzUGdlR2pkV3N6LWI1QWNMenpMeWs5c2JEV0p4RzVpblloUm5lX19NZGJpZGhEQXg1MTZlR1JJaVc5Y04yOVpFaTNvWXgyYzZweUZuM3FESTRFMmpNaHMyQ2l5RmY3T1lnc0NuX1hyUWFKWDBvTzA5ZnIxS2ZOQmRXWknSAewBQVVfeXFMUHpJTHVBa2trM1llTUppT2x4MmhCUF9lRWJDblI3WG9EeW1YbGZwZDczU18xTnNvYkl3bEtodkE4WWI2NnhDQ2dhMVEwdU1LTEpldS1nZGNudzdsMHk2NU1FcVpvdllMYnZ0ZklQbE02T2FuaU9BTi1VUTdMMFNqbXE1SUwteVBWSjJBTzBlYmpTZXRqaG11M0pSUHlFTlJQdl9GaDdWRTdUUXc1bDR0ZXB1UFdDZTItZDVvbWo4Ni16elRqZnltZEhwdzhlR2ltQmdGVmNWeFJyUnd4WmYyRkY5ZURjT2gyTFh4UUo?oc=5"
     },
     {
      "source": "Moneycontrol.com",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPVURnYjM4a1dlRi0tMF9vSjFFS1dDMTJBTTBQR3lQLUNNY1F3RnN5MUNPZkt3M2NZdFMxWDAxU0hnal9RTjA2Q0tKczYxYTJ4cmNpRENGWXRCdlVNYktLdElfbEplNEtwVkJIYUg0QVJBZG13blpDblN1LS1FN3pjaU5scHNLU1RXOGROdkJrWDgyTkptZURtYVVTOVVsR0xEbmxndngxblhpZklDVHhHV2VRRzJTamNKRHBKUnJOQlJpY2tQOExTV0p0N3J4bUpBWm9peW1yUjdpYjJVeVdSN0s0MTlMeUhzUVNyNDI2bVhLc1docHhhQlp2cW_SAYICQVVfeXFMTkJvY1F4enpuLURMNGVyeEd2d3VXY2RrN3VpQzBtd0NqWmVvcWJTSHcwMGlJbG1TdDlTblBqZkxLVnhKUEM5M3RXaEozTTBfSzF1RF84OVNwdzlxWk5EeU51NjBXajB2MVhrNWxxeEI1N1NpVjFMWGxNYnVBektTY0ZxSldQQUhJLUttTTFBQWJpemVNZnZXMUZSUzNxdl80OUpwU0ptaUJkYUNSQ29wamZkNHBTQW5oUHgtOWNxaGotYy1uRGxTSlhmYlI3c0FmaGx6TW0tcGVvSnM5SExRdl92ZEVVYjZoYmtSTUtLS3pQOTMwZXBPRjlCS1JFQU9VWHJn?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPN3hVdkhDSnhuQkFIazEtanZsVlZJSndhYjdheGJEbFN4WVFTRXdxdklvRHIzT2VoRTJtM2FkQTN3cy1zSF8tRGVOWUR2M0dDdFJsa3NkY015Ul94b2hWNERqOGptUEh3ME5OLVc1a3NuNHZqNlJBdER0V0gwQjFybE43NHlvXzF6QXRLMmJ2bTBJM2NiMEt6LVBMb0U0cVpONVdjWXEzSDBjT2hmWGEzeS0xRzNlNWozclVLcVNYSDBTT2ZHajJ6VEMxMzl3ZUdndEdXbXN0Q0V6Y2NvT2dGcTFVMWhvMlVXVDUyZFEtS2otbkJvN1HSAfsBQVVfeXFMUGRhVGp3dUxfUVhwV212algtcEtPN0xKNlB5ZzM5SWIzVXUtWm5ycTlOM3hTRTFYeDZVUEdwNGd3MlJZLVg5UTA4N2VFSUEyM2wxQ09jaXowdzlsZVpNVVpYUTRBQ3NlcUF6VjF2cTFnTnZIVHk4U01nOEd4VkZXZHd5QkVTR29ocTZSS3B0RW9SZ0pVdVRoMWpDSEhtVlFEQlBoSjh2WGFfbmo0NFA0YU5lYzJZUFJubjRfV3R6bTdJZGdFSDlINFZXQ1ZXd1A4a25BbEF2ZzJHcktfbGtaUHZrODVPU3ZBdDZ1VlY5UWtkMFZLaF9ZZS1RQ2c?oc=5"
     },
     {
-     "source": "The Week",
-     "url": "https://www.theweek.in/news/maritime/2026/12/19/adani-ports-tuticorin-coal-terminal-nclt-approval.html"
-    },
-    {
-     "source": "Business Upturn",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTlQxeGJSRHhTYVRGTExZRlZ2RDdjSnkxZTZBVTJ2ODlGVTlxSXg3eDJpZHgzSTJQSi1OemtYUDk4WjhnM3ZvMWFxU18wdWQ1eUZsZ2hKYjN6UFd0dE55Y1hDNDhLZHR3bTJIc18tM1h0QjI5SWRvYS1MVTBkUmZtWFBxRVNaOUlMcXFsWjJodXc5djJNSjJ2NmJmd3lfRXhkYmpKa0g4NHBGRDhwYl9LT1NONjNUaFlRNURWdGZzY3U1RTNtVmllZXctRmc0S24w?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "d5efc1e77164",
-   "company": "group",
-   "what": "Maharashtra Chief Minister Devendra Fadnavis announced an investigation into alleged irregularities by Adani Green Energy in its Tarali Pumped Storage Project application. Fadnavis asserted that the company was entirely at fault for underpaying forest department charges.",
-   "why": "Regulatory non-compliance risks and state scrutiny could delay approvals and execution timelines for capital-intensive pumped storage assets.",
-   "brief": {
-    "happened": "At an event in Nagpur on 19 December 2026, Maharashtra Chief Minister Devendra Fadnavis stated the state government will investigate Adani Green Energy Limited over fee lapses for the Tarali Pumped Storage Project in Satara district. Fadnavis stated the company was 100% at fault for paying only 1% of the Detailed Project Report preparation cost instead of the required 4% of total project cost for forest department approval.",
-    "background": "Fadnavis clarified the proposed Satara project is located entirely on non-forest land, but rules mandate forest department approval and prescribed payment regardless of forest presence.",
-    "next": "The Maharashtra state government will conduct its formal investigation into the project application fee discrepancy.",
-    "numbers": [
-     "1% paid for DPR preparation cost by Adani Green",
-     "4% prescribed project cost required for forest department charges"
-    ],
-    "views": [
-     "Maharashtra CM Devendra Fadnavis says the company was 100% at fault and the state will investigate",
-     "BW Businessworld reports project is entirely on non-forest land in Satara district"
-    ]
-   },
-   "evidence": "independent",
-   "watch": "Outcome of the state investigation and revised fee demands from the forest department.",
-   "terms": [
-    "DPR",
-    "Pumped Storage"
-   ],
-   "title": "Three Red Flags For Adani. One Red Carpet From CM Fadnavis",
-   "url": "https://www.ahmedabadmirror.com/adanis-tarali-project-fadnavis-orders-probe/81928073.html",
-   "source": "BW Businessworld",
-   "coverage": 3,
-   "also": [
-    {
-     "source": "Ahmedabad Mirror",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZzNKMmVBSk5EdUdMYXp3ZEtVVS11ZjVrWFVMZVN2M0FYeERrRkRYaUxpOVBReXQ3TVlDVm5pWWl4d29EcUd4N2l3Tmg2NHZ4ak1hSTgtWTdoNVF2TWJWZ1dVYjd4R1c5ZDRHd1dPSXhqSFlIUDlzMGhjQTV3a0Z5VUpwRmVILUczaFhVVTM2OHRkdEE?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "26846f3f4dfc",
-   "company": "power",
-   "what": "The Odisha State Pollution Control Board completed a public hearing for Adani Power's proposed 2,400 MW ultra-supercritical thermal power plant in Khuntuni, Cuttack. The planned facility represents a ₹30,000 crore capital investment.",
-   "why": "Securing local environmental clearance steps keeps Adani Power's thermal expansion pipeline moving toward statutory approvals and financial closure.",
-   "brief": {
-    "happened": "On 19 December 2026, the Odisha State Pollution Control Board conducted a public hearing at the proposed project site in Khuntuni, Athagarh block, for Adani Power's 2,400 MW ultra-supercritical plant. Over 3,000 people attended the session, with around 500 local villagers and stakeholders actively expressing opinions, concerns, and suggestions regarding the ₹30,000 crore project.",
-    "background": "The project is expected to create 10,000 to 12,000 temporary jobs during construction and approximately 2,000 permanent operational roles in Odisha.",
-    "next": "OSPCB will process the public hearing report toward environmental clearance recommendations.",
-    "numbers": [
-     "2,400 MW generation capacity",
-     "₹30,000 crore proposed project investment",
-     "10,000 to 12,000 construction phase jobs projected",
-     "2,000 permanent operational jobs projected",
-     "Over 3,000 attendees at the hearing"
-    ],
-    "views": [
-     "Officials say the plant creates large-scale local employment opportunities",
-     "The New Indian Express reports public hearing provided a platform for villager views and concerns"
-    ]
-   },
-   "evidence": "independent",
-   "watch": "State and central environmental clearance approvals from the environment ministry.",
-   "terms": [
-    "Ultra-supercritical"
-   ],
-   "title": "Public hearing concludes for Adani Power’s 2,400 MW thermal plant at Odisha's Athagarh",
-   "url": "https://www.newindianexpress.com/states/odisha/2026/Dec/19/public-hearing-concludes-for-adani-powers-2400-mw-thermal-plant-at-odishas-athagarh",
-   "source": "The New Indian Express",
-   "coverage": 3,
-   "also": [
-    {
-     "source": "Odisha Bytes",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRkRqWnhDODJuanB2bjROeHJTbDdYRTdwWlRQdWtUeUQwelJSWjc4Qm9QNGI5R2JuaVo4RE9ucHE2UmdkX3hEZVRIQk1IRlJQTWtUSV9oLXltSFBzenBCMndWZWZ2NW5FbHprSXA0RTJJMU1COUZ5cDFUallCRHlUdGpQd1JiNW1SZjFYSzdGLXFaWWd4aVhlZklEbl9naERYd3NKLU1WY1NHV1lqbzd6UGx4VlpTTXZvNktSNHQwNTnSAcYBQVVfeXFMTTlhV2dLZjFMbUhZLW1yVldSQ2pGS2xjYkQxRGtBd1M1anJSbVVxdXprYjlOUDRfOWMwUjlwakl2eFFLbDNnQlczQVNqNVVBU19kUFN6MFhmVDNoOEJyTmpJeW1VTG9FaGRzM21yenl5Ym51M3h6NHZZSzlzOTQ0QzFUUGl3ZUpjLUd4UkdCc0hZMm1JZXNhbmptMF9EOFZuaHV2YzVpaERCM1lWTG16V094bkRBVTNhRE5CRUVMQ2w5YkFodWdB?oc=5"
-    },
-    {
-     "source": "NYOOOZ",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbnczR3ZLVF9oX0dIQTlrcW5BMU1GRWhBcjNETDBHWjU0UkdNNWRFOHhRVm5nT0FDR1F5SmZodTlkUlBrUEw3Q2pJSXpUaDROSjVPZ0VvdTIteEdHQ25xVmRoWDR5S0JIbzR4cHVSUzFpTkdENmVpNG9IaUxuYW9kc0dlVUxhaGJGTm5ZNHVTNmNIczRmYndxYUlpbm16Z3BoNGtNUjJlRHNVdw?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "c4061426b905",
-   "company": "agel",
-   "what": "Three Adani Green Energy step-down subsidiaries signed 25-year PPAs to supply 410 MW of combined solar and wind energy to Powerpulse Trading Solutions. Tariffs were locked at ₹2.70 per kWh for solar and ₹3.80 per kWh for wind.",
-   "why": "The intra-group long-term contract secures off-take and cash flows for 410 MW of green capacity under standard commercial terms.",
-   "brief": {
-    "happened": "On 10 December 2026, three step-down subsidiaries of Adani Green Energy Ltd signed 25-year power purchase agreements with Powerpulse Trading Solutions Ltd, an arm of Adani Energy Solutions Ltd, to supply 410 MW of power. Disclosed to exchanges on the same day, the deal comprises 360 MW of wind power at ₹3.80 per kWh and 50 MW of solar power at ₹2.70 per kWh.",
-    "background": "Both operating parties belong to the Adani conglomerate, and disclosures from both listed parents classified the related transactions as standard ordinary-course business.",
-    "next": "Commercial operationalization and grid integration of the contracted 410 MW renewable units.",
-    "numbers": [
-     "410 MW total capacity contracted",
-     "360 MW wind capacity at ₹3.80 per kWh",
-     "50 MW solar capacity at ₹2.70 per kWh",
-     "25-year contract duration"
-    ],
-    "views": [
-     "Adani Green Energy and Adani Energy Solutions stated transactions are in the ordinary course of business",
-     "TechnoSports Media Group reports PPA deals were notified to stock exchanges on December 10"
-    ]
-   },
-   "evidence": "other",
-   "watch": "Commissioning schedules for the underlying 360 MW wind and 50 MW solar assets.",
-   "terms": [
-    "PPA",
-    "Tariff"
-   ],
-   "title": "Adani Green Units Sign 25-Year PPAs for 410 MW Solar, Wind",
-   "url": "https://technosports.co.in/adani-powerpulse-410-mw-solar-wind-ppas-25-year/",
-   "source": "TechnoSports Media Group",
-   "coverage": 1,
-   "also": []
-  },
-  {
-   "id": "f104dd46ffa9",
-   "company": "group",
-   "what": "InterGlobe Aviation officially stated it is unaware of any talks between the Adani Group and IndiGo co-founder Rakesh Gangwal regarding an airline venture. The clarification responded to press reports of exploratory aviation meetings.",
-   "why": "Clarifies speculative market rumors surrounding Adani's potential entry into commercial airline operations beyond its existing airport infrastructure holdings.",
-   "brief": {
-    "happened": "InterGlobe Aviation, parent of IndiGo, released a statement on 19 December 2026 denying knowledge of negotiations between the Adani Group and co-founder Rakesh Gangwal. Media reports had alleged the conglomerate held multiple discussions with Gangwal to evaluate entering commercial aviation.",
-    "background": "Rakesh Gangwal is an independent shareholder and co-founder of InterGlobe Aviation, which operates India's largest carrier IndiGo.",
-    "next": "No official commercial steps or filings have been announced regarding an airline venture.",
-    "views": [
-     "InterGlobe Aviation says it is neither involved in nor party to discussions, which would be in Gangwal's personal capacity",
-     "InterGlobe Aviation clarifies it is not aware of any negotiations between Adani Group and Gangwal",
-     "The New Indian Express reports conglomerate reportedly held several meeting rounds exploring airline business entry"
-    ]
-   },
-   "evidence": "independent",
-   "watch": "Any independent statement from Rakesh Gangwal or formal disclosures from Adani Enterprises.",
-   "terms": [],
-   "title": "Not aware of Adani-Gangwal talk: Indigo",
-   "url": "https://www.newindianexpress.com/business/2026/Dec/19/not-aware-of-adani-gangwal-talk-indigo",
-   "source": "The New Indian Express",
-   "coverage": 11,
-   "also": [
-    {
-     "source": "ETLegalWorld",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNkRLMGRSMW80ZElPRkMwMzloNUxpMURJZHNOZjA2eXFIaHAtM01RZVN2OG1iVF84OGd4Y0l6ZXFrOVJRS1djQ0RYREVDWEkyLVNIamdHV0sydUoyc0JTVG5wODB6UEZWYW9QSkRtc0lDSlNyeGtNLTdNaVA1Z183SFdSLWZaMXZJWjh5c3dNbTJGUTMxLTJKd0dJZTQ5UkJRdmdmYXo4OE5DdFhTcmI5S2FmVk9RVkk1VnQtbnpKb0hTVllrRGFjZk1fNGNMUG0tT3RGQ2pQVVjSAd4BQVVfeXFMTzczYUpFT2hpQ0lHM3BMTWNPWTBaR2FzTU1ubVhmVTU0MEk0VzJlTGlPQUpkVjJfVU5BZG45QlhSdERkUkJmZW9pUExWQzZpMDJCcjM0RVVEUUR5VE9RYnQ3WUpnQXRsS3haMHNQNzYwNm5JLTdXT3ZwSml3YVJVOU9LZHhvY2JQaS1wbk5BX2E5VVlnLUxjOUU3YzZMd0txTUpLX0hobTlySE5UckRHYVA1bFBBNHl6S1Vkd01kZzk2NEdudFl3aFRNSjUxSmU2alVtcThWVFp3dGpZOE53?oc=5"
+     "source": "The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOdllOOXc1YnpuTnUzYmtUSFc3OHpIdFJQN1hzdFkxRDM5ZHlhZnhmS2VOWUctaFB0bWZiRmNYaHJSSDM1NEt0dVhIRGU0UFYtUGs1d2poeXhmUXNiZzU0OHFzSG8yN2hJUnMyTmNUY1dmT3c0OFBmR1ZRQ1Zsa05lNzRqbjJqajd3blZJNEpBRWxnVVRhOWoyMlc3bWlCN09tWGJjOVJ6UEZPSWQ4dXlOU3VINnhWNzU3VFJNN0ttWmxWakRINGlWTjBJMUZFdDVmUmlfMlp1d080UndsSThmbmVMLUtwdE5COGVweVNxZDZoTFMzdk5yQWl4bnBVOVdwNGpMMFJR0gGLAkFVX3lxTFBsNDNKcnFoT1JRck1SOC12VHI4WkNhNWNwRW9nV0dUTkJjQkxzTkxmVlpYR0laWkRxM1gtb1NJeVQ1aXRrZUJvTC1PVTNFMXUzc0NNd0t6OFFJUEdnRUU5SUltY3ZzZXowdUhiVGMtTW9QUS1wSS05aml3akRUM0dHaVBIR0pBeTJ6Ym41NHZIb284QnNsS29TVTI1TzhVWmRlUHhTRjRoeWpRWVFKdGhoWkVvdkRDRlQ0a0NfdjdtWXhCR0p3MU9MbWhIM2REWEVqZklZNlhnRElSc1RITE9aQ3c0Q2FXS0FKYjFiVVZxV2tYSzFJUXJBSDFlLWJhMUYtX0R5MW5zSVlldw?oc=5"
     },
     {
      "source": "Fortune India",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNU0M2TmpCNTFYSFZfbER2Zk11RUpaMGlUSGk4QzM5UUVyek02U1lHRzdwOG1CTzBpZUtzSFlVSTk5OHVyYUdNZTNBRlpaYlBuRjh0T3d4S1EtN2NiZndrMUxZTlF0ZHVGT1JGckNlRFFaZ2FXV1BDX2lWM3BmX1lUQzNTZEl5bE5XeWlqQzFqdk5aRHB6LW14Y01GMTNuRjBpeXJzaFJBWkl1NnRl0gG6AUFVX3lxTE9TaE0yVUdJTXZMbFVJb0Rsc19sckkybDFpWVZQMmVBc19GRC1jT2dfUDVJVEpWNDM2U2VLVUZnUEJyWmRLMWN0MlNSYnJBU01icU03eHhpN29kN0lTNUwyX29CSkxSVTFEOV9OS3RKNUh2d2cwQWhOUjMzdFdnbjJtLUM4dTJXczJlY1ZhZUJZakU3NFB4b3ltSWtWcUxtZm85MXJoa2ZxMlJ0OTlBOTFVNTNHUFlyRUpoUQ?oc=5"
-    },
-    {
-     "source": "Livemint",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxONVpObDE1T05SV2h3ODBnVjZYZ3dvOFBjd3lfWUtsYVdQNlhqcXFaaG5SRTVSOFBXOUZ4MEhxb3VvRTZUMThGQmNOT3RRSmh6RHV1LThZTlFnb0dMajB4YnVtOXBIRGM1MjRVbFNZd3FrdDNOVjBkckJWTzAxY25rLTlPQWhodzdZbm53c0VJWEwzRUNncl95REsxdTVubVN1YktwajVWdmN6RkFSaVZwM1NVN0lzRk5GRUVSMW5tUUNNUVMyTWRFSUFQZDJyUTYxdm9qNUwzLVNZd1hlQktmc2VhNk5vU096R01DTTBNSGpPbjU0S3lxbXNiOEzSAYICQVVfeXFMTUtXMkU0ZXluS2F6SlBjZUdPN2llenIwRGFmaU8xM2FsdDdfV2Z6YVByTkVuOUpOV0MwODNGaVd4ckxMbVpMNGozUzFZd24zdWtpU3NIampCcXhzZzRPTEpCQ01qdG9iUTRubHEyY3RZZVdZVmctbHhENnI0V2tYVnoweUpuc2xKalc4a1F0QXZ6SlpaM3F0WjR5TVBVbEU5bG1XbDFockpMS3VjbDEzYV9RWmNqb191WFkyVm5fbHJXcXNmTDFHRElhSzN1NDc5a2Z6dVZNNlhqdGJEeS0zVmF6UXhaajlmYlFYcU9BWDhsVmNmQ0R2bHd3a0swTnZsV2Vn?oc=5"
-    },
-    {
-     "source": "BW Businessworld",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR3VZelBZalg3STdnamRva3RxTjRBVmFhVlp1Mzd6VWFBOVVDQTlMWnpGNEE4NTYzZW1URkVJVXV3NjMwUWVhZU5hbDBUMTlLTkZ0aXBOaWhuYU5ZOFFVZGxFQTkxQzZITm5NbjA0V3lDak9OWnZYdUpNbnI5NnJaXy02YWxlOVRPOWFoekV5a1hmWmNUOW1zUi16Sm14cXFSb3VaY1RNS0pfdw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeUhPLW9SR1NjbXJUaUthOXR1QzlrRVhGVFdqWnAxZVRqdjM5NDBYaGRrTTFBZVJuY2YxWW1CVkV5UldOSTYtUFhBOTViX0JUbklVSldVN2VHbV9oY3BKNklXemhMc0R2QVJmdTdBR3VZRk56UkNLYV9uSkx1ZGVpRDVxR0xKVzNzN3g1TnBvaHIxWTlaSTlqUVJtSFplRVZubFZ6WEN6eW04cVdESGJaX3M0M3lRcE5wSl9tQklxRW9HcUdScUJZckpDTVpxLVhMam1KS0lmTEU5UDdUQjJIMnRGQdIB8AFBVV95cUxQYlFBbUJaOXVYcmFNVTZLTUljMjM4dDJveDFQWkNNQlkteW9PZGRLUmZ5QkhxQmpNWHZVQjY2VjBrdDRuQ3B4Y0xVb08wZUVzYjNZUlM0Q3U0c2NlRF8wRmVSVW5XRzZqdXc5LW93RUR5Ql9UZ2tRZVpLMGlmSml5eGh0UC16TGFKQUlCTW5oTVQ0Z3NUc193ODJraEp3bjg4TEw0bW43WFFTbHEyN1hPQXBOZ2Z2SHhscllrWWxrb1c4ZERnTlo1OFpBLVozMnp2MTNwRk5hNy1UTEhmdWZ5dURNamVkbGhTUHFpOFVPRFg?oc=5"
     }
    ]
   },
   {
-   "id": "eee4583304d2",
-   "company": "group",
-   "what": "Adani Enterprises drew ₹1,786.9 crore in bids for its fourth public NCD issue against a base target of ₹1,000 crore. Additionally, recap reports cited a $275 million agreement to resolve a US sanctions investigation.",
-   "why": "Healthy domestic debt demand illustrates strong onshore liquidity, even while resolving international regulatory and legal scrutiny.",
+   "id": "30b224aaa2a8",
+   "company": "aesl",
+   "what": "Adani Energy Solutions subsidiary Powerpulse Trading Solutions signed a 25-year power purchase agreement with West Bengal State Electricity Distribution Company to supply 2,500 MW of round-the-clock renewable power.",
+   "why": "This massive long-term supply agreement reinforces the group's leadership in firm, round-the-clock green energy utility contracts, providing multi-decade revenue visibility.",
    "brief": {
-    "happened": "Adani Enterprises Limited's fourth public non-convertible debenture issuance received ₹1,786.9 crore in subscriptions by day three, reaching nearly 1.8 times the ₹1,000 crore base size. Separately, weekly trading recaps noted the company agreed to pay $275 million to resolve a United States sanctions investigation.",
-    "background": "The NCD issuance represents the group's ongoing domestic retail and institutional bond market capital-raising efforts.",
-    "next": "Allotment and listing of the fourth public NCD tranche on domestic stock exchanges.",
+    "happened": "Powerpulse Trading Solutions Limited, a wholly owned subsidiary of Adani Energy Solutions Limited, entered into a 25-year Power Purchase Agreement with the West Bengal State Electricity Distribution Company Limited. Under the terms of the agreement, the Adani Energy Solutions unit will supply 2,500 MW of renewable energy round-the-clock power to the state utility. The commercial agreement also includes an optional greenshoe provision that allows for an additional supply of 750 MW beyond the base contracted capacity starting from the scheduled commencement date of supply.",
+    "background": "Power distribution companies are increasingly seeking round-the-clock renewable energy solutions rather than intermittent solar or wind to balance grid loads under long-term utility-scale procurement mandates.",
+    "next": "Commissioning schedules and delivery timelines for the power supply are to commence under the 25-year agreement.",
     "numbers": [
-     "₹1,786.9 crore bids received",
-     "₹1,000 crore base issue size",
-     "1.8 times oversubscription",
-     "$275 million sanctions settlement reported"
+     "2,500 MW contracted base capacity of RE-RTC power",
+     "750 MW greenshoe option capacity",
+     "25 years duration of the power purchase agreement"
     ],
     "views": [
-     "TradingView AI summary reports NCD book reached 1.8 times target by day three",
-     "TradingView reports company agreed to a $275 million settlement over US sanctions"
+     "Powerline Magazine reports Powerpulse Trading Solutions entered into the agreement with WBSEDCL for 2,500 MW"
     ]
    },
-   "evidence": "other",
-   "watch": "Final settlement confirmation terms and allotment disclosure on stock exchanges.",
+   "evidence": "independent",
+   "watch": "Execution milestones and potential exercise of the 750 MW greenshoe option.",
    "terms": [
-    "NCD"
+    "PPA",
+    "RE-RTC",
+    "greenshoe option"
    ],
-   "title": "Weekly Recap: Adani agrees to $275 million sanctions payment and NCD bids top target",
-   "url": "https://www.tradingview.com/news/tradingview:d601d6fe7867b:0-weekly-recap-adani-agrees-to-275-million-sanctions-payment-and-ncd-bids-top-target/",
-   "source": "TradingView",
+   "title": "AESL subsidiary to supply 2,500 MW RE-RTC power to WBSEDCL",
+   "url": "https://powerline.net.in/news/aesl-subsidiary-to-supply-2500-mw-re-rtc-power-to-wbsedcl-12932148",
+   "source": "Powerline Magazine",
+   "coverage": 2,
+   "also": [
+    {
+     "source": "APAC Media",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbldEMEplNi1SM0g5cFB0MEdYQ3pnWGQxZjRJalNLZl90T3YwejFpYzBOSDh3THg0eVpTYzdYSXZPbkZLWl8yMnRBbHNhc0hENTd5M1FBUFQxWjhBd2taS0NDNU1VUGJJNE1UQUx0bmVWclFZekRJSFFfT0VIaFdFNzAweURoMmJLRjB3clZyWk5Nd3duUDdLSGFtRkhiUTYzbWVz?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "4a02d6e6697d",
+   "company": "apsez",
+   "what": "Adani Ports and Special Economic Zone is weighing expansion into Panama by evaluating the development of Samba Bonita Port near the Panama Canal.",
+   "why": "Expanding into strategic global maritime chokepoints aligns with APSEZ's ambition to transition into a diversified global transport and logistics utility.",
+   "brief": {
+    "happened": "Adani Ports and Special Economic Zone plans to develop the Samba Bonita Port in Panama, advancing its international transport utility footprint. The port facility is situated in close proximity to the Panama Canal and currently handles industrial cargo and coastal traffic rather than container transshipment. Coral Minera, a company within Grupo Lakas, currently operates the established port. The evaluation comes on the heels of the group expanding its international liquid-storage and infrastructure operations.",
+    "background": "APSEZ's evaluation of Samba Bonita follows its recent €2.56 billion acquisition of European liquid-storage terminal operator Evos as part of its overseas expansion strategy.",
+    "next": "Commercial feasibility discussions and formal investment decisions regarding Grupo Lakas's port facility.",
+    "numbers": [
+     "€2.56 billion prior acquisition of liquid-storage firm Evos"
+    ],
+    "views": [
+     "The Economic Times reports APSEZ is considering plans to develop Panama's Samba Bonita Port"
+    ]
+   },
+   "evidence": "independent",
+   "watch": "Definitive concession or development agreements concerning Samba Bonita Port.",
+   "terms": [
+    "transshipment"
+   ],
+   "title": "Adani Weighs Panama port expansion plans: Samba Bonita’s proximity to Panama Canal draws APSEZ",
+   "url": "https://m.economictimes.com/industry/transportation/shipping-/-transport/adani-weighs-panama-port-expansion-plans-samba-bonitas-proximity-to-panama-canal-draws-apsez/articleshow/136932460.cms",
+   "source": "The Economic Times",
    "coverage": 1,
    "also": []
   },
   {
-   "id": "6726aa0bdf4b",
-   "company": "group",
-   "what": "The Adani Group is proposing large-scale healthcare and hospitality investments in Gujarat ahead of the Vibrant Gujarat Summit 2027. The state pipeline also features manufacturing investments from Nestlé India and space tech ventures.",
-   "why": "Demonstrates the conglomerate's diversification strategy into consumer-facing social infrastructure and service verticals within its home state.",
+   "id": "8a8fcc7ea151",
+   "company": "ael",
+   "what": "Adani Enterprises clarified to stock exchanges that it is not pursuing any material engagement with IndiGo co-founder Rakesh Gangwal to set up a domestic airline.",
+   "why": "Clarifies speculative reporting regarding the group's potential vertical integration from airport operations into commercial aviation services.",
    "brief": {
-    "happened": "Reports on 20 December 2026 revealed that the Adani Group is planning significant healthcare and hospitality projects in Gujarat. The projects form part of the corporate investment pipeline being assembled ahead of the Vibrant Gujarat Summit scheduled for January 2027.",
-    "background": "The state's upcoming investment summit pipeline includes diversified proposals spanning FMCG manufacturing, aerospace technology, and social infrastructure.",
-    "next": "Formal memoranda of understanding expected to be signed during the January 2027 summit.",
+    "happened": "Adani Enterprises informed the Bombay Stock Exchange that it is currently not pursuing any material engagement aimed at establishing a new airline in India in partnership with IndiGo co-founder Rakesh Gangwal. The clarification follows media speculation regarding potential airline ventures by the group, which currently manages eight major domestic airports under the public-private partnership model across India.",
+    "background": "The Adani Group is a major domestic airport infrastructure operator via public-private partnerships, handling airports across prime metropolitan and regional hubs.",
+    "next": "Market monitoring of corporate disclosures concerning aviation ecosystem strategies.",
     "numbers": [
-     "January 2027 summit date"
+     "8 airports operated by the Adani Group under PPP models"
     ],
     "views": [
-     "TradingView reports Adani is proposing large healthcare and hospitality projects alongside other major corporate pledges"
+     "Company says to BSE that it is currently not pursuing any material engagement for setting up an airline with Rakesh Gangwal",
+     "BW Businessworld reports the group notified the stock exchange regarding the reported partnership"
     ]
    },
-   "evidence": "other",
-   "watch": "Projected capital expenditure and specific site announcements during summit preparations.",
+   "evidence": "independent",
+   "watch": "Official regulatory submissions regarding airport retail, cargo, or transport services.",
    "terms": [
-    "MoU"
+    "PPP model"
    ],
-   "title": "From KitKat to rockets: Nestlé, Adani among firms lining up investments ahead of Vibrant Gujarat Summit 2027",
-   "url": "https://www.tradingview.com/news/moodys:a9bae83957758:0-from-kitkat-to-rockets-nestl-adani-among-firms-lining-up-investments-ahead-of-vibrant-gujarat-summit-2027/",
-   "source": "TradingView",
-   "coverage": 1,
-   "also": []
+   "title": "Adani Enterprises Clarifies Position On Reported Gangwal Airline Partnership",
+   "url": "https://www.thehindu.com/business/Industry/adani-group-denies-plans-for-new-airline-with-indigo-co-founder-rakesh-gangwal/article71841332.ece",
+   "source": "BW Businessworld",
+   "coverage": 34,
+   "also": [
+    {
+     "source": "The Hindu",
+     "url": "https://www.thehindu.com/business/Industry/adani-group-denies-plans-for-new-airline-with-indigo-co-founder-rakesh-gangwal/article71841332.ece"
+    },
+    {
+     "source": "Telegraph India",
+     "url": "https://www.telegraphindia.com/business/kolkata-born-rakesh-gangwal-key-to-indigos-flight-may-help-adani-rival-it/cid/2195430"
+    },
+    {
+     "source": "ET Infra",
+     "url": "https://infra.economictimes.indiatimes.com/news/aviation/adani-enterprises-plays-down-reports-of-airline-venture-with-indigo-co-founder-rakesh-gangwal/136919789"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR0RjcDhfcGZHUTZXTlM1R0pKNDlacHlNemN5Y3AwOV9qUTlGYXh4V05pSmowT0djQXlCWEsxMGhHeGU2dFVKMGxHZWJWbTdUN1dlNGhDcGN2dWZCUU5Nb0ZWempBRXpzM2trTlB6WDMxTTdMZ21PRGg1RjFhMTlGeFVpXzAtdkNiREZUTl9xUEJoUFJ0TTE1aUNzTGlFOEFUa1czaGRES3JXZjRVNDBuX0k3VHQ1V1puX2dEdA?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "7d80b9a7b8d7",
+   "company": "airports",
+   "what": "The Ministry of Civil Aviation has not examined a request regarding contractual limits restricting airport operators from owning airlines across multiple Indian airports.",
+   "why": "Cross-ownership rules are critical for airport concessionaires evaluating upstream aviation plays or broader airline transport investments.",
+   "brief": {
+    "happened": "The Ministry has not reviewed a request seeking a waiver on contractual restrictions that prevent airport operators from holding equity or ownership stakes in commercial airlines. These restrictions apply across airports including Delhi, Mumbai, Nagpur, Jewar, Mopa, Bhogapuram, and Navi Mumbai under their respective concession agreements. While government civil aviation policy in principle allows airport operators to run airlines, underlying concession contracts impose specific constraints.",
+    "background": "A formal waiver request reached the Airports Authority of India, but the central ministry has not yet examined the matter.",
+    "next": "Any formal review or policy clarification by the Ministry of Civil Aviation on concession ownership limits.",
+    "numbers": [
+     "7 major airports cited with contractual ownership restrictions (Delhi, Mumbai, Nagpur, Jewar, Mopa, Bhogapuram, Navi Mumbai)"
+    ],
+    "views": [
+     "The Economic Times reports the Ministry has not examined the request reached through the Airports Authority of India"
+    ]
+   },
+   "evidence": "independent",
+   "watch": "Ministry of Civil Aviation reviews on concession agreement airline ownership waivers.",
+   "terms": [
+    "concession agreement"
+   ],
+   "title": "Adani's airline ambitions in focus as Centre yet to examine airport ownership waiver plea",
+   "url": "https://m.economictimes.com/industry/transportation/airlines-/-aviation/adanis-airline-ambitions-in-focus-as-centre-yet-to-examine-airport-ownership-waiver-plea/articleshow/136924373.cms",
+   "source": "The Economic Times",
+   "coverage": 2,
+   "also": [
+    {
+     "source": "The Financial Express",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ1U4cS1obWhRemxRVzJkQklxWEtDYU02OHZxelRoSHduNGdpUGc5emNxXzUtRk1xd0prc1ZzMThBOW1UZzV6UmFyQlY3eW5TNjk4Uy1XR0RZVlRYdmRlNm5BR1BnUUVtazJSWVZTR1lMVkZZaEh1UFNfMTNPal9XZ3RaZFRsNG9Xc3dlRnhGMzVNU3U0dXNDWjFxaEl1bFlzM085d0FlVFZ6NEcyV3Nia3VwLWJuQdIBvAFBVV95cUxPZTR5VEtfRWxBOFhQV3FfSU5fQThKaWJmeDB2SFdRWUdVMmUtNjBpa1JwaFl1UWNhSE5NUF95UzFNSUtwYVNXTlozV1NIeWJxOTY5Z1Z4Q1ZvbHVxRGpCMWJydExmWnZVajBQTVA5cUN1Szkydm5fYUxJb1FkNDdxRzJYdXBWRHlWNU5ZczRGcmhacXRlMXRfVkt6R01ENnpBeVM0WjBvcmpvNDdIZUpHLVJQWkhYMDI3X1lveA?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "e102bf60661b",
+   "company": "cement",
+   "what": "Ambuja Cements and Adani Cement Industries awarded domestic service contracts worth a combined ₹565.07 crore to infrastructure firm LCC Projects for facilities in Maharashtra.",
+   "why": "Reflects ongoing capital expenditure, plant upgrades, and facility expansion within the group's cement manufacturing footprint.",
+   "brief": {
+    "happened": "Infrastructure and engineering firm LCC Projects disclosed receiving two domestic service orders totaling ₹565.07 crore from Adani Cement Industries and Ambuja Cements. The work encompasses civil construction, structural fabrication, equipment installation, electrical and instrumentation tasks, and commissioning at cement facilities located in Maharashtra. Disclosed via regulatory filings on 19 December, the contract split allocates ₹303.32 crore for Adani Cement and ₹261.75 crore for Ambuja Cements, with an execution timeframe of 14 months.",
+    "background": "Adani Cement has been driving operational improvements and equipment commissioning across its newly expanded manufacturing footprint in Western India.",
+    "next": "Execution and project commissioning over the 14-month schedule in Maharashtra.",
+    "numbers": [
+     "₹565.07 crore total combined contract value",
+     "₹303.32 crore value of Adani Cement Industries contract",
+     "₹261.75 crore value of Ambuja Cements contract",
+     "14 months execution timeline for both projects"
+    ],
+    "views": [
+     "LCC Projects disclosed the order wins via a regulatory filing dated 19 December",
+     "The Financial Express reports the orders sparked an intraday rally of up to 9% in LCC Projects shares on 21 December"
+    ]
+   },
+   "evidence": "independent",
+   "watch": "Project milestone completions across the Maharashtra cement facilities.",
+   "terms": [
+    "commissioning",
+    "capex"
+   ],
+   "title": "Ambuja Cements Share Price Announcement",
+   "url": "https://lapaasvoice.com/adani-cement-ambuja-cements-award-%E2%82%B9565-crore-projects-to-lcc-projects/",
+   "source": "The Financial Express",
+   "coverage": 8,
+   "also": [
+    {
+     "source": "The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPeEt3MkdEUFlGUWxHSzg2ZkRNNmFjVFJuVmdBV2VZZG1fX0h0dlFIVWRhendnSFBiTGtjTlBhclphSGhOUWN4T3BFSHR6NXBNbkZaM3lLTWNIdkdHSmIzZFNOekUwZkppdGFUU21sTFpNNlBzRHladURveGdHSzAxLVRiTmN1bXN4U0RlUkYwcGxfX0V4WWJhRy1BZnVtZHM5VzEwc3h4X0RVQzdxakpYcEwyT0VjTHpzZWplNGlPQmdOTll6N08zMVIxN25DVjk5aHNiZE52M0hueU1Qc256Tm1JcGNtdHhQMHpOQ2F6OTY0dGs3cGhBM2VKMHMtSFFieUHSAYcCQVVfeXFMTnd3bTBfZ3ZQNTlteUpDeGdPVU9vU3dVLUk1c2ItUEhSUktiTnQ2UVN6OFFJUHF0WV9OYTJPQTEtQkxVVEN3bnVoWUtSZ1c5ZWZlYWZ6aE5zMFVyNEk2N0pIX3RpZGp1VzNnLVZSYWxKYVRHdGM4dXRabEFHR3Y2bUgzS2RxN1BVUVBlVW5JVEF6VzI3Uks0UDBuWDNOUFozWmxhbVYzTExYZ2gwY04yeFptcjBhNWR5aVRKZDJQVlhEbzQ2bU94YklBcmFnXzl0QW4tWnlNY2NzQ3Q3NWQ1eFVqTUkxeGNTd0ZvOHF4VmNJclJOSEVCUkQ5M1ZRcFA1WGdPZ29PQzA?oc=5"
+    },
+    {
+     "source": "BigMint",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV3Z6bk55VnJKT1J3ODFwY3JGQ183QkpUWExzWlRxUl9WT2FsOFIwWGVxYllqZ3cwXzRPQU9ZZkxXNkNqTWhwUDExZlRqV0tvM3VJaHg3SUgtOTRxMC10WHhrYUZGYWlwWDFBQkN5em1IVEVXZERILUFlY3lVdWZJVzN1TGVhYTRza1VhUlFNblZ2dkVXUThrSkl5a0hpaVoxWHRyc3Z0NHE4dzJqa1d3WDhmWmdYWm1WMXRLdjhhMlNGdmJC?oc=5"
+    },
+    {
+     "source": "lapaasvoice.com",
+     "url": "https://lapaasvoice.com/adani-cement-ambuja-cements-award-%E2%82%B9565-crore-projects-to-lcc-projects/"
+    },
+    {
+     "source": "Dealroom",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdXhVMC1sYld6N0tPYlpISDNkWV9HWFhWMm80dlJGdXVRaE1SYnpnc1BGX2FTRk9odFBteDktdVFkRFdGUlFyOVgxc0pQcVdHSDladWhZYlhVc25ySkQtaG1HNm5xX0JXb2tBYlc2akx4UWF0ZFg1OEVlY0JYdW5xclFvMzN1Nk5fTUNxT2ZQOE5BbElR?oc=5"
+    }
+   ]
   }
  ],
  "concept": {
-  "term": "IBC Distressed Asset Acquisition",
-  "explain": "Under India's Insolvency and Bankruptcy Code (IBC), a resolution applicant bids for a distressed corporate debtor to take full control free of previous liabilities. Adani Ports used this mechanism to acquire Tuticorin Coal Terminal for ₹85 crore against claims of ₹373 crore. This allows an infrastructure conglomerate to buy strategic port assets at deep discounts compared to greenfield replacement costs."
+  "term": "RE-RTC (Renewable Energy Round-The-Clock)",
+  "explain": "Renewable Energy Round-The-Clock refers to contractual structures that deliver green power continuously without the intermittency typically associated with standalone wind or solar generation. Power producers accomplish this by blending complementary clean generation sources, energy storage, or flexible backup capacity. This concept is illustrated by Adani Energy Solutions subsidiary Powerpulse Trading Solutions signing a 25-year agreement to supply 2,500 MW of reliable, uninterrupted green power to West Bengal's state utility."
  },
  "question": {
-  "q": "Why is APSEZ's acquisition of the stalled Tuticorin Coal Terminal for ₹85 crore strategic despite its small size?",
-  "a": "It resolves ₹373 crore of historic claims for an outlay of just ₹85 crore, securing 100% control of strategic coastal berths at VO Chidambaranar Port. Buying stalled infrastructure under the IBC bypasses years of land and environmental permitting while expanding coastal dominance at below replacement cost."
+  "q": "Why would Adani Energy Solutions include a 750 MW greenshoe option in its power purchase agreement with West Bengal?",
+  "a": "A greenshoe option gives the buyer or seller the flexibility to expand the contracted capacity under predefined commercial terms without undergoing a fresh tender. For West Bengal, it secures additional round-the-clock green power if state industrial demand surges, while offering Adani Energy Solutions predictable, pre-negotiated volume expansion over a 25-year horizon."
  },
- "script": "Good morning, Aashish. Here is your Adani briefing for Monday, 21 December. We start on the coast, where Adani Ports and Special Economic Zone, A-P-SEZ, has scored another distressed asset win. The National Company Law Tribunal Mumbai bench approved its eighty-five crore rupee resolution plan for the Tuticorin Coal Terminal at VO Chidambaranar Port in Tamil Nadu. Creditors had submitted claims of three hundred and seventy-three crore rupees, but A-P-SEZ will take full ownership through an equity infusion of just one crore rupees alongside the resolution debt settlement. The terminal has sat idle since 2018, and while port authority consent is still pending, it shows how the group leverages insolvency courts to expand its port footprint at a fraction of replacement costs. Turning to power and renewables, the portfolio saw massive capital moves. In Kolkata, Karan Adani announced a commitment of over fifty thousand crore rupees in renewable infrastructure. This capital directly backs a two-point-five gigawatt round-the-clock power purchase agreement signed with West Bengal State Electricity Distribution Company Limited. The state wants to lift green energy from ten percent to thirty percent over the next two years, and Adani will build dedicated generation in barren regions across the country to supply it. Meanwhile, in Odisha, Adani Power reached a milestone for its proposed twenty-four hundred megawatt ultra-supercritical thermal plant at Khuntuni in Cuttack district. The state pollution board concluded a public hearing attended by over three thousand people. The proposed facility entails an estimated thirty thousand crore rupee investment, promising up to twelve thousand construction jobs. On the internal trading front, Adani Green Energy signed twenty-five-year power purchase agreements through step-down subsidiaries to supply four hundred and ten megawatts of solar and wind capacity to Powerpulse Trading Solutions, an arm of Adani Energy Solutions. The fixed tariffs are set at two rupees seventy paise per unit for solar and three rupees eighty paise for wind. It is not all smooth sailing, however. In Maharashtra, Chief Minister Devendra Fadnavis announced that the state will investigate Adani Green Energy over its Tarali Pumped Storage Project application in Satara. The Chief Minister stated the company was one hundred percent at fault for underpaying forest department charges, paying one percent of the detailed project report preparation cost instead of four percent of the project cost. In corporate updates, InterGlobe Aviation, the parent of IndiGo, clarified that it is not aware of any talks between the Adani Group and airline co-founder Rakesh Gangwal regarding an airline venture. Elsewhere, Adani Enterprises saw its public non-convertible debenture issue oversubscribed by one-point-eight times, pulling in seventeen hundred and eighty-six crore rupees, while market recaps highlighted a two hundred and seventy-five million dollar US sanctions resolution. Today's concept is the IBC Distressed Asset Acquisition. When an infra player buys via bankruptcy courts, it cleans up prior liabilities and avoids greenfield construction delays. A senior might ask you: Why pursue a small asset like Tuticorin Coal Terminal? The answer is that an eighty-five crore resolution against three hundred and seventy-three crore claims gives APSEZ full control of strategic berths without the risk and cost of building from scratch. Have a great day ahead.",
+ "script": "Good morning, Aashish. Here is your Adani briefing for Tuesday, 22 December. We start with the flagship, A-E-L, Adani Enterprises. The stock faced downward pressure on Monday, sliding between 5% and 9% following massive block deals on the National Stock Exchange. As many as 4.94 crore shares, representing roughly 3.5% of the company's equity, changed hands at an average price of ₹2,250 apiece, valuing the block trade at ₹10,682 crore. U-S based investment firm GQG Partners emerged as the primary seller, offloading over ₹6,700 crore worth of equity alongside its affiliate Goldman Sachs GQG Partners International Opportunities Fund. This follows similar heavy block transactions across group companies earlier this month, including large trades in Adani Power. Meanwhile, on the strategic front, Adani Enterprises moved to quell market speculation concerning the aviation sector. In a regulatory clarification submitted to the Bombay Stock Exchange, the group stated that it is currently not pursuing any material engagement to launch a new domestic airline in partnership with IndiGo co-founder Rakesh Gangwal. The group currently operates eight major airports under public-private partnerships. On that note, regulatory constraints remain active in aviation infrastructure. Reports indicate that the Ministry of Civil Aviation has not reviewed a request to waive contractual limits that prevent airport operators from owning airlines, a restriction governing major concession contracts across Mumbai, Delhi, and Navi Mumbai. Shifting to utilities, Adani Energy Solutions Limited, or A-E-S-L, secured a major power supply deal. Its wholly owned subsidiary, Powerpulse Trading Solutions, entered into a 25-year power purchase agreement with the West Bengal State Electricity Distribution Company. Under this long-term agreement, the company will deliver 2,500 megawatts of renewable energy round-the-clock power, backed by an additional greenshoe option of 750 megawatts. In maritime logistics, A-P-S-E-Z, Adani Ports and Special Economic Zone, is weighing expansion into Central America. The company is evaluating plans to develop the Samba Bonita Port in Panama, located near the Panama Canal. The facility currently handles industrial and coastal cargo and is operated by Coral Minera within Grupo Lakas. This follows APSEZ's recent €2.56 billion acquisition of European liquid storage operator Evos. Finally, in the cement vertical, Ambuja Cements and Adani Cement Industries awarded engineering and construction service orders totaling ₹565.07 crore to LCC Projects. The contracts cover structural fabrication, electrical installation, and commissioning across Maharashtra facilities over a 14-month execution timeframe. That brings us to our concept of the day: R-E R-T-C, or Renewable Energy Round-The-Clock. Unlike traditional solar or wind contracts that supply electricity only when the sun shines or the wind blows, R-E R-T-C structures bundle renewable generation with storage or complementary assets to guarantee steady, continuous base-load power. As you step into meetings today, here is a question to consider: Why would Adani Energy Solutions structure a 750-megawatt greenshoe option into its 25-year power pact with West Bengal? Have a productive day ahead.",
  "_model": "gemini-3.8-flash",
- "date": "2026-12-21",
- "generated": "2026-12-21T07:45:46.708783+05:30",
+ "date": "2026-12-22",
+ "generated": "2026-12-22T07:38:14.760105+05:30",
  "counts": {
-  "fresh": 28,
-  "archive": 832
+  "fresh": 57,
+  "archive": 875
  }
 }

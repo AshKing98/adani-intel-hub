@@ -1,7 +1,7 @@
 {
  "pages": {
   "leadership": {
-   "hash": "15171ee92b1176944117bae8f84308627bb7c841",
+   "hash": "131fa610011a1d6a34606231c69ac167079af83f",
    "lines": [
     "Our Leadership",
     "We are a team of over 48,000 people across the globe, working for a common purpose. We are led by one of India&#39;s most visionary chairmen, supported by a talented and experienced management team.",
@@ -26,8 +26,6 @@
     "CEO, Adani Shipping, Adani Harbour Services Ltd",
     "Dr. Malay Mahadevia",
     "Director, AAHL & Healthcare",
-    "Srushti Adani",
-    "Director, Adani Digital Labs",
     "Executive Members",
     "Aman Kumar Singh",
     "President & Head - Strategy and Chairman’s Office, Adani Group",
@@ -52,7 +50,7 @@
     "Vneet S Jaain",
     "Managing Director, AGEL and CEO Adani New Industries Limited"
    ],
-   "checked": "2026-12-21T07:47:01.029431+05:30"
+   "checked": "2026-12-22T07:40:20.587020+05:30"
   },
   "investors": {
    "hash": "13ae5eb5350d5a0efd71b3aec3fe3604e10379fb",
@@ -69,10 +67,20 @@
     "NDTV Ltd",
     "Orient Cement Ltd"
    ],
-   "checked": "2026-12-21T07:47:02.323015+05:30"
+   "checked": "2026-12-22T07:40:21.618043+05:30"
   }
  },
  "events": [
+  {
+   "page": "leadership",
+   "url": "https://www.adani.com/about-us/leadership",
+   "date": "2026-12-22",
+   "added": [],
+   "removed": [
+    "Director, Adani Digital Labs",
+    "Srushti Adani"
+   ]
+  },
   {
    "page": "leadership",
    "url": "https://www.adani.com/about-us/leadership",

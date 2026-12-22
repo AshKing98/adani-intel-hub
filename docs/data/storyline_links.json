@@ -77,17 +77,26 @@
    "url": "https://www.business-standard.com/industry/news/inside-the-khavda-power-grid-scare-when-17-lines-tripped-in-16-seconds-126112900853_1.html"
   }
  ],
- "hindenburg-sebi": [],
+ "hindenburg-sebi": [
+  {
+   "id": "e102bf60661b",
+   "title": "Ambuja Cements Share Price Announcement",
+   "source": "The Financial Express",
+   "tier": "independent",
+   "date": "2026-12-21T08:01:00+05:30",
+   "url": "https://lapaasvoice.com/adani-cement-ambuja-cements-award-%E2%82%B9565-crore-projects-to-lcc-projects/"
+  }
+ ],
  "us-cases": [],
  "kenya": [],
  "west-bengal": [
   {
-   "id": "67735e0fd857",
-   "title": "West Bengal signs pact with Adani for 2,500 MW green power; group announces ₹50,000 cr investment",
-   "source": "ET Infra",
+   "id": "30b224aaa2a8",
+   "title": "AESL subsidiary to supply 2,500 MW RE-RTC power to WBSEDCL",
+   "source": "Powerline Magazine",
    "tier": "independent",
-   "date": "2026-12-19T21:15:00+05:30",
-   "url": "https://www.oneindia.com/india/west-bengal-wbsedcl-adani-renewable-energy-ppa-2-5gw-012-8293297.html"
+   "date": "2026-12-21T11:49:55+05:30",
+   "url": "https://powerline.net.in/news/aesl-subsidiary-to-supply-2500-mw-re-rtc-power-to-wbsedcl-12932148"
   },
   {
    "id": "e7782c8a386b",
@@ -122,6 +131,14 @@
    "url": "https://www.business-standard.com/india-news/west-bengal-discom-signs-pact-with-adani-group-firm-to-buy-renewable-energy-126121800438_1.html"
   },
   {
+   "id": "3ac9eb663257",
+   "title": "Adani Group to invest over ₹50,000 crore in 2.5 GW renewable power deal with West Bengal",
+   "source": "The Hindu BusinessLine",
+   "tier": "independent",
+   "date": "2026-12-18T02:49:00+05:30",
+   "url": "https://www.thehindubusinessline.com/companies/adani-group-to-invest-over-50000-crore-in-25-gw-renewable-power-deal-with-west-bengal/article71830868.ece"
+  },
+  {
    "id": "11ca70ff1dd3",
    "title": "GIFT Nifty down 190 pts; SAIL, Adani Green, AU Bank MTAR Tech, Milky Mist among top stocks in focus",
    "source": "Business Today",
@@ -136,14 +153,6 @@
    "tier": "independent",
    "date": "2026-11-26T00:08:41+05:30",
    "url": "https://m.economictimes.com/news/economy/infrastructure/from-ropeways-to-ring-roads-karan-adani-reveals-the-groups-next-big-bets-at-et-bengal-ascends/articleshow/136171190.cms"
-  },
-  {
-   "id": "2d857b35466a",
-   "title": "Adani Energy Solutions Secures 1,750 MW Renewable Power Contract From WBSEDCL",
-   "source": "BW Businessworld",
-   "tier": "independent",
-   "date": "2026-11-24T14:02:39+05:30",
-   "url": "https://propnewstime.com/latestnewsstories/NDA4OTU\\u003d/adani-energy-solutions-subsidiary-secures-1-750-mw-renewable-power-supply-contract-from-west-bengal-discom"
   }
  ],
  "bangladesh": [
@@ -208,12 +217,52 @@
  ],
  "debt-funding": [
   {
-   "id": "500825955417",
-   "title": "GQG EXITING. INDIA TAKES OVER ADANI.",
-   "source": "BW Businessworld",
+   "id": "8d1851b92949",
+   "title": "India Inc’s global deal spree, Adani shares slide, bank fraud & other top stories",
+   "source": "CNBC TV18",
    "tier": "independent",
-   "date": "2026-12-12T05:29:52+05:30",
-   "url": "https://www.businessworld.in/article/gqg-exiting-india-takes-over-adani-637193"
+   "date": "2026-12-21T22:09:31+05:30",
+   "url": "https://www.cnbctv18.com/videos/business/india-business-news-top-stories-corporate-deals-adani-bank-fraud-20058468.htm"
+  },
+  {
+   "id": "ce6cd262f95e",
+   "title": "Two big foreign funds sell Adani Enterprises shares worth ₹6,703 crore",
+   "source": "Livemint",
+   "tier": "independent",
+   "date": "2026-12-21T20:56:37+05:30",
+   "url": "https://www.livemint.com/companies/news/two-big-foreign-funds-sell-adani-enterprises-shares-worth-6-703-crore-11797863340384.html"
+  },
+  {
+   "id": "d5fefa0768d9",
+   "title": "Adani Enterprises slides after large block deal",
+   "source": "BusinessLine",
+   "tier": "independent",
+   "date": "2026-12-21T14:19:21+05:30",
+   "url": "https://www.thehindubusinessline.com/markets/stock-markets/adani-enterprises-slides-after-large-block-deal/article71840475.ece"
+  },
+  {
+   "id": "533e0e2bc5e9",
+   "title": "Adani Enterprises bond: Earn fixed return of 8.80% annually; check interest income on ₹1 lakh, 2 lakh investments",
+   "source": "Livemint",
+   "tier": "independent",
+   "date": "2026-12-21T11:55:57+05:30",
+   "url": "https://www.livemint.com/market/stock-market-news/adani-enterprises-bond-earn-fixed-return-of-8-80-annually-check-interest-income-on-rs-1-lakh-2-lakh-investments-11797833471200.html"
+  },
+  {
+   "id": "a9ef84dfb9ff",
+   "title": "GQG Partners sells 2.27% stake in Adani Enterprises for ₹6,702 crore",
+   "source": "The Hindu BusinessLine",
+   "tier": "independent",
+   "date": "2026-12-21T07:36:00+05:30",
+   "url": "https://www.thehindubusinessline.com/markets/stock-markets/gqg-partners-sells-227-stake-in-adani-enterprises-for-6702-crore/article71842557.ece"
+  },
+  {
+   "id": "eb36727e8c87",
+   "title": "Adani Enterprises shares fall 6% after equity worth ₹10,682 crore changes hands in block deal",
+   "source": "CNBCTV18",
+   "tier": "independent",
+   "date": "2026-12-21T01:30:00+05:30",
+   "url": "https://www.cnbctv18.com/market/adani-enterprises-share-price-block-deal-over-10000-crore-buyer-seller-size-gqg-shareholding-trimming-stake-20057900.htm"
   },
   {
    "id": "c0e8673a48be",
@@ -230,49 +279,17 @@
    "tier": "independent",
    "date": "2026-12-09T15:38:26+05:30",
    "url": "https://www.businesstoday.in/markets/stocks/story/adani-power-shares-slip-27-from-record-high-bernstein-maintains-outperform-call-572154-2026-12-09"
-  },
-  {
-   "id": "dead3eebd9fa",
-   "title": "ICICI Prudential, SBI Funds said to buy into Adani Power sale",
-   "source": "The Hindu BusinessLine",
-   "tier": "independent",
-   "date": "2026-12-09T10:20:00+05:30",
-   "url": "https://www.thehindubusinessline.com/markets/icici-prudential-sbi-funds-said-to-buy-into-adani-power-sale/article71794451.ece"
-  },
-  {
-   "id": "86458a177f3e",
-   "title": "Investors pile into Adani’s latest retail bond sale on first day",
-   "source": "Moneycontrol",
-   "tier": "independent",
-   "date": "2026-12-09T08:20:00+05:30",
-   "url": "https://www.moneycontrol.com/news/business/bonds-business/investors-pile-into-adani-s-latest-retail-bond-sale-on-first-day-14099878.html"
-  },
-  {
-   "id": "cf5a4d5d6f28",
-   "title": "Adani group stocks trade weak; Energy Solutions, Green Energy fall up to 4%",
-   "source": "Business Standard",
-   "tier": "independent",
-   "date": "2026-12-09T05:21:00+05:30",
-   "url": "https://www.business-standard.com/markets/news/adani-group-stocks-trade-weak-energy-solutions-green-energy-fall-up-to-4-126120900439_1.html"
-  },
-  {
-   "id": "bbb3359d86af",
-   "title": "Adani Energy in early talks for up to $500 million dollar bond issue, sources say",
-   "source": "bfsi.economictimes.indiatimes.com",
-   "tier": "independent",
-   "date": "2026-12-09T03:46:08+05:30",
-   "url": "https://bfsi.economictimes.indiatimes.com/news/adani-energy-in-early-talks-for-up-to-500-million-dollar-bond-issue-sources-say/108126440?frmsrc\\u003damp_news_bookmark\\u0026bookmarid\\u003d108126440"
-  },
-  {
-   "id": "486300d6ffc5",
-   "title": "Adani Power share price falls 5.5% after block deals; should you buy, sell or hold? Stock up 32% in 1 year",
-   "source": "Mint",
-   "tier": "independent",
-   "date": "2026-12-09T00:54:00+05:30",
-   "url": "https://www.livemint.com/market/stock-market-news/adani-power-share-price-falls-5-5-after-block-deals-should-you-buy-sell-or-hold-stock-up-32-in-1-year-11796786141923.html"
   }
  ],
  "business-moves": [
+  {
+   "id": "4a02d6e6697d",
+   "title": "Adani Weighs Panama port expansion plans: Samba Bonita’s proximity to Panama Canal draws APSEZ",
+   "source": "The Economic Times",
+   "tier": "independent",
+   "date": "2026-12-22T06:00:00+05:30",
+   "url": "https://m.economictimes.com/industry/transportation/shipping-/-transport/adani-weighs-panama-port-expansion-plans-samba-bonitas-proximity-to-panama-canal-draws-apsez/articleshow/136932460.cms"
+  },
   {
    "id": "445c46ea3757",
    "title": "NCLT approves merger of Orient Cement with Ambuja Cements",
