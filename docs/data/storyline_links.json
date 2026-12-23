@@ -91,6 +91,14 @@
  "kenya": [],
  "west-bengal": [
   {
+   "id": "b6ddd5c85a61",
+   "title": "Fake Adani CNG dealership racket busted, West Bengal man held; 16 fraud cases worth ₹1 crore traced",
+   "source": "The Hindu",
+   "tier": "independent",
+   "date": "2026-12-22T09:21:12+05:30",
+   "url": "https://www.thehindu.com/news/cities/Delhi/fake-adani-cng-dealership-racket-busted-west-bengal-man-held-16-fraud-cases-worth-1-crore-traced/article71843764.ece"
+  },
+  {
    "id": "30b224aaa2a8",
    "title": "AESL subsidiary to supply 2,500 MW RE-RTC power to WBSEDCL",
    "source": "Powerline Magazine",
@@ -145,14 +153,6 @@
    "tier": "independent",
    "date": "2026-12-10T23:48:00+05:30",
    "url": "https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-down-190-pts-sail-adani-green-au-bank-mtar-tech-milky-mist-among-top-stocks-in-focus-572496-2026-12-11"
-  },
-  {
-   "id": "13942a17f151",
-   "title": "From ropeways to ring roads: Karan Adani reveals the group’s next big bets at ET Bengal Ascends",
-   "source": "The Economic Times",
-   "tier": "independent",
-   "date": "2026-11-26T00:08:41+05:30",
-   "url": "https://m.economictimes.com/news/economy/infrastructure/from-ropeways-to-ring-roads-karan-adani-reveals-the-groups-next-big-bets-at-et-bengal-ascends/articleshow/136171190.cms"
   }
  ],
  "bangladesh": [
@@ -217,6 +217,22 @@
  ],
  "debt-funding": [
   {
+   "id": "d67eed673539",
+   "title": "Why Adani Enterprises stock fell 24% in 3 months; Can it bounce back? Buy, sell or hold? Here's what analysts say",
+   "source": "Livemint",
+   "tier": "independent",
+   "date": "2026-12-22T15:50:05+05:30",
+   "url": "https://www.livemint.com/market/stock-market-news/why-adani-enterprises-stock-fell-24-in-3-months-can-it-bounce-back-buy-sell-or-hold-here-what-analysts-say-11797931623440.html"
+  },
+  {
+   "id": "9ce03b41ffdd",
+   "title": "GQG sells Adani Group stocks worth nearly ₹40,000 crore; Check its other India holdings",
+   "source": "CNBCTV18",
+   "tier": "independent",
+   "date": "2026-12-22T00:34:00+05:30",
+   "url": "https://www.cnbctv18.com/market/gqg-selling-adani-group-stocks-nearly-40000-crore-current-portfolio-look-india-holdings-adani-itc-jsw-share-price-20058534.htm"
+  },
+  {
    "id": "8d1851b92949",
    "title": "India Inc’s global deal spree, Adani shares slide, bank fraud & other top stories",
    "source": "CNBC TV18",
@@ -249,14 +265,6 @@
    "url": "https://www.livemint.com/market/stock-market-news/adani-enterprises-bond-earn-fixed-return-of-8-80-annually-check-interest-income-on-rs-1-lakh-2-lakh-investments-11797833471200.html"
   },
   {
-   "id": "a9ef84dfb9ff",
-   "title": "GQG Partners sells 2.27% stake in Adani Enterprises for ₹6,702 crore",
-   "source": "The Hindu BusinessLine",
-   "tier": "independent",
-   "date": "2026-12-21T07:36:00+05:30",
-   "url": "https://www.thehindubusinessline.com/markets/stock-markets/gqg-partners-sells-227-stake-in-adani-enterprises-for-6702-crore/article71842557.ece"
-  },
-  {
    "id": "eb36727e8c87",
    "title": "Adani Enterprises shares fall 6% after equity worth ₹10,682 crore changes hands in block deal",
    "source": "CNBCTV18",
@@ -271,24 +279,16 @@
    "tier": "independent",
    "date": "2026-12-09T19:42:00+05:30",
    "url": "https://www.businesstoday.in/markets/stocks/story/adani-enterprises-bond-issue-gets-rs-1482-cr-bids-nearly-three-times-base-issue-size-572301-2026-12-10"
-  },
-  {
-   "id": "09e35c309fdd",
-   "title": "Adani Power shares slip 27% from record high; Bernstein maintains 'outperform' call",
-   "source": "Business Today",
-   "tier": "independent",
-   "date": "2026-12-09T15:38:26+05:30",
-   "url": "https://www.businesstoday.in/markets/stocks/story/adani-power-shares-slip-27-from-record-high-bernstein-maintains-outperform-call-572154-2026-12-09"
   }
  ],
  "business-moves": [
   {
-   "id": "4a02d6e6697d",
-   "title": "Adani Weighs Panama port expansion plans: Samba Bonita’s proximity to Panama Canal draws APSEZ",
-   "source": "The Economic Times",
+   "id": "d67eed673539",
+   "title": "Why Adani Enterprises stock fell 24% in 3 months; Can it bounce back? Buy, sell or hold? Here's what analysts say",
+   "source": "Livemint",
    "tier": "independent",
-   "date": "2026-12-22T06:00:00+05:30",
-   "url": "https://m.economictimes.com/industry/transportation/shipping-/-transport/adani-weighs-panama-port-expansion-plans-samba-bonitas-proximity-to-panama-canal-draws-apsez/articleshow/136932460.cms"
+   "date": "2026-12-22T15:50:05+05:30",
+   "url": "https://www.livemint.com/market/stock-market-news/why-adani-enterprises-stock-fell-24-in-3-months-can-it-bounce-back-buy-sell-or-hold-here-what-analysts-say-11797931623440.html"
   },
   {
    "id": "445c46ea3757",
@@ -337,14 +337,6 @@
    "tier": "independent",
    "date": "2026-12-02T00:52:17+05:30",
    "url": "https://www.newsbytesapp.com/news/business/mufg-seeks-16-banks-for-eur28bn-adani-ports-evos-bv/tldr"
-  },
-  {
-   "id": "3290aac6be25",
-   "title": "Adani Energy Solutions stock to be in focus after signing deal to acquire Vikramshila Power",
-   "source": "The Economic Times",
-   "tier": "independent",
-   "date": "2026-11-23T01:10:00+05:30",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-energy-solutions-stock-to-be-in-focus-after-signing-deal-to-acquire-vikramshila-power/articleshow/136088334.cms"
   }
  ]
 }
