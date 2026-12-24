@@ -79,6 +79,14 @@
  ],
  "hindenburg-sebi": [
   {
+   "id": "f5cca935951d",
+   "title": "Sebi axe on FPI rules reopens Adani loophole, is ‘huge step backwards’, says Congress",
+   "source": "Telegraph India",
+   "tier": "independent",
+   "date": "2026-12-23T20:42:00+05:30",
+   "url": "https://m.dailyhunt.in/news/india/english/the+telegraph-epaper-thtlgrph/sebi+axe+on+fpi+rules+reopens+adani+loophole+is+huge+step+backwards+says+congress-newsid-n737557941"
+  },
+  {
    "id": "e102bf60661b",
    "title": "Ambuja Cements Share Price Announcement",
    "source": "The Financial Express",
@@ -175,12 +183,12 @@
  ],
  "dharavi": [
   {
-   "id": "26300e737fd7",
-   "title": "Adani may buy power from Mumbai dump near its Dharavi housing project",
+   "id": "40cedbf39e19",
+   "title": "Adani’s Dharavi plan runs into Deonar hurdle: 25x toxins, relentless waste dumping",
    "source": "The Indian Express",
    "tier": "independent",
-   "date": "2026-12-10T08:18:44+05:30",
-   "url": "https://indianexpress.com/article/cities/mumbai/bmc-likely-sell-power-deonar-waste-plant-adani-electricity-trials-december-25-10999193/"
+   "date": "2026-12-23T10:56:32+05:30",
+   "url": "https://indianexpress.com/article/cities/mumbai/deonar-dumping-ground-dharavi-redevelopment-swm-rules-2026-delay-11017454/"
   },
   {
    "id": "4a5e22f40f55",
@@ -223,6 +231,14 @@
    "tier": "independent",
    "date": "2026-12-22T15:50:05+05:30",
    "url": "https://www.livemint.com/market/stock-market-news/why-adani-enterprises-stock-fell-24-in-3-months-can-it-bounce-back-buy-sell-or-hold-here-what-analysts-say-11797931623440.html"
+  },
+  {
+   "id": "2c284f599cc4",
+   "title": "Why Is GQG Partners selling Adani stocks? Inside the Rs 39,000 crore India exit",
+   "source": "The Financial Express",
+   "tier": "independent",
+   "date": "2026-12-22T11:43:58+05:30",
+   "url": "https://upstox.com/news/market-news/stocks/is-gqg-s-adani-selling-actually-just-profit-booking/video-205501/"
   },
   {
    "id": "9ce03b41ffdd",
@@ -271,14 +287,6 @@
    "tier": "independent",
    "date": "2026-12-21T01:30:00+05:30",
    "url": "https://www.cnbctv18.com/market/adani-enterprises-share-price-block-deal-over-10000-crore-buyer-seller-size-gqg-shareholding-trimming-stake-20057900.htm"
-  },
-  {
-   "id": "c0e8673a48be",
-   "title": "Adani Enterprises bond issue gets Rs 1,482 cr bids, nearly three times base issue size",
-   "source": "Business Today",
-   "tier": "independent",
-   "date": "2026-12-09T19:42:00+05:30",
-   "url": "https://www.businesstoday.in/markets/stocks/story/adani-enterprises-bond-issue-gets-rs-1482-cr-bids-nearly-three-times-base-issue-size-572301-2026-12-10"
   }
  ],
  "business-moves": [
