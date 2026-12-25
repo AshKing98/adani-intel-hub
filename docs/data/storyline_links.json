@@ -31,14 +31,6 @@
    "tier": "independent",
    "date": "2026-12-04T04:58:04+05:30",
    "url": "https://www.thehindu.com/incoming/actor-sayaji-shinde-leads-pune-rally-against-adani-led-power-storage-project-in-sahyadri-region/article71773599.ece"
-  },
-  {
-   "id": "1bf1e0356b7a",
-   "title": "Adani’s Tarali project: The dispute over its cost and wildlife fee",
-   "source": "The Indian Express",
-   "tier": "independent",
-   "date": "2026-11-24T07:45:00+05:30",
-   "url": "https://indianexpress.com/article/explained/adani-tarali-project-cost-affidavit-wildlife-deposit-row-10976406/"
   }
  ],
  "hasdeo": [],
@@ -183,20 +175,20 @@
  ],
  "dharavi": [
   {
+   "id": "51226bc4b4b1",
+   "title": "Why Supreme Court upheld Adani’s Rs 5,069-crore Dharavi redevelopment bid despite Seclink’s higher...",
+   "source": "Moneycontrol.com",
+   "tier": "independent",
+   "date": "2026-12-24T11:09:11+05:30",
+   "url": "https://www.moneycontrol.com/news/business/real-estate/why-supreme-court-upheld-adani-s-rs-5-069-crore-dharavi-redevelopment-bid-despite-seclink-s-higher-offer-14110685.html"
+  },
+  {
    "id": "40cedbf39e19",
    "title": "Adani’s Dharavi plan runs into Deonar hurdle: 25x toxins, relentless waste dumping",
    "source": "The Indian Express",
    "tier": "independent",
    "date": "2026-12-23T10:56:32+05:30",
    "url": "https://indianexpress.com/article/cities/mumbai/deonar-dumping-ground-dharavi-redevelopment-swm-rules-2026-delay-11017454/"
-  },
-  {
-   "id": "4a5e22f40f55",
-   "title": "Adani secures ₹5,000 crore HUDCO loan for first phase of Dharavi redevelopment",
-   "source": "ET Realty",
-   "tier": "independent",
-   "date": "2026-12-09T10:05:18+05:30",
-   "url": "https://realty.economictimes.indiatimes.com/amp/news/industry/adani-secures-5000-crore-hudco-loan-for-first-phase-of-dharavi-redevelopment/136580061"
   },
   {
    "id": "b30fcacedf7a",
@@ -224,6 +216,22 @@
   }
  ],
  "debt-funding": [
+  {
+   "id": "4e00609b492d",
+   "title": "Adani beats Tata and Reliance in 2026 stock market race with Rs 1.4 lakh crore wealth surge",
+   "source": "The Economic Times",
+   "tier": "independent",
+   "date": "2026-12-24T09:42:32+05:30",
+   "url": "https://m.economictimes.com/markets/stocks/news/adani-beats-tata-and-reliance-in-2026-stock-market-race-with-rs-1-4-lakh-crore-wealth-surge/articleshow/137002438.cms"
+  },
+  {
+   "id": "4eac26ed1fa4",
+   "title": "Rewind 2026: Adani Enterprises, Bajaj Finance lead India's mega fundraises",
+   "source": "CNBCTV18",
+   "tier": "independent",
+   "date": "2026-12-24T07:47:00+05:30",
+   "url": "https://www.cnbctv18.com/market/adani-bajaj-finance-jsw-infrastructure-biggest-qip-fundraises-block-deals-2026-alpha-article-20060255.htm"
+  },
   {
    "id": "d67eed673539",
    "title": "Why Adani Enterprises stock fell 24% in 3 months; Can it bounce back? Buy, sell or hold? Here's what analysts say",
@@ -271,25 +279,17 @@
    "tier": "independent",
    "date": "2026-12-21T14:19:21+05:30",
    "url": "https://www.thehindubusinessline.com/markets/stock-markets/adani-enterprises-slides-after-large-block-deal/article71840475.ece"
-  },
-  {
-   "id": "533e0e2bc5e9",
-   "title": "Adani Enterprises bond: Earn fixed return of 8.80% annually; check interest income on ₹1 lakh, 2 lakh investments",
-   "source": "Livemint",
-   "tier": "independent",
-   "date": "2026-12-21T11:55:57+05:30",
-   "url": "https://www.livemint.com/market/stock-market-news/adani-enterprises-bond-earn-fixed-return-of-8-80-annually-check-interest-income-on-rs-1-lakh-2-lakh-investments-11797833471200.html"
-  },
-  {
-   "id": "eb36727e8c87",
-   "title": "Adani Enterprises shares fall 6% after equity worth ₹10,682 crore changes hands in block deal",
-   "source": "CNBCTV18",
-   "tier": "independent",
-   "date": "2026-12-21T01:30:00+05:30",
-   "url": "https://www.cnbctv18.com/market/adani-enterprises-share-price-block-deal-over-10000-crore-buyer-seller-size-gqg-shareholding-trimming-stake-20057900.htm"
   }
  ],
  "business-moves": [
+  {
+   "id": "4e00609b492d",
+   "title": "Adani beats Tata and Reliance in 2026 stock market race with Rs 1.4 lakh crore wealth surge",
+   "source": "The Economic Times",
+   "tier": "independent",
+   "date": "2026-12-24T09:42:32+05:30",
+   "url": "https://m.economictimes.com/markets/stocks/news/adani-beats-tata-and-reliance-in-2026-stock-market-race-with-rs-1-4-lakh-crore-wealth-surge/articleshow/137002438.cms"
+  },
   {
    "id": "d67eed673539",
    "title": "Why Adani Enterprises stock fell 24% in 3 months; Can it bounce back? Buy, sell or hold? Here's what analysts say",

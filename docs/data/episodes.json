@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-25",
+  "kind": "daily",
+  "title": "Supreme Court backs Dharavi redevelopment while Adani Airports adjusts Mumbai Terminal 1 strategy",
+  "file": "audio/daily/2026-12-25.mp3",
+  "words": 445,
+  "secs": 232
+ },
+ {
   "date": "2026-12-24",
   "kind": "daily",
   "title": "Adani Group counters market noise as political debate around infrastructure deals continues.",
@@ -263,13 +271,5 @@
   "title": "Week in review",
   "file": "audio/weekly/2026-11-24.mp3",
   "secs": 136
- },
- {
-  "date": "2026-11-24",
-  "kind": "daily",
-  "title": "Adani expands across airports, green power, defense, and power transmission infrastructure.",
-  "file": "audio/daily/2026-11-24.mp3",
-  "words": 490,
-  "secs": 267
  }
 ]

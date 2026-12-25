@@ -1,5 +1,328 @@
 [
  {
+  "date": "2026-12-25",
+  "headline": "Supreme Court backs Dharavi redevelopment while Adani Airports adjusts Mumbai Terminal 1 strategy",
+  "summary": "The Supreme Court has validated Adani's ₹5,069-crore bid for the Dharavi redevelopment project, resolving legal challenges over tender cancellation. Concurrently, Adani Airports has agreed to redevelop Mumbai's Terminal 1 in phases to prevent disruption for international and domestic carriers. Operational milestones were also reported across defence manufacturing and capital market fundraising.",
+  "stories": [
+   {
+    "id": "51226bc4b4b1",
+    "company": "legal",
+    "what": "The Supreme Court upheld the cancellation of the original Dharavi tender, preserving the Adani Group's ₹5,069-crore redevelopment bid. The court dismissed challenges based on an alternative higher offer, citing modified project scope and the lack of a binding contract.",
+    "why": "This clears the key legal barrier for one of Asia's largest urban renewal projects, unlocking execution across a massive real estate and urban development portfolio.",
+    "brief": {
+     "happened": "On 24 December 2026, the Supreme Court of India upheld the Adani Group's ₹5,069-crore bid for the multi-crore Dharavi redevelopment project. The ruling confirmed the cancellation of the prior tender process despite a rival higher bid from Seclink. The court determined that changes in the project's scope, newly introduced financial obligations, and the absence of any binding contract with Seclink justified the fresh tender. The bench found no evidence of arbitrariness in the fresh bidding process that initially awarded the mandate to Adani.",
+     "background": "The Dharavi slum redevelopment was retendered after previous attempts stalled. Seclink challenged the cancellation of the earlier bidding round after Adani emerged as the highest bidder in the subsequent process.",
+     "next": "Ground execution and project mobilization for the Dharavi redevelopment area will proceed under the confirmed tender framework.",
+     "numbers": [
+      "₹5,069 crore value of Adani's winning bid"
+     ],
+     "views": [
+      "Moneycontrol reports the Supreme Court found no arbitrariness in the fresh bidding process",
+      "Supreme Court ruled changes in project scope and additional financial obligations justified cancellation"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "State regulatory notifications regarding formal project commencement dates.",
+    "terms": [
+     "urban renewal",
+     "tender process"
+    ],
+    "title": "Why Supreme Court upheld Adani’s Rs 5,069-crore Dharavi redevelopment bid despite Seclink’s higher...",
+    "url": "https://www.moneycontrol.com/news/business/real-estate/why-supreme-court-upheld-adani-s-rs-5-069-crore-dharavi-redevelopment-bid-despite-seclink-s-higher-offer-14110685.html",
+    "source": "Moneycontrol.com",
+    "coverage": 3,
+    "also": [
+     {
+      "source": "NewsBytes",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZnhsR2hHWGh5NWhsWUhlaVBwbTVtdWtiLUVqVHhUNEVDMlRBbXBmbHk0TlIxaUFoSTFXZXRGaERJRGRmQ3Rkb1JuU3QtRWhjQ0ZGdUdmRmEtVTBSTTNHOFFUV0x4Qjd2a1lvNWtTaU5wQzVFbkxVcnlrU1pWbHFRZjlpd0ZoUlNqdU1LSFJ5YVl3ZU16VDRKRVNYbnc3U1ZLS2pob1BlVEdsbVd0QUFj?oc=5"
+     },
+     {
+      "source": "NiftyTrader",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16MTBGcFhPUnJDbmZGUDUwVU1rNm9BVDhfcm5Hc21yU3hacDJFLWw4UkhpaFdBdkFtcUlOU2ROS1J3Y29iVkh0MEdjS0JwLXdIUEFiM0FUcFFVbk5HTUM3TnRieFo1cVdyV29UbGZ2VzBhR3lvdWdoYmhZZw?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "99de8fd6252f",
+    "company": "airports",
+    "what": "Adani Airport Holdings agreed to alter its Mumbai airport modernization, pausing the forced relocation of flights to Navi Mumbai and executing Terminal 1 redevelopment in phases. Reconstruction will begin with Terminal 1B followed by Terminal 1A.",
+    "why": "Phasing construction avoids major revenue disruption, reduces operational friction with airlines like Air India, and maintains passenger capacity at Mumbai's primary hub.",
+    "brief": {
+     "happened": "Maharashtra Chief Minister Devendra Fadnavis announced on 24 December 2026 that Adani Airport Holdings Limited accepted a proposal to halt shifting flights from Chhatrapati Shivaji Maharaj International Airport to Navi Mumbai International Airport. Speaking alongside CEO Arun Bansal during an Air India expansion event, Fadnavis confirmed Terminal 1 will be redeveloped in phases rather than demolished at once. The revised schedule will rebuild Terminal 1B first, followed by Terminal 1A, preserving operational capacity for foreign and domestic carriers.",
+     "background": "Airlines and passengers had previously pushed back against forced relocations and potential slot disruptions stemming from the original plan to transfer flights to the upcoming Navi Mumbai airport.",
+     "next": "Adani Airports will begin phased reconstruction work starting with Terminal 1B while keeping remaining terminal facilities operational.",
+     "numbers": [
+      "10 outlets reported on the phased redevelopment decision"
+     ],
+     "views": [
+      "Chief Minister Devendra Fadnavis says the decision reduces passenger disruption and enhances international connectivity",
+      "The Times of India reports carriers strongly opposed slot disruptions and forced relocations"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Operational transition timelines between Terminal 1B and Terminal 1A demolition.",
+    "terms": [
+     "slot disruptions",
+     "brownfield expansion"
+    ],
+    "title": "Mumbai airport's Terminal 1 will not be demolished in one go, CM Devendra Fadnavis says Adani Airports will rebuild 1B first and 1A next, keeping part of the terminal ...",
+    "url": "https://www.freepressjournal.in/mumbai/adani-airports-will-not-shift-flights-from-mumbai-airport-to-nmia-terminal-1-to-be-redeveloped-in-phases-says-cm-devendra-fadnavis-video",
+    "source": "The Times of India",
+    "coverage": 10,
+    "also": [
+     {
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/adani-blinks-on-mumbai-airport-plan-foreign-airlines-get-to-stay-during-terminal-1-redevelopment/articleshow/137011321.cms"
+     },
+     {
+      "source": "Livemint",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNnYxb045OFZQWVJGUGxCYTdyczZVUVktbllwSWVhcDJfbVlkOXFERk5SVUNHLThKd0lRWk9RUFBuUkt1LW1kSEtUak4zajZ0WDJjT3lpSmVrMHM3cEhaNmlnYXIzNnNwc1hpTW1rZElPMFRIM2txWU1rd21qbmNWd1dkT1psNzBqN0lTQ0laMF9IUVpGcGwwRzJ6OXgxOFdQTVpnTER2Umh3WVVNQ1Z1MXB6eFgzcTdCZ3pJWnFaT0JCMUN6QmNRZjBUS3BZWDZiZTZTUkJJMGdXNFNOQ1hUcGJyMDFjLW4ydEHSAe8BQVVfeXFMUEt3TGhNUThnRWE3SWtKQ1RlOFRnenl3WTdha0IwN0VUWHM4V19iQWcyM2MxcWNLa2NGaktPU2dZcWlfM3dNWXN2eUVoSDZmX3NUcTNSbzJIcjdfN1VtMDVLdXJwU21RSFF2bFdHTDAzd1ZYN1JVQ0FIVmpxRHFnR1JmakdoeERTLWxoQVlXY3h0Q1l6ZTg0SndNWXh0RlFSSmo2SXlfZW56Q2t1bEJDZ0hOWjBXLUZjVjdxTTZzaVNiblBhRUJTRGZfUDNSQl9tOEZnVEFaOHVsQU9uUWlHa0hmMDJhX1hzNkxFWEVwYW8?oc=5"
+     },
+     {
+      "source": "Free Press Journal",
+      "url": "https://www.freepressjournal.in/mumbai/adani-airports-will-not-shift-flights-from-mumbai-airport-to-nmia-terminal-1-to-be-redeveloped-in-phases-says-cm-devendra-fadnavis-video"
+     },
+     {
+      "source": "Times Now",
+      "url": "https://www.timesnownews.com/business-economy/companies/tata-sons-chandrasekaran-lauds-adani-group-for-backing-air-indias-expansion-at-mumbai-airport-article-156722258"
+     }
+    ]
+   },
+   {
+    "id": "4eac26ed1fa4",
+    "company": "ael",
+    "what": "Adani Enterprises led India's primary institutional fundraising tables for 2026, raising ₹15,000 crore via a Qualified Institutional Placement in July. The placement drew bids near ₹38,000 crore from global and domestic institutions.",
+    "why": "Demonstrates deep access to institutional capital despite past market volatility, ensuring liquidity for the group's incubator projects and capital expenditure plans.",
+    "brief": {
+     "happened": "A year-end financing review published on 24 December 2026 highlighted that Adani Enterprises achieved one of India's largest capital raises in 2026 by securing ₹15,000 crore through a Qualified Institutional Placement in July. Demand exceeded ₹38,000 crore, drawing institutional investors including BlackRock, Blackstone, Capital Group, Goldman Sachs, HDFC Mutual Fund, SBI Mutual Fund, and ICICI Mutual Fund. The transaction ranked alongside major capital mobilizations across the Indian corporate landscape during the calendar year.",
+     "background": "Indian markets saw record private equity and institutional placement activity throughout 2026, with major conglomerates actively tapping both domestic and global capital pools.",
+     "next": "Allocation of raised QIP proceeds across ongoing incubation initiatives within Adani Enterprises.",
+     "numbers": [
+      "₹15,000 crore raised in July QIP",
+      "₹38,000 crore total bids attracted"
+     ],
+     "views": [
+      "CNBCTV18 reports global sovereign and asset management giants heavily participated in the issue"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Quarterly capex disclosures reflecting deployment of July QIP proceeds.",
+    "terms": [
+     "QIP",
+     "institutional placement"
+    ],
+    "title": "Rewind 2026: Adani Enterprises, Bajaj Finance lead India's mega fundraises",
+    "url": "https://www.cnbctv18.com/market/adani-bajaj-finance-jsw-infrastructure-biggest-qip-fundraises-block-deals-2026-alpha-article-20060255.htm",
+    "source": "CNBCTV18",
+    "coverage": 2,
+    "also": [
+     {
+      "source": "CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUldNTVhXbFFGVlhuT3RCSWZHTnBGcmxCQ1o4c3JnU2tua3d4WFBVRjA1bW9WTVp0T2E5R29US2VjU0hCcjJqdDFVQ3lHT2JxaGhoREdFRzhPNnJSa2lkUHNHbXNtV1Nidm9MOVNOR24ySTlSRXFjVDJxenBLbkh4dXY5NHBwRkRUcWgyYXBIZGRsaDY5MVB6c1dURUhLeU9QUktGM25ySk1DR0RxcF92R0RoUndjelA5d3VibUxoTGxzZDluU3lwTmV5Qm5scURlenpB0gHYAUFVX3lxTFAzaW04a2dmanZ0Q2hicU04dFZxR0lzblVvY1hobUZLaFlTSXRiY1JTaXY1ZkRtVG53NUk1cmQzYzk5X2d6dE5BT0VzWmRFcFd1aWFocjdPOUJuUzZSNFhrQVM2M1JNVWM1YnZYdWw1U1FkT3VOYmQ3VFZDeDIyclVuOG5JZUllUl9LRnVCekdPNks1TjUzN1ZsZVYxSGticzFZWGpQd1dzOFVmN29YLVZzTnR5bWdlVy1vcFM0c2JEcGhPX2RxUkMtMkw4ZVlORXg4Y0FGNDNwSg?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "00d9d296f9f3",
+    "company": "defence",
+    "what": "Adani Defence expanded manufacturing capacity by delivering 6,000 Prahar light machine guns and operationalizing a large-calibre ammunition unit in Kanpur. The first batch of 2,000 guns was delivered 11 months ahead of schedule.",
+    "why": "Reinforces Adani's positioning in high-margin domestic defence contracts, technology transfer partnerships, and critical import-substitution supply chains.",
+    "brief": {
+     "happened": "In a 24 December 2026 corporate update, Adani Defence reported operational milestones for 2026, including the delivery of 6,000 Prahar light machine guns. The initial batch of 2,000 units was handed over 11 months ahead of the contracted deadline. Additionally, the company operationalized its large-calibre ammunition production plant in Kanpur and secured technology transfer agreements with the Defence Research and Development Organisation to expand domestic production of aerospace fuselages and consumables.",
+     "background": "Adani Defence has been scaling domestic facilities to support national indigenization mandates and fulfill repeat contracts for armed forces hardware.",
+     "next": "Continued execution of technology transfer agreements and ramp-up of output at the Kanpur facility.",
+     "numbers": [
+      "6,000 Prahar light machine guns delivered",
+      "2,000 units delivered 11 months ahead of schedule"
+     ],
+     "views": [
+      "Company says new Kanpur plant will reduce domestic dependence on external defence supply chains"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Order book updates on ammunition and DRDO-partnered contracts in early 2027.",
+    "terms": [
+     "ToT",
+     "indigenization"
+    ],
+    "title": "Adani Defence says expanded footprint in 2026 with Prahar LMGs, Prachand fuselages; sets sights on ToT",
+    "url": "https://theprint.in/defence/adani-defence-says-expanded-footprint-in-2026-with-prahar-lmgs-prachand-fuselages-sets-sights-on-tot/3135671/",
+    "source": "ThePrint",
+    "coverage": 1,
+    "also": []
+   },
+   {
+    "id": "716c54f12fc5",
+    "company": "power",
+    "what": "Brokerage Nuvama initiated coverage on Adani Power with a 'Buy' recommendation and a ₹220 target price, implying 16% upside on the back of 23.7 GW generation expansion. The stock gained 2% to ₹192 on the BSE.",
+    "why": "Validates market confidence in thermal capacity expansion and earnings visibility as India faces increasing baseload power demands.",
+    "brief": {
+     "happened": "Nuvama Institutional Equities initiated coverage on Adani Power on 24 December 2026, setting a base-case target price of ₹220, representing over 16% potential upside from its trading price of ₹192. Shares rose 2% on the BSE following the report. The brokerage highlighted the utility's ambitious 23.7-gigawatt expansion pipeline. The report noted that while the stock declined nearly 9% over the past month, it delivered returns of roughly 860% over a broader five-year horizon.",
+     "background": "Adani Power is aggressively expanding its generation portfolio to match India's surging peak power consumption and industrial baseload requirements.",
+     "next": "Progress on thermal capacity additions and power purchase agreements across target states.",
+     "numbers": [
+      "₹220 target price set by Nuvama",
+      "16% upside projected from ₹192",
+      "23.7 GW expansion pipeline",
+      "860% stock return over five years"
+     ],
+     "views": [
+      "Nuvama Institutional Equities says the 23.7 GW expansion supports long-term value creation"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Execution timelines for reaching the 23.7 GW generation capacity milestone.",
+    "terms": [
+     "baseload",
+     "gigawatt"
+    ],
+    "title": "Nuvama initiates coverage on Adani Power, sees 16% upside on 23.7 GW expansion plans",
+    "url": "https://m.economictimes.com/markets/stocks/news/nuvama-initiates-buy-on-adani-power-shares-sees-16-upside-why-is-it-bullish-on-multibagger-that-rallied-860-in-5-years/articleshow/137002632.cms",
+    "source": "The Financial Express",
+    "coverage": 5,
+    "also": [
+     {
+      "source": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQNTRDenFQNlBod05WeXZYTC1kV294QV94WVJMTldOX1VYSzdoMmM2SkRxZ0Y0RkxUcVVrdUpnNlJnU3NnOHFLcmc4aXgxbW1Kd0hCanJIN2ZzSXVFR2QtNktjcnZIRGN0ZDJyelBJZzdpYm9tY203cGVjSFFwRHNfT2VsZWNfX2pTWEdWd0VqbGxHdGswOUFQTnU1ekpYb2lCdHVKcnZmLUFEQ1pQTVJrNUt6VDZQVGYtMVc2RVBWdDVFcDFIMlpYYWtlZHdpVGRNTFdVa3JmNmZ0Um11eW5ROGFhTmVuMjc1LTNTS2RZUG9Xa2F4N1J4dXRmRno2NV9BYl81MlUzcXBVYldWTFEtZjVQUlcwNjFfT3REb9IBogJBVV95cUxNazVBWk56bHl6MkFKSjhPbGtHc0hCU092am5TMWJUWHYwdHd1cDcyWU1jOXp5TVROUWZxZzBwQ2hGRFhLU2cwN0U3NWp0QXdPNGhOSUJ3TEhQLUN2UjRUOEs3N21WbDZIYnY0U2xRSkFNb2ZxMzdmY1pCWTJobUFvZGRCT2xfekNmQXQwSk5mb0pqT05UQ2F1V2MzNk5OTlBOOHh4cFFHTnAxSk9RZEJUeEs2cmlvcE5sLWJaOW5yY1RWb1hyejFVSjBBRDlzZnp3NnhKMDBXSUZyLTJIdnlTWTBIcWFlWTAyX0d3aTJoZGpRU1g0dmdLNl9wcnFEdG4yRFIyYjJPTkp1RWNRNFlKQ1VOMWYxMEdIX3VQb050NmdKdw?oc=5"
+     },
+     {
+      "source": "Business Today",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQa0YxVDhHWTllNDN5dU10SGxzWUc1MVpaTURNZndhM1VORlZHLUFRSUZXdGM4SG9PNll3N1dhS0g1WUlnblNrXzdCeTdtX1k3WWtiZFZRalhuUTdXUFJQX2JkTUtSUzBtOVcydDU1b202VFdlcU5KckNFQzJuODFhS2NTeGxSUTNVc2x3a3dxY3ZWZlh6MS1reW9oeVRoRVRFSTZtclJfREh5by1lcVRFdWZkT1ZjVmRSYjROZ05LVDQ5dl9OVWNCeFljTEo3dzZX0gHWAUFVX3lxTE50NG54c25MdC16bUtFZjNsOThYNWlHMnpRTVhTRGVzaHJSQnU3NjlEUG55UTVZUmc4V3Zud1k0aDkyT3pzcVhaNEhtby1BTkx1MWdWbDAtanBvYUEwOEZrdWU3S1NsQ3Z0bHoza0tyQTh3TlFmSl9JdmdWbEduR3hhTTlVVHRGRmlteXJBNFpGcy0zckl5M25QX2lMMVU3UTRIVnNfVkZqWHVSSnVHMFd2R2lfTnRBdnlJTHF5NjlwX01qaXQ0SmVhUUJxRGZacGx0SkdTb2c?oc=5"
+     },
+     {
+      "source": "FlipItMoney",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMWtPYzhCZ29pMm15WmNMZzhKcEh5cVhCQjE0Q3QtUzNpSXJhdTF5SU02ZmdQekNraTctUjFock1kcmlGMVlLS0ZDM1VKdWNNYmc0ckZMNkF4Vy1YZ3dtWkJ2TFBmSzRZU2p5X2NVSFVNYmZURlNjM21QQ0o4Qmc5bmZsdkp6bFl1RU1MS2NSY2lGLTdHd1hPU094ODR1LTV2?oc=5"
+     },
+     {
+      "source": "AD HOC NEWS",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSGR4VDRHOFVweDZpcGhOYjBSXzQ5M1IwaTJJNDFCaTQxazBQMGI3VjZjd0xBd25YVVRtV0lwbE5SSEl1RjFHSWp4VzBDZk5LYU52dnEydlAxSzR6aE1YbUMzdjRSOGVPSGRsdHJyUGJlaEFiZ0V4MHZxX3NwQjFZUWJVN0tvN2ZUMkhaTkpvWUctWGQ1b2F1SElDYjFBaVRIYkdxYmtHdmhjSUI1YkZ6bnJldjluZnBGbTdGb284bEFUamVM?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "9d6d6491eee6",
+    "company": "group",
+    "what": "Adani Group Chief Financial Officer Jugeshinder Robbie Singh publicly pushed back against recent stock market volatility, attributing price declines to external noise while affirming the resilience of the group's internal cash-generation engine.",
+    "why": "Management's active defence of corporate liquidity and operating cash flows aims to anchor institutional sentiment amidst intermittent market corrections.",
+    "brief": {
+     "happened": "On 24 December 2026, media reported on public remarks by Adani Group CFO Jugeshinder Robbie Singh responding to equity market declines across group counters. Singh strongly rejected critic concerns, characterizing market drops as artificial noise and arguing that the conglomerate's operational cash-generation framework remains fully resilient. He asserted that core infrastructure operations continue to provide stable, uninterrupted cash flows despite volatility driven by short-sellers and social media commentary.",
+     "background": "Adani listed entities have faced periodic equity volatility in the secondary markets, prompting regular management updates regarding cash liquidity and debt servicing capacity.",
+     "next": "Upcoming third-quarter corporate earnings releases will provide quantitative updates on cash flows.",
+     "numbers": [
+      "Reported across 2 independent outlets on 24 December"
+     ],
+     "views": [
+      "CFO Jugeshinder Singh says recent price declines are manufactured noise against an unstoppable cash engine",
+      "BW Businessworld reports management pushed back aggressively following sharp secondary market selling"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Foreign institutional investor ownership trends in group counters over coming quarters.",
+    "terms": [
+     "free-fall",
+     "capital flywheel"
+    ],
+    "title": "Adani’s Top Money Man: “Stock Crash Is Pure Noise… Our Cash Engine Is Unstoppable!”",
+    "url": "https://www.tradingview.com/news/moodys:89f1654411a8d:0-adani-s-top-money-man-stock-crash-is-pure-noise-our-cash-engine-is-unstoppable/",
+    "source": "BW Businessworld",
+    "coverage": 2,
+    "also": [
+     {
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbkxoa0dsaERXRm9lOEdfc0pRb0dKbDJTanFaVUdoMlJFcWFCMmZLSl91a3JOWXNYSDBTM0Z4aWFIaHpZY3JQTFlSdzF2WkhETVE2c1ZVbHJnZVlsbERSRTJnRXUtQ2ItejljOUFlbDFBdTlUZUVKcF9QOGlPTlFHaUg2a2o4NEh3OEdiSnE5VkRad2toTU5rNUlXY2MtcW1DS2ZfX2pmb2ZpVlpMM2trT0UtQ2pLZGNqa0xLNnJWSERLNG1VaFZNSGQ1UEVWdDNG?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "b3a264448fcc",
+    "company": "apsez",
+    "what": "Finance Minister Nirmala Sitharaman defended the award of infrastructure projects to the Adani Group in Parliament, citing the opposition Congress government's original awarding of the Vizhinjam Port Project in Kerala.",
+    "why": "Provides central political backing and institutional continuity for key port infrastructure, illustrating bipartisan participation across project lifecycles.",
+    "brief": {
+     "happened": "During a debate on Supplementary Demands for Grants in the Lok Sabha on 24 December 2026, Union Finance Minister Nirmala Sitharaman countered opposition criticisms regarding infrastructure mandates given to the Adani Group. Sitharaman noted that the Vizhinjam Port project in Kerala was formally invited and awarded under a Congress-led state government headed by the late Oommen Chandy. She asserted that political critics show double standards by attacking central ties while previously contracting with the group at the state level.",
+     "background": "The Vizhinjam transhipment container port in Kerala represents a flagship deep-water maritime asset developed under a public-private partnership.",
+     "next": "Continued operational scaling of the Vizhinjam transhipment port facility.",
+     "numbers": [
+      "Debate covered by 5 regional and national media outlets"
+     ],
+     "views": [
+      "Finance Minister Nirmala Sitharaman says Opposition criticism ignores their own state-level project awards like Vizhinjam"
+     ]
+    },
+    "evidence": "other",
+    "watch": "Parliamentary debates and legislative developments impacting maritime concessions.",
+    "terms": [
+     "transhipment",
+     "PPP concession"
+    ],
+    "title": "FM Sitharaman hits back at opposition over Adani, cites Congress Govt’s role in Vizhinjam Port",
+    "url": "https://indiashippingnews.com/ports/fm-sitharaman-hits-back-at-opposition-over-adani-cites-congress-govts-role-in-vizhinjam-port/",
+    "source": "India Shipping News",
+    "coverage": 5,
+    "also": [
+     {
+      "source": "Yo Vizag",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVVJpMFZ4Y2hoTGI0VVJqNGlZSTZfaVA0dkE5d1JXekx5ZmgtcW5NSFZQZGJuT2pabk0xYUhpUnNldEFNMjF1akNqRF85alZ5MnVsbXdUdFY1WmhiS1Q2Qk14akxBRzh0eWdham1CMkd3NjlmUUdkNHBDdVpSTHlCUE5lQ25ja29TTUVyNHMxWQ?oc=5"
+     },
+     {
+      "source": "Rozana Spokesman",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZmFJM1IxOW5GMERDd0tEcmVFVnMwNk9sM2FQeGNHZzVoNVRocVQ5S1VmbVRRc1haOVFTbVJUV1J5WHRXamQ0NXE1ZWJrcTNETEZhVkhMNjZOT2FpN0VFNnJ2TjVnX2g1RDd5N3daZEJHeHIxM1lfNmlxc3lNRWlsZnZXSFhJdTl4ME5qMmJqRWx6b054cThSQTlfcU1nWlFxT1RadnpnU3cxdjktN0ZwdzFhb1BDLU3SAbwBQVVfeXFMUEZEX0dTSkhITGkzYXlHWExkMVFyVDY1b0VEb2VCZkFlbDdhdUpyZTZCeThka2VJdXdXSlZpdGdoTFdFeHdHVGpURnVYY093MkZjNXAzWmN5Ylo5eHlfQnlhdVVKd0EtTkFqSDdqaUtqbnFqSlJydFBQN3hiMGxISzQ0bnRUVmNwR1BwREg1bVFMdG9LM3E1SVI0WVNBLWJMVHZEVWs4bVc5QW5NY3dhbkRKd2M4dkx5QzJqQ2c?oc=5"
+     },
+     {
+      "source": "Dailyhunt",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYnBmWnluYzNheXlrcUg2VEV6MG1hV3B1NTdnZkpWRlV5VlowanZpdHhqSGZ5X3BjMVc2NmotRGlHOGZpdmwzaXBwcWdrdlZSR2Jjb19fQkY4TXVLeEJUMFBNbHpUOXFUSy0wRC1TQk5KZzFGTnlsM1BhMWFEb3M2SDd3cWZjWG9jNzlKU3c2djNPVnNSOE5SYTExMVZUWVRRRmVsU01HOFhWU3puekM5azBza2dpOXFDTENzQnpfZFhUNy1BQVYyWmRaMm50YmN1SS1XN180YmxnbWlrWVR3Ti1R?oc=5"
+     },
+     {
+      "source": "The Uttam Hindu",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdTNhOTU4V3RDYUFIRzBuSjh0MERiLS1kNTdMLUZtRnEwWF9FVTlRRlVORlZ2ek9mQTZidkNjSU5wM0lkSXotT3hvXzBjRDFZSnE4b3BTTlE0Y3BXMHc2N0xseFF3Yk0xdW5jWkNqR25QQzRZNXpCY212LTVxZHV2LWxzTGQwM252Vy1KYnB3WG1Rb2txck1nUFFnMlVKVW96NEZKTE5GSXRyRlQwWVJwZG1TWkRpY2E3WjNEYU5fOVh0Q0JqNXYtaTQ0MU5LZTlDbkRfbE5LWdIB3AFBVV95cUxPUnFLc0wxSVYzeTRmc3U5ZHNtcDBOeUR1aXotc1pfUFYzT25qVnJzRlNQSzlUUjFzc05iV0ZFUEd1NzdoYmdLV1JwY1czUWpKaTVxVVhRTkFmaVB4ZmMyRHctSTZEeTR6bnk4V25haHJuWHoyZWtrU3pscFFlcVZLVG9JNHVEYkx2UGM2enNRNklCOU90VUQ2Zno5Tm5tRmRTei1DZDktUDRCLWRDNU9wMFNzOXpsRzU0YUNvcW9oRmhSYU9DaXV1VEhhT0E0TTRSclhWQ193WGcxR244?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "7dac1bc9e8c2",
+    "company": "group",
+    "what": "CPI(M) leaders staged protests in Beypore alleging that the central government is attempting to allocate land in Lakshadweep to corporate groups, specifically naming Adani.",
+    "why": "Highlights regional political sensitivities and localized opposition that infrastructure developers must navigate during coastal or island development initiatives.",
+    "brief": {
+     "happened": "On 24 December 2026, CPI(M) state secretary M V Govindan and party MLA P A Mohamed Riyas made allegations during a protest outside the Lakshadweep administration office in Beypore. The demonstration was organized against disruptions to cargo services reaching the island archipelago. During speeches, leadership alleged that administrative changes and land transfers were being planned by the central government to favor large corporate conglomerates, including the Adani Group.",
+     "background": "Administrative policies in Lakshadweep have been subject to sustained regional scrutiny and protests by local political organizations over logistics and tourism development.",
+     "next": "No official response or land tender confirmation has been issued by Lakshadweep authorities.",
+     "numbers": [
+      "2 political leaders directly named the conglomerate at the protest"
+     ],
+     "views": [
+      "CPI(M) state secretary M V Govindan alleges attempts are being made to hand over island land to corporate players",
+      "ThePrint reports allegations arose during protests over cargo service disruptions"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Formal notifications from the Lakshadweep administration on development tenders.",
+    "terms": [
+     "concession",
+     "public order"
+    ],
+    "title": "Attempts being made by Centre to hand over Lakshadweep land to Adani Group: CPI(M)",
+    "url": "https://theprint.in/india/attempts-being-made-by-centre-to-hand-over-lakshadweep-land-to-adani-group-cpim/3135513/",
+    "source": "ThePrint",
+    "coverage": 2,
+    "also": [
+     {
+      "source": "Goa Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYWE2dkxoaHJLNUkwaV9vbTRER2hUYTU5YTVMZW9KMTFXUWI4TzUzMUZObWJ1T1l3aFZUNzFER1EwRGN5NTZWU19EWEhSZmcxQ3Z2VXZuc1ItNE9fbFBlOHpfcHV3alNwTHkySlVIcVhqSzNZOGNUMHJ1bDBSRnllZE8xTHlfcEw3Y21xVUxrVFB4ZnktZTN2Z3hGT1RNX2hBNFBfNUVyRDUtaTdHUERBNnpRcmFqY2ZJRzhkR09hTVdSOVVLMmlnbQ?oc=5"
+     }
+    ]
+   }
+  ],
+  "concept": {
+   "term": "Brownfield Expansion vs. Phased Redevelopment",
+   "explain": "Brownfield expansion refers to upgrading or rebuilding an existing operational asset without completely shutting down daily operations. Today's Mumbai airport Terminal 1 decision illustrates this balance: rather than clearing the site immediately and forcing carriers to divert to Navi Mumbai, Adani Airports opted for phased redevelopment. This approach shields ongoing passenger traffic and aeronautical revenue streams while upgrading older physical infrastructure in modular segments."
+  },
+  "question": {
+   "q": "How does Adani Airports' decision to rebuild Mumbai Terminal 1 in phases impact operational and stakeholder risk?",
+   "a": "By executing a phased redevelopment—rebuilding Terminal 1B first while preserving Terminal 1A—Adani Airports avoids forced airline relocations to Navi Mumbai, reducing pushback from major carriers like Air India. While phased construction may lengthen overall project delivery timelines, it protects near-term aeronautical revenue and prevents slot disruptions at India's primary financial hub."
+  }
+ },
+ {
   "date": "2026-12-24",
   "headline": "Adani Group counters market noise as political debate around infrastructure deals continues.",
   "summary": "Adani Group executive Jugeshinder Robbie Singh strongly dismissed stock market volatility as 'pure noise', citing robust underlying cash flows. Meanwhile, political debate surrounding the group's infrastructure awards surfaced in Parliament, while subsidiaries awarded fresh vendor contracts in power and cement.",
