@@ -1,5 +1,193 @@
 [
  {
+  "date": "2026-12-26",
+  "headline": "Adani Group Navigates Airport Slot Row, Market Volatility, and Leadership Defence in 2026",
+  "summary": "The Adani Group faced a mixed close to 2026, dealing with a major airport slot reversal in Mumbai, a police probe into a Gurugram housing project, and robust defences from top management against market volatility. Despite broader index declines, group market capitalization demonstrated resilience over the year.",
+  "stories": [
+   {
+    "id": "1ef182d8a38d",
+    "company": "airports",
+    "what": "Adani Airports has agreed to drop its plan to shift 12 foreign airlines from Mumbai Airport to Navi Mumbai starting April 2027 following intervention by Maharashtra Chief Minister Devendra Fadnavis. The International Air Transport Association had previously raised formal objections warning of potential international government-to-government friction.",
+    "why": "Airport slot management and stakeholder relations are crucial for the commercial viability and traffic ramp-up of new aviation hubs like Navi Mumbai.",
+    "brief": {
+     "happened": "Adani Airports reversed its decision to relocate 12 foreign airlines from Chhatrapati Shivaji Maharaj International Airport in Mumbai to the newly launched Navi Mumbai facility, which is located 50 kilometres away. The move, initially scheduled for April 2027, was dropped after Maharashtra Chief Minister Devendra Fadnavis stepped in. The International Air Transport Association had intervened via a November 25 letter addressed to Civil Aviation Secretary Samir Kumar Sinha, cautioning that the enforced slot changes could trigger wider government-to-government discussions.",
+     "background": "The Navi Mumbai airport completed its first year of operations with growing seat capacity but relatively muted passenger footfall, prompting infrastructure operators to look at ways to drive traffic.",
+     "next": "Implementation of revised slot allocations at Mumbai airport ahead of April 2027.",
+     "numbers": [
+      "12 foreign airlines affected",
+      "50 km distance between Mumbai and Navi Mumbai airports"
+     ],
+     "views": [
+      "Maharashtra Chief Minister Devendra Fadnavis says Adani has agreed to keep the 12 foreign airlines at Mumbai airport.",
+      "International Air Transport Association reported that the slot row could spill into government-to-government talks."
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Traffic growth patterns at Navi Mumbai airport during its second year.",
+    "terms": [
+     "slot allocation"
+    ],
+    "title": "Adani drops plan to shift 12 foreign airlines to Navi Mumbai",
+    "url": "https://www.outlookindia.com/national/mumbai-airport-slot-row-adani-backs-down-after-fadnavis-steps-in-12-foreign-airlines-to-stay",
+    "source": "The Financial Express",
+    "coverage": 10,
+    "also": []
+   },
+   {
+    "id": "961257ac6bbf",
+    "company": "group",
+    "what": "Gurugram Police's Economic Offences Wing is investigating Adani M2K Projects LLP regarding an alleged irregular maintenance handover at the Oyster Grande housing society. Residents and local authorities have flagged concerns over the transfer of ₹19.17 crore in maintenance funds and assets.",
+    "why": "Real estate joint ventures require careful governance and transparent association handovers to avoid reputational risks and legal entanglements.",
+    "brief": {
+     "happened": "The Economic Offences Wing of Gurugram Police is probing Adani M2K Projects LLP following an FIR recommendation by the District Registrar regarding the Oyster Grande housing project. Residents of three separate towers alleged that the builder handed over maintenance funds and community assets to one association rather than two recognised bodies. The dispute centres around a 60-metre road and ₹19.17 crore in maintenance funds.",
+     "background": "Housing society handovers frequently attract regulatory scrutiny when builder-appointed management associations transition to resident-run bodies.",
+     "next": "Findings and further directives from the Gurugram Police Economic Offences Wing.",
+     "numbers": [
+      "₹19.17 crore in maintenance funds",
+      "60-metre road involved in the dispute"
+     ],
+     "views": [
+      "The Indian Express reports that the District Registrar recommended an FIR over the maintenance handover.",
+      "Residents allege funds were handed to one association instead of two recognised bodies."
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Police findings on the maintenance fund allocation.",
+    "terms": [],
+    "title": "Why Gurugram Police are probing a housing project by Adani and Ram Temple Trust treasurer’s firm",
+    "url": "https://www.outlookindia.com/national/gurugram-eow-probes-adani-m2k-oyster-grande-rwa-handover-dispute",
+    "source": "The Indian Express",
+    "coverage": 2,
+    "also": [
+     {
+      "source": "Outlook India",
+      "url": "https://www.outlookindia.com/national/gurugram-eow-probes-adani-m2k-oyster-grande-rwa-handover-dispute"
+     }
+    ]
+   },
+   {
+    "id": "ce99a0e9d24c",
+    "company": "group",
+    "what": "The Adani Group's combined market capitalisation rose 9.74% to ₹15.71 lakh crore in 2026, adding nearly ₹1.4 lakh crore in market value and outperforming the broader Nifty index.",
+    "why": "Demonstrates group financial resilience and institutional investor backing despite challenging macroeconomic conditions and broader market corrections.",
+    "brief": {
+     "happened": "According to ACE Equity data, the Adani Group's combined market capitalisation increased by 9.74% to reach ₹15.71 lakh crore in 2026. The group added nearly ₹1.4 lakh crore in market value, outperforming the Nifty benchmark index, which declined over 2% during the same period. The performance was supported by fresh institutional investments and aggressive acquisitions.",
+     "background": "Indian domestic equities experienced significant volatility in 2026 due to geopolitical conflicts, rising global oil prices, and foreign investor outflows.",
+     "next": "Year-end financial closings and consolidated annual reporting.",
+     "numbers": [
+      "₹15.71 lakh crore combined market capitalisation",
+      "9.74% rise in market value in 2026",
+      "₹1.4 lakh crore added market value"
+     ],
+     "views": [
+      "The Economic Times reports that the Adani Group outperformed both Tata and Reliance in market capitalisation growth for 2026."
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Institutional holding patterns across group flagships.",
+    "terms": [
+     "market capitalisation"
+    ],
+    "title": "Adani Group steals the Dalal Street show, leaves Tata and Reliance behind in 2026",
+    "url": "https://m.economictimes.com/markets/stocks/news/adani-group-steals-the-dalal-street-show-leaves-tata-and-reliance-behind-in-2026/standout-performer/slideshow/137053682.cms",
+    "source": "The Economic Times",
+    "coverage": 1,
+    "also": []
+   },
+   {
+    "id": "9d6d6491eee6",
+    "company": "group",
+    "what": "Adani Group executive Jugeshinder Robbie Singh dismissed recent stock market volatility as market noise, asserting that the group's cash generation engine and permanent capital flywheel remain robust.",
+    "why": "Strong executive communication helps shape market sentiment and reassure stakeholders during periods of intense stock price fluctuations.",
+    "brief": {
+     "happened": "Adani Group executive Jugeshinder Robbie Singh issued a public statement defending the group's financial standing against market critics and short-sellers. Characterising the recent stock price declines as manufactured noise, he emphasised that the group's cash flow generation and permanent capital flywheel continue to operate strongly.",
+     "background": "Adani stocks faced waves of selling and social media scrutiny amid broader market pressures.",
+     "next": "Subsequent market reactions to management guidance.",
+     "views": [
+      "BW Businessworld reports that the executive dismissed the stock crash as pure noise while highlighting robust cash generation.",
+      "Company executive states the permanent capital flywheel is printing money."
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Further executive commentary and investor call updates.",
+    "terms": [
+     "permanent capital flywheel"
+    ],
+    "title": "Adani’s Top Money Man: “Stock Crash Is Pure Noise… Our Cash Engine Is Unstoppable!”",
+    "url": "https://www.tradingview.com/news/moodys:89f1654411a8d:0-adani-s-top-money-man-stock-crash-is-pure-noise-our-cash-engine-is-unstoppable/",
+    "source": "BW Businessworld",
+    "coverage": 2,
+    "also": [
+     {
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbkxoa0dsaERXRm9lOEdfc0pRb0dKbDJTanFaVUdoMlJFcWFCMmZLSl91a3JOWXNYSDBTM0Z4aWFIaHpZY3JQTFlSdzF2WkhETVE2c1ZVbHJnZVlsbERSRTJnRXUtQ2ItejljOUFlbDFBdTlUZUVKcF9QOGlPTlFHaUg2a2o4NEh3OEdiSnE5VkRad2toTU5rNUlXY2MtcW1DS2ZfX2pmb2ZpVlpMM2trT0UtQ2pLZGNqa0xLNnJWSERLNG1VaFZNSGQ1UEVWdDNG?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "24da8e0886ea",
+    "company": "apsez",
+    "what": "Adani Ports and Special Economic Zone was listed among the top Nifty gainers of 2026, successfully defying broader market weakness as the Nifty dipped nearly 4%.",
+    "why": "Port infrastructure assets continue to serve as defensive, cash-generative anchors within the group portfolio.",
+    "brief": {
+     "happened": "Adani Ports and Special Economic Zone ranked among the top-performing Nifty stocks of 2026, defying a general market downturn where benchmark indices dipped nearly 4%. Despite foreign fund outflows and macroeconomic headwinds affecting domestic equities, the stock sustained positive momentum.",
+     "background": "The broader Nifty index faced persistent weakness throughout 2026 driven by global supply chain disruptions and geopolitical tensions.",
+     "next": "Full-year volume and cargo handling figures.",
+     "numbers": [
+      "Nearly 4% dip in the Nifty index for 2026"
+     ],
+     "views": [
+      "The Economic Times reports that Adani Ports bucked overall market weakness to rank among the top Nifty gainers."
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Cargo volume growth across APSEZ terminals.",
+    "terms": [],
+    "title": "Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%",
+    "url": "https://m.economictimes.com/markets/stocks/news/top-nifty-stocks-of-2026-eternal-adani-ports-8-others-defy-weakness-as-nifty-dips-almost-4/against-the-tide/slideshow/137036594.cms",
+    "source": "The Economic Times",
+    "coverage": 1,
+    "also": []
+   },
+   {
+    "id": "7dac1bc9e8c2",
+    "company": "group",
+    "what": "The CPI(M) state leadership alleged during a protest in Beypore that the central government is attempting to hand over land in Lakshadweep to the Adani Group.",
+    "why": "Political opposition scrutiny on land acquisitions and island logistics can impact project execution timelines and public relations.",
+    "brief": {
+     "happened": "Kerala CPI(M) state secretary M V Govindan and MLA P A Mohamed Riyas alleged during a protest meet in Beypore that the central government is deliberately disrupting cargo services to Lakshadweep to facilitate handing over island land to corporate entities like the Adani Group. The protest focused on public order and administrative actions in the island archipelago.",
+     "background": "Disruptions in cargo shipping services to Lakshadweep have sparked local political protests involving opposition parties.",
+     "next": "Response from administration officials or the group regarding the allegations.",
+     "views": [
+      "ThePrint reports allegations by CPI(M) leaders regarding corporate land handovers in Lakshadweep.",
+      "CPI(M) state secretary M V Govindan alleged deliberate disruption of cargo services."
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Developments in Lakshadweep cargo operations and administrative policies.",
+    "terms": [],
+    "title": "Attempts being made by Centre to hand over Lakshadweep land to Adani Group: CPI(M)",
+    "url": "https://theprint.in/india/attempts-being-made-by-centre-to-hand-over-lakshadweep-land-to-adani-group-cpim/3135513/",
+    "source": "ThePrint",
+    "coverage": 2,
+    "also": [
+     {
+      "source": "Goa Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYWE2dkxoaHJLNUkwaV9vbTRER2hUYTU5YTVMZW9KMTFXUWI4TzUzMUZObWJ1T1l3aFZUNzFER1EwRGN5NTZWU19EWEhSZmcxQ3Z2VXZuc1ItNE9fbFBlOHpfcHV3alNwTHkySlVIcVhqSzNZOGNUMHJ1bDBSRnllZE8xTHlfcEw3Y21xVUxrVFB4ZnktZTN2Z3hGT1RNX2hBNFBfNUVyRDUtaTdHUERBNnpRcmFqY2ZJRzhkR09hTVdSOVVLMmlnbQ?oc=5"
+     }
+    ]
+   }
+  ],
+  "concept": {
+   "term": "Permanent Capital",
+   "explain": "Permanent capital refers to investment funds that do not have a fixed redemption date, allowing businesses to deploy capital into long-term infrastructure projects without the pressure of short-term liquidity exits. In the context of the Adani Group, management frequently emphasises its cash-generating engines as a self-sustaining flywheel to fund continuous growth across ports, power, and green energy without relying heavily on volatile short-term debt."
+  },
+  "question": {
+   "q": "How does management balance the need to defend group stock volatility publicly with the execution of long-term infrastructure projects like Navi Mumbai airport?",
+   "a": "Management uses high-profile executive communications to address market sentiment and counter short-term volatility, while operational teams remain focused on regulatory compliance, stakeholder negotiations, and asset performance. For instance, while executive leadership defends the group's cash flow flywheel, the airports vertical swiftly adjusted slot plans in response to state government and international airline feedback to ensure smooth long-term operations."
+  }
+ },
+ {
   "date": "2026-12-25",
   "headline": "Supreme Court backs Dharavi redevelopment while Adani Airports adjusts Mumbai Terminal 1 strategy",
   "summary": "The Supreme Court has validated Adani's ₹5,069-crore bid for the Dharavi redevelopment project, resolving legal challenges over tender cancellation. Concurrently, Adani Airports has agreed to redevelop Mumbai's Terminal 1 in phases to prevent disruption for international and domestic carriers. Operational milestones were also reported across defence manufacturing and capital market fundraising.",
