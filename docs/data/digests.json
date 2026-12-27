@@ -1,5 +1,264 @@
 [
  {
+  "date": "2026-12-27",
+  "headline": "Adani Outperforms Peers in 2026 as Power Posts Record Profit and Legal Wins Mount",
+  "summary": "The Adani Group added nearly ₹1.4 lakh crore in market capitalization in 2026, outperforming peers like Tata and Reliance. Key drivers include stellar financial results at Adani Power, Supreme Court validation of the Dharavi redevelopment contract, and robust defense of group cash flows by senior management.",
+  "stories": [
+   {
+    "id": "cbc7d0619ca9",
+    "company": "group",
+    "what": "The Adani Group added nearly ₹1.4 lakh crore in market capitalization in 2026, lifting its aggregate market value to around ₹15.71 lakh crore. This growth contrasted with losses seen at other major Indian conglomerates such as Tata, Reliance, and HDFC Group.",
+    "why": "Demonstrates resilience and investor confidence returning to the group following legal easing, massive fundraising, and strategic acquisitions throughout 2026.",
+    "brief": {
+     "happened": "The Adani Group's combined market capitalization increased by approximately 9.74% in 2026, reaching around ₹15.71 lakh crore. This added nearly ₹1.4 lakh crore to the empire's valuation. Meanwhile, competitor groups like Tata, Reliance, and HDFC collectively lost over ₹10 lakh crore in market value over the same period, driven by various market pressures. Business and financial reviews attribute Adani's outperformance on Dalal Street to easing legal concerns, substantial fundraising rounds, and a steady string of corporate acquisitions.",
+     "background": "The conglomerate faced intense market scrutiny and severe stock corrections in prior years following short-seller allegations, making the 2026 recovery and market value addition a notable shift in sentiment.",
+     "next": "Continued focus on capital expenditure, execution of infrastructure projects, and maintaining investor confidence.",
+     "numbers": [
+      "₹1.4 lakh crore added to market cap in 2026",
+      "₹15.71 lakh crore aggregate market value",
+      "9.74% increase in combined market capitalization",
+      "Over ₹10 lakh crore lost collectively by Tata, Reliance, and HDFC Group"
+     ],
+     "views": [
+      "Business Outreach reports that easing legal concerns and massive fundraising helped Gautam Adani's business empire outperform peers."
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Broader macroeconomic conditions and capital market sentiment toward Indian conglomerates.",
+    "terms": [
+     "Market Capitalization",
+     "Conglomerate"
+    ],
+    "title": "Adani Beats Tata & Reliance in 2026: What Went Right?",
+    "url": "https://economictimes.indiatimes.com/news/videos/adani-beats-tata-reliance-in-2026-what-went-right/videoshow/137062072.cms",
+    "source": "The Economic Times",
+    "coverage": 4,
+    "also": [
+     {
+      "source": "Business Outreach",
+      "url": "https://www.businessoutreach.in/adani-group-market-cap-2026/"
+     },
+     {
+      "source": "Business Outreach Magazine",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vNWpwWlI3RkkwZld1U1hwenB0QWZEdGZIZGZkRFpQcEs3b1J2ZklDM2VIeW9lQm5MXzJpRXJlODBnVE1jNHFSRVc2MUs0dllUT2ZYYzlYX1RKQTRqZ3ltWEQ4d3NpZC1FVzdSRg?oc=5"
+     },
+     {
+      "source": "TechnoSports Media Group",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYWhFRXZzMVNNVFFCRUpmV3dka05TUWdrRm9KTXVYblBUMlh2dnc2elVsMTgyVkdoYktfRTBEQVNjTnhFMFJnZDNDaTRZdnNaSFY4YURRSF9PNHREdnBvMmhHVWU3a015dG5UZ0JxbkdvMDU4VHBXSFNoczhuREdYbFdaVlAxVG1jYWhaQm82WkdVYXJRZlJhbGJFdVFJSldkR0gzVy1R?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "32502ce41be6",
+    "company": "power",
+    "what": "Adani Power reported a 134% year-on-year jump in Q2 FY27 net profit to ₹6,919 crore, accompanied by a 45% surge in operational revenue to ₹19,439 crore. The results were accompanied by a large block deal involving over 73 crore shares on the exchanges.",
+    "why": "Highlights the core cash-generating power utility's immense operating leverage and profitability, reinforcing group financial strength despite past block deals by investors like GQG Partners.",
+    "brief": {
+     "happened": "Adani Power announced a consolidated net profit of ₹6,919 crore for the second quarter of FY27, marking a 134% increase from ₹2,953 crore in the same period last year. Operational revenue grew 45% to ₹19,439 crore, up from ₹13,457 crore previously. Shares experienced sharp movement following a block deal involving over 73 crore shares amid recent stake adjustments by GQG Partners. Concurrently, brokerage firm Jefferies issued bullish calls, lifting broader group sentiment and contributing to an intra-week market cap gain of ₹23,000 crore.",
+     "background": "The company has been aggressively expanding its thermal and power generation capacity while optimizing operational efficiencies to meet surging domestic energy demand.",
+     "next": "Continued execution of capacity expansion plans and monitoring of secondary market block trades.",
+     "numbers": [
+      "₹6,919 crore net profit in Q2 FY27",
+      "134% year-on-year jump in net profit",
+      "₹19,439 crore operational revenue",
+      "45% growth in operational revenue",
+      "73 crore shares involved in block deal"
+     ],
+     "views": [
+      "The Economic Times reports that Q2 results and bullish brokerage calls from Jefferies lifted market sentiment and group stocks."
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Power demand trends and fuel supply logistics.",
+    "terms": [
+     "Block Deal",
+     "Consolidated Net Profit"
+    ],
+    "title": "Adani Power Q2 results",
+    "url": "https://economictimes.indiatimes.com/markets/adani-power-q2-results",
+    "source": "The Economic Times",
+    "coverage": 1,
+    "also": []
+   },
+   {
+    "id": "e30edeff21e8",
+    "company": "legal",
+    "what": "The Supreme Court dismissed an appeal by Seclink Technology Corporation, legally upholding Maharashtra's decision to award the Dharavi redevelopment project to Adani Properties for ₹5,069 crore. This brings a definitive end to the primary legal challenge against the massive urban renewal contract.",
+    "why": "Removes a major regulatory and legal overhang regarding one of the world's largest urban redevelopment projects, solidifying the group's real estate and infrastructure pipeline.",
+    "brief": {
+     "happened": "A Supreme Court bench comprising Justices MM Sundresh and PB Varale dismissed an appeal filed by Dubai-based Seclink Technology Corporation on December 4. The court upheld the Maharashtra state government's decision to cancel the original 2018 tender—where Seclink claimed to be the highest bidder with ₹7,200 crore—and initiate a fresh bidding process in 2022. Under the new tender, Adani Properties successfully secured the project with a ₹5,069 crore bid. Seclink had alleged the fresh tender was structured to favor a particular bidder, arguments that were dismissed by the bench.",
+     "background": "The dispute originated when the state government cancelled the original tender featuring Seclink's higher bid due to revised conditions and integration of railway land, prompting multi-forum legal challenges.",
+     "next": "Ground execution and master planning of the Dharavi redevelopment project by Adani Properties.",
+     "numbers": [
+      "₹5,069 crore winning bid by Adani Properties",
+      "₹7,200 crore original bid claimed by Seclink",
+      "December 4 Supreme Court dismissal date"
+     ],
+     "views": [
+      "Inventiva reports that the Supreme Court upheld the state government's decision to cancel the original tender and bring legal challenges to a close."
+     ]
+    },
+    "evidence": "other",
+    "watch": "Progress on slum rehabilitation milestones and stakeholder management in Mumbai.",
+    "terms": [],
+    "title": "How Did Adani Secure Dharavi After The Original Highest Bidder Was Sidelined? Supreme Court Dismisses Seclink's Challenge And Upholds The Redevelopment Contract",
+    "url": "https://www.inventiva.co.in/trends/how-did-adani-secure-dharavi-after-the-original-highest-bidder-was-sidelined-supreme-court-dismisses-seclinks-challenge-and-upholds-the-redevelopment-contract/",
+    "source": "Inventiva",
+    "coverage": 1,
+    "also": []
+   },
+   {
+    "id": "9d6d6491eee6",
+    "company": "group",
+    "what": "Adani Group executive Jugeshinder Robbie Singh strongly defended the group against short-sellers and stock market volatility, labeling recent pressures a manufactured crisis while emphasizing the resilience of the group's cash flow generation.",
+    "why": "Provides incoming managers with insight into the group's aggressive communication strategy against market sentiment and its unwavering focus on underlying asset cash generation.",
+    "brief": {
+     "happened": "In a widely discussed public post, Adani Group executive Jugeshinder Robbie Singh dismissed recent stock market crashes and negative media commentary as pure noise and a manufactured crisis. He defended the financial health of the business empire, highlighting what he termed an unstoppable cash engine and a permanent capital flywheel that continues to generate capital despite volatile market conditions.",
+     "background": "Adani stocks have experienced bouts of downward pressure driven by market speculation, social media commentary, and lingering skepticism from past short-seller reports.",
+     "next": "Ongoing investor relations outreach and institutional debt management.",
+     "views": [
+      "BW Businessworld reports that the executive ripped into critics and short-sellers while unveiling numbers highlighting the group's permanent capital flywheel."
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Market volatility and institutional investor participation.",
+    "terms": [
+     "Permanent Capital"
+    ],
+    "title": "Adani’s Top Money Man: “Stock Crash Is Pure Noise… Our Cash Engine Is Unstoppable!”",
+    "url": "https://www.tradingview.com/news/moodys:89f1654411a8d:0-adani-s-top-money-man-stock-crash-is-pure-noise-our-cash-engine-is-unstoppable/",
+    "source": "BW Businessworld",
+    "coverage": 2,
+    "also": [
+     {
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbkxoa0dsaERXRm9lOEdfc0pRb0dKbDJTanFaVUdoMlJFcWFCMmZLSl91a3JOWXNYSDBTM0Z4aWFIaHpZY3JQTFlSdzF2WkhETVE2c1ZVbHJnZVlsbERSRTJnRXUtQ2ItejljOUFlbDFBdTlUZUVKcF9QOGlPTlFHaUg2a2o4NEh3OEdiSnE5VkRad2toTU5rNUlXY2MtcW1DS2ZfX2pmb2ZpVlpMM2trT0UtQ2pLZGNqa0xLNnJWSERLNG1VaFZNSGQ1UEVWdDNG?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "a03b5a713ce0",
+    "company": "cement",
+    "what": "Ambuja Cements announced plans to appeal two GST orders totaling over ₹102 crore in tax demands, penalties, and interest regarding input tax credit availment in FY 2022-23. The company stated it foresees no material financial or operational impact from the orders.",
+    "why": "Illustrates routine tax litigation faced by large manufacturing entities and reassures management that regulatory disputes of this scale do not threaten core operations.",
+    "brief": {
+     "happened": "Ambuja Cements Limited (ACL), an Adani Group entity, received orders from the Assistant Commissioner, State Tax (Audit), Ropar, Punjab, raising a tax demand of ₹68.85 crore, a penalty of ₹6.88 crore, and interest of ₹21.23 crore. Combined with related assessments, total demands exceed ₹102 crore over alleged input tax credit (ITC) irregularities in FY 2022-23. In a regulatory filing, the company stated it plans to appeal the orders and does not foresee any material impact on its financial or operational activities.",
+     "background": "Large industrial companies frequently undergo tax audits regarding the complex mechanics of claiming input tax credits on capital goods and operational inputs.",
+     "next": "Filing of formal appeals before appellate tax authorities.",
+     "numbers": [
+      "₹102 crore total GST orders, penalties, and interest",
+      "₹68.85 crore tax demand from Ropar, Punjab",
+      "₹6.88 crore penalty",
+      "₹21.23 crore interest",
+      "FY 2022-23 assessment period"
+     ],
+     "views": [
+      "The Hindu and The Hans India report that Ambuja Cements plans to appeal the GST orders and anticipates no material impact on operations.",
+      "Rediff Money reports that the orders relate to alleged input tax credit irregularities in FY22-23."
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Outcome of appellate proceedings before tax tribunals.",
+    "terms": [
+     "Input Tax Credit",
+     "GST"
+    ],
+    "title": "Ambuja Cements gets GST orders involving ₹102 crore in tax & penalty; plans to file appeal",
+    "url": "https://www.thehindu.com/business/Industry/ambuja-cements-gets-gst-orders-involving-102-crore-in-tax-penalty-plans-to-file-appeal/article71860117.ece",
+    "source": "The Hindu",
+    "coverage": 11,
+    "also": [
+     {
+      "source": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcVJoQjAyYjZFak5lTmE3SXZadHpQMlBCakRNMWVsOElhanJ6dTRkYUFfeEVvMlVxaVpEV3dEQ2RaRGpuUmRIdGR4b0U0LTM5ZTl3MjB4bUY0Y244WnhqT1BwVHBEQnItR25hMkdtTVlHVHd3dXI5d05JMzVqYzFHeGNfUUdUczgxdGdPNXBMcVBIdWZBT1REZHZjTVJYRnJVMWgtNWZrQWpwSnBUd3dCZWs3OFloa3VBSnk3MGpPYjJubERRSUM1RUNfal8wZmJhRE81M0g1NFBFbVdRTmh6ZzBJclAwVUNqc2pTaXZybHNCbjlTUl9WWdIB_gFBVV95cUxNRUQ2TnJvRlprZE9VWTRZWnQ0QTJ4c205ckpVNEQtaUJUNngtY3ktYnpJOEJwM0ROSjVTRUdCeWNObm52SHRPZldmQ3pyekI1QU50UmtUNUt3dHVOTUFPZWxDTlFSelRpbDB0cUFqWk5Nc0hwWGE2QlNpLTV3MjRsWHhlX0NKaURRcGhQQjNWYy12dlY2ZHJIZDRxcVdQV2NGUjkwdXhHSnNTQ1c5aFFRcE1wcV9JYmt1TFBQMjB5MFkwMlpzVElQMkZIY1BqTkoxUUxVNHZJSkEyQUl0Ylk3SnlKYXhvcU9rQkJmTDJRUlpiRHJzODFpVlh3VS15Zw?oc=5"
+     },
+     {
+      "source": "BusinessLine",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMEkwOE9oXzJ6M3pTUmJTT2YzSkdyOXVLZFJwNnNVYWxBQWc2M3dHYUVjV3dYUHJPVTUxSjByYTVwc1NxaTZIVTJZYU12TTFpSTEyTmNCc2hhU1FRM0t4eG81bjJYVFdaeTFkZFdHOXBBdFhLUzJTMEJSVGh0RlFfUVVVXzM4ZHJDVGQ0MlBWUE1GTEJMRnJYUURMeTVjMGdaOUtpUnlRTWpyMy1MRWtvajJMYlVaa3RPeWN4YXJfZGpaazhCYzR0TWdjdEQ5RmxRTkxzT01mdmNYZkN4V2hUcHZmQzXSAesBQVVfeXFMTVFfXzNRdUg5aVh0c0NRV19MYUJpZUVMbU1leEE3cVEwVDhKVk5pVTg3T2Y3VUxXSHNhRmpfaDR2T2Z2SEZ0SG1qajhxclFDTVc5dGNXcVlHdWJHR2w2V0J6U2lQZkxPMHN5ek1BUXNPQmwwellIcjNBaDZCTDVoY1hWRlRWb3IybFQ5OG4yU2xMeHhmZW9OSWw3WmRPbDZRN2RZQWhpZTFoQmVyRXFwOC1QQ2ZrRzJJSVRqSlZKTDZNZjRvNEJPWHZsRlBocG4zWmZNdDdhVUo4R2dGWTh4NHV5YjRSVDZUWU9tRQ?oc=5"
+     },
+     {
+      "source": "The Hans India",
+      "url": "https://www.thehansindia.com/business/ambuja-cements-gets-gst-orders-involving-rs-102-cr-in-tax-penalty-plans-to-file-appeal-1156043"
+     },
+     {
+      "source": "Rediff Money",
+      "url": "https://money.rediff.com/news/market/ambuja-cements-to-appeal-rs-102-cr-gst-tax-penalty-orders/60838720261226"
+     }
+    ]
+   },
+   {
+    "id": "4a7bbf304d32",
+    "company": "apsez",
+    "what": "Adani Ports and Special Economic Zone (APSEZ) appointed Shahzad Athar as CEO – International Ports, effective December 1, 2026. Athar will oversee international operations, including Tanzania East Africa Gateway Terminal Limited.",
+    "why": "Showcases leadership continuity and internal talent development within APSEZ's expanding global maritime footprint.",
+    "brief": {
+     "happened": "Shahzad Athar has been named Chief Executive Officer – International Ports at APSEZ, taking effect December 1, 2026, and designated as a Senior Management Personnel. Athar will manage the international ports portfolio—including Container Terminal 2 at the Port of Dar es Salaam operated by Tanzania East Africa Gateway Terminal Limited (TEAGTL)—and report to APSEZ CEO Ashwani Gupta. Having joined Adani in September 2013, Athar has held container business development roles both in India and overseas.",
+     "background": "APSEZ has been actively expanding its strategic international port acquisitions and operations across emerging trade corridors in Africa and the Middle East.",
+     "next": "Execution of international port expansion and operational enhancement under new leadership.",
+     "numbers": [
+      "December 1, 2026 effective appointment date",
+      "September 2013 group joining date"
+     ],
+     "views": [
+      "HR Today reports the appointment of Shahzad Athar as CEO of International Ports at APSEZ under reporting lines to CEO Ashwani Gupta."
+     ]
+    },
+    "evidence": "other",
+    "watch": "Operational performance of international port terminals in East Africa.",
+    "terms": [
+     "Key Managerial Personnel"
+    ],
+    "title": "Shahzad Athar Named CEO – International Ports at APSEZ",
+    "url": "https://hrtoday.in/shahzad-athar-named-ceo-international-ports-at-apsez/",
+    "source": "https://hrtoday.in/",
+    "coverage": 1,
+    "also": []
+   },
+   {
+    "id": "29db7d142e86",
+    "company": "agel",
+    "what": "Adani Green Energy announced that Company Secretary Pragnesh Darji is relinquishing his role effective December 26, 2026, to transition to a new role within the group, prompting necessary regulatory contact updates under SEBI regulations.",
+    "why": "Standard corporate governance disclosure highlighting internal personnel rotation within the conglomerate.",
+    "brief": {
+     "happened": "Adani Green Energy Limited disclosed that Mr. Pragnesh Darji is stepping down as Company Secretary and Compliance Officer at the close of business hours on December 26, 2026, after serving in the position since May 30, 2016. Darji will transition to a new role within the Adani portfolio. Concurrently, the company submitted updated Key Managerial Personnel contact details under Regulation 30 and Regulation 30(5) of SEBI LODR regulations.",
+     "background": "Listed Indian entities are mandated to make immediate regulatory disclosures regarding changes in compliance officers and key managerial personnel.",
+     "next": "Appointment and disclosure of a successor Company Secretary.",
+     "numbers": [
+      "December 26, 2026 effective transition date",
+      "May 30, 2016 original appointment date"
+     ],
+     "views": [
+      "Business Upturn reports that Pragnesh Darji relinquished his role as Company Secretary to take on a new position within the Adani portfolio."
+     ]
+    },
+    "evidence": "other",
+    "watch": "Filing of successor compliance officer details with stock exchanges.",
+    "terms": [
+     "Compliance Officer",
+     "SEBI LODR"
+    ],
+    "title": "Adani Green Energy announces relinquishment of Company Secretary",
+    "url": "https://businessupturn.com/business/adani-green-energy-announces-relinquishment-of-company-secretary/",
+    "source": "Business Upturn",
+    "coverage": 2,
+    "also": [
+     {
+      "source": "TipRanks",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOS2s0UF9qNVNXemVRS0MyWERYOVgwM1QtczNia040VXRLV3RoQWdPNnY5aTFhZExuTm5kM3BkV211U05FSXFrSFBveWlMSHVtdklvU3NNYlNja252Q0Z1cnpFMHBvWG9wQS1QNzJCcWNjc0NVQjFWRXhnYTZHNmhqSzZmaHdTTHJZdnl4U1hVNE4zZmtaRDlPdGRmRTRDcEpIejMxYW14STFtSXZLeUJ1NlB0TkRmNXU2MXZDelFDS0Judl9lX0pldllFM0cyVzVUX3p0QnNkWjI5d3hn?oc=5"
+     }
+    ]
+   }
+  ],
+  "concept": {
+   "term": "Block Deal",
+   "explain": "A block deal is a large trade executed on special trading windows of stock exchanges, typically involving a minimum threshold of shares or monetary value (such as ₹10 crore). In today's news, Adani Power shares saw heavy trading volumes via block deals amid stake adjustments by institutional investors like GQG Partners. These transactions are pre-negotiated off the normal order matching screen to prevent sudden intraday price distortion while enabling large institutional blocks to change hands efficiently."
+  },
+  "question": {
+   "q": "With Adani Power delivering a 134% jump in Q2 net profit while group market cap outperformed peers in 2026, how should we balance aggressive operational capacity expansion against lingering regulatory and tax scrutiny across portfolio companies like Ambuja Cements?",
+   "a": "An intern should emphasize that while robust cash generation from core utilities like Adani Power and favorable legal resolutions—such as the Dharavi Supreme Court verdict—strengthen the group's financial foundation, proactive compliance and transparent stakeholder communication remain vital. Managing localized tax disputes, such as Ambuja's GST appeal, alongside aggressive capital expenditure ensures sustainable long-term growth and market confidence."
+  }
+ },
+ {
   "date": "2026-12-26",
   "headline": "Adani Group Navigates Airport Slot Row, Market Volatility, and Leadership Defence in 2026",
   "summary": "The Adani Group faced a mixed close to 2026, dealing with a major airport slot reversal in Mumbai, a police probe into a Gurugram housing project, and robust defences from top management against market volatility. Despite broader index declines, group market capitalization demonstrated resilience over the year.",
