@@ -1,26 +1,6 @@
 {
- "generated": "2026-12-27T12:42:49.628406+05:30",
+ "generated": "2026-12-28T13:37:13.363114+05:30",
  "items": [
-  {
-   "date": "2026-10-28",
-   "title": "Adani Enterprises: results (period ended September 2026)",
-   "company": "ael",
-   "kind": "results",
-   "detail": "Adani Enterprises Limited has informed the Exchange about Board Meeting to be held on 28-Oct-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Half Yearly ended September 2026 .",
-   "source": "NSE",
-   "url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_424_WebXMLFile_20261013_171140104.xml",
-   "past": true
-  },
-  {
-   "date": "2026-10-28",
-   "title": "Adani Ports & SEZ: results (period ended September 2026)",
-   "company": "apsez",
-   "kind": "results",
-   "detail": "ADANI PORTS AND SPECIAL ECONOMIC ZONE LIMITED has informed the Exchange about Board Meeting to be held on 28-Oct-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended September 2026 .",
-   "source": "NSE",
-   "url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_2683_WebXMLFile_20261005_204938535.xml",
-   "past": true
-  },
   {
    "date": "2026-10-29",
    "title": "Ambuja / ACC / Orient: results (period ended September 2026)",

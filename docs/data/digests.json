@@ -1,5 +1,224 @@
 [
  {
+  "date": "2026-12-28",
+  "headline": "Adani Group outperforms peers in 2026 market value as strategic expansion gains policy support",
+  "summary": "Adani Group added nearly ₹1.4 lakh crore in market value in 2026, defying broader market declines seen by major Indian conglomerates. The group is poised for further strategic growth supported by upcoming federal aviation policy changes and Gujarat's new City Gas Distribution Policy. Meanwhile, corporate governance and administrative updates continue across subsidiaries, including tax appeals by Ambuja Cements.",
+  "stories": [
+   {
+    "id": "f89f9387534c",
+    "company": "group",
+    "what": "Adani Group added nearly ₹1.4 lakh crore in market value in 2026, outperforming major peers on Dalal Street. In contrast, Tata, Reliance, and HDFC Group collectively lost over ₹10 lakh crore in market value during the same period.",
+    "why": "Demonstrates the group's market resilience driven by easing legal concerns, successful capital raising, and aggressive acquisitions.",
+    "brief": {
+     "happened": "During 2026, the Adani Group added approximately ₹1.4 lakh crore to its total market value, standing out among India's top business houses on Dalal Street. The gains were propelled by three major factors: the resolution of key legal issues, extensive fundraising activities, and a series of strategic acquisitions executed by Gautam Adani's conglomerate throughout the year.",
+     "background": "The broader Indian stock market experienced substantial value erosion in 2026, with major rival conglomerates including Tata Group, Reliance Industries, and HDFC Group losing a combined market capitalization exceeding ₹10 lakh crore.",
+     "next": "The group continues to leverage its cash flows and capital structure for ongoing asset expansion.",
+     "numbers": [
+      "₹1.4 lakh crore added in market value by Adani Group in 2026",
+      "Over ₹10 lakh crore collectively lost by Tata, Reliance, and HDFC Group in 2026"
+     ],
+     "views": [
+      "The Economic Times reports three key factors—easing legal concerns, massive fundraising, and strategic acquisitions—helped Adani outperform major peers",
+      "BW Businessworld reports executive Jugeshinder Robbie Singh described recent stock sell-offs as a manufactured crisis backed by a strong cash engine"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Market sentiment and stock performance trajectory entering Q1 2027.",
+    "terms": [
+     "market capitalization",
+     "dalal street"
+    ],
+    "title": "Adani Beats Tata & Reliance in 2026: What Went Right? - The Economic Times Video | ET Tv",
+    "url": "https://economictimes.indiatimes.com/news/videos/adani-beats-tata-reliance-in-2026-what-went-right/videoshow/137062072.cms",
+    "source": "The Economic Times",
+    "coverage": 2,
+    "also": [
+     {
+      "source": "Business Outreach Magazine",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vNWpwWlI3RkkwZld1U1hwenB0QWZEdGZIZGZkRFpQcEs3b1J2ZklDM2VIeW9lQm5MXzJpRXJlODBnVE1jNHFSRVc2MUs0dllUT2ZYYzlYX1RKQTRqZ3ltWEQ4d3NpZC1FVzdSRg?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "2d4d3318c60a",
+    "company": "airports",
+    "what": "India's Ministry of Civil Aviation is planning five major policy changes in 2027 to lower entry barriers for new airlines in a duopoly-dominated market. The move coincides with Adani Group's reported interest in entering the airline operational business.",
+    "why": "An airline business entry would complement Adani's current aviation portfolio of 8 airports, lounge operations, cargo handling, and jet manufacturing partnerships.",
+    "brief": {
+     "happened": "The Ministry of Civil Aviation is preparing a policy overhaul for 2027, introducing five key regulatory modifications to help new domestic airlines launch and survive. Civil Aviation Minister Ram Mohan Naidu stated that India urgently needs more carrier options beyond current market leaders IndiGo and Air India. Adani Group has signaled intent to invest in operating airlines, building upon its existing aviation footprint.",
+     "background": "India's aviation sector operates largely as a duopoly dominated by IndiGo and Air India. Adani already operates 8 domestic airports, airport lounges, and cargo handling services, and has announced a partnership with Brazil's Embraer for domestic jet manufacturing.",
+     "next": "Ministry of Civil Aviation to formalize and announce the five policy modifications ahead of 2027.",
+     "numbers": [
+      "5 key policy changes proposed for 2027 aviation overhaul",
+      "8 airports currently operated by Adani Group"
+     ],
+     "views": [
+      "Business Today reports civil aviation policy changes in 2027 are designed to enable new airline survival",
+      "Civil Aviation Minister Ram Mohan Naidu stated India needs more airlines in its duopolistic market"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Official release of the 2027 aviation policy modifications by the Ministry of Civil Aviation.",
+    "terms": [
+     "duopoly"
+    ],
+    "title": "Adani impact? Indian aviation policy to see key changes in 2027 for new airlines' takeoff",
+    "url": "https://www.businesstoday.in/latest/economy/story/adani-impact-indian-aviation-policy-to-see-key-changes-in-2027-for-new-airlines-takeoff-575831-2026-12-28",
+    "source": "Business Today",
+    "coverage": 1,
+    "also": []
+   },
+   {
+    "id": "bb57e1bcd984",
+    "company": "atgl",
+    "what": "The Gujarat government launched the Gujarat City Gas Distribution Policy 2026, offering financial incentives up to ₹6,000 for households switching to PNG and promoting heavy-duty commercial CNG/LNG vehicles.",
+    "why": "Directly supports volume acceleration and network expansion for Adani Total Gas across its key authorized operating geographical areas in Gujarat.",
+    "brief": {
+     "happened": "Gujarat rolled out the City Gas Distribution (Expansion and Promotion) Policy 2026 to expand piped natural gas (PNG) into every taluka across the state. The policy provides up to ₹6,000 in cash assistance for domestic households converting from LPG to PNG, while establishing direct incentives for heavy-duty commercial CNG and LNG transport adoption.",
+     "background": "Last-mile conversion friction and upfront infrastructure costs have historically slowed household and commercial transitions to natural gas. Authorized operators like Adani Total Gas stand to gain immediate volume tailwinds from government-subsidized conversions.",
+     "next": "Rollout of taluka-level PNG connection infrastructure by city gas distribution operators.",
+     "numbers": [
+      "Up to ₹6,000 financial assistance per household for LPG to PNG conversion"
+     ],
+     "views": [
+      "Sahi reports the policy provides direct tailwinds for authorized operators like Adani Total Gas by removing last-mile conversion friction"
+     ]
+    },
+    "evidence": "other",
+    "watch": "Quarterly PNG connection additions and CNG/LNG volume growth in Gujarat operating zones.",
+    "terms": [
+     "PNG",
+     "CNG",
+     "LNG"
+    ],
+    "title": "Adani Total Gas Set to Benefit as Gujarat Launches City Gas Distribution Policy 2026",
+    "url": "https://www.sahi.com/news/adani-total-gas-set-to-benefit-as-gujarat-launches-city-gas-distribution-policy-2026",
+    "source": "Sahi",
+    "coverage": 1,
+    "also": []
+   },
+   {
+    "id": "a03b5a713ce0",
+    "company": "cement",
+    "what": "Ambuja Cements received two GST demand orders totaling over ₹102 crore including tax demands, interest, and penalties for FY 2022-23. The company announced plans to appeal both orders.",
+    "why": "Highlights tax regulatory scrutiny over input tax credits, though the company expects no material impact on financial or operational activities.",
+    "brief": {
+     "happened": "Ambuja Cements Limited, an Adani Group entity, received two tax orders totaling over ₹102 crore for alleged irregularities in Input Tax Credit (ITC) availment and utilization during FY 2022-23. One order from the Assistant Commissioner of State Tax (Audit) in Ropar, Punjab, demands ₹68.85 crore in tax, a ₹6.88 crore penalty, and ₹21.23 crore in interest. Ambuja Cements confirmed it will file appeals against the orders.",
+     "background": "GST authorities routinely audit corporate Input Tax Credit claims across operational financial years. Ambuja Cements stated in regulatory filings that the legal challenge will not materially affect its operations or finances.",
+     "next": "Filing of formal tax appeals by Ambuja Cements before appellate GST authorities.",
+     "numbers": [
+      "₹102 crore total GST demand, penalty, and interest across two orders",
+      "₹68.85 crore tax demand from Ropar, Punjab audit authority",
+      "₹6.88 crore penalty imposed in Punjab order",
+      "₹21.23 crore interest charged in Punjab order"
+     ],
+     "views": [
+      "Ambuja Cements says it foresees no material impact on its financial, operational, or other activities",
+      "The Hans India reports Punjab tax authorities issued a ₹68.85 crore tax demand plus interest and penalties"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Filing timelines and tribunal proceedings regarding the ₹102 crore GST appeal.",
+    "terms": [
+     "input tax credit",
+     "GST"
+    ],
+    "title": "Ambuja Cements gets GST orders involving ₹102 crore in tax & penalty; plans to file appeal",
+    "url": "https://www.thehindu.com/business/Industry/ambuja-cements-gets-gst-orders-involving-102-crore-in-tax-penalty-plans-to-file-appeal/article71860117.ece",
+    "source": "The Hindu",
+    "coverage": 11,
+    "also": [
+     {
+      "source": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcVJoQjAyYjZFak5lTmE3SXZadHpQMlBCakRNMWVsOElhanJ6dTRkYUFfeEVvMlVxaVpEV3dEQ2RaRGpuUmRIdGR4b0U0LTM5ZTl3MjB4bUY0Y244WnhqT1BwVHBEQnItR25hMkdtTVlHVHd3dXI5d05JMzVqYzFHeGNfUUdUczgxdGdPNXBMcVBIdWZBT1REZHZjTVJYRnJVMWgtNWZrQWpwSnBUd3dCZWs3OFloa3VBSnk3MGpPYjJubERRSUM1RUNfal8wZmJhRE81M0g1NFBFbVdRTmh6ZzBJclAwVUNqc2pTaXZybHNCbjlTUl9WWdIB_gFBVV95cUxNRUQ2TnJvRlprZE9VWTRZWnQ0QTJ4c205ckpVNEQtaUJUNngtY3ktYnpJOEJwM0ROSjVTRUdCeWNObm52SHRPZldmQ3pyekI1QU50UmtUNUt3dHVOTUFPZWxDTlFSelRpbDB0cUFqWk5Nc0hwWGE2QlNpLTV3MjRsWHhlX0NKaURRcGhQQjNWYy12dlY2ZHJIZDRxcVdQV2NGUjkwdXhHSnNTQ1c5aFFRcE1wcV9JYmt1TFBQMjB5MFkwMlpzVElQMkZIY1BqTkoxUUxVNHZJSkEyQUl0Ylk3SnlKYXhvcU9rQkJmTDJRUlpiRHJzODFpVlh3VS15Zw?oc=5"
+     },
+     {
+      "source": "BusinessLine",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMEkwOE9oXzJ6M3pTUmJTT2YzSkdyOXVLZFJwNnNVYWxBQWc2M3dHYUVjV3dYUHJPVTUxSjByYTVwc1NxaTZIVTJZYU12TTFpSTEyTmNCc2hhU1FRM0t4eG81bjJYVFdaeTFkZFdHOXBBdFhLUzJTMEJSVGh0RlFfUVVVXzM4ZHJDVGQ0MlBWUE1GTEJMRnJYUURMeTVjMGdaOUtpUnlRTWpyMy1MRWtvajJMYlVaa3RPeWN4YXJfZGpaazhCYzR0TWdjdEQ5RmxRTkxzT01mdmNYZkN4V2hUcHZmQzXSAesBQVVfeXFMTVFfXzNRdUg5aVh0c0NRV19MYUJpZUVMbU1leEE3cVEwVDhKVk5pVTg3T2Y3VUxXSHNhRmpfaDR2T2Z2SEZ0SG1qajhxclFDTVc5dGNXcVlHdWJHR2w2V0J6U2lQZkxPMHN5ek1BUXNPQmwwellIcjNBaDZCTDVoY1hWRlRWb3IybFQ5OG4yU2xMeHhmZW9OSWw3WmRPbDZRN2RZQWhpZTFoQmVyRXFwOC1QQ2ZrRzJJSVRqSlZKTDZNZjRvNEJPWHZsRlBocG4zWmZNdDdhVUo4R2dGWTh4NHV5YjRSVDZUWU9tRQ?oc=5"
+     },
+     {
+      "source": "The Hans India",
+      "url": "https://www.thehansindia.com/business/ambuja-cements-gets-gst-orders-involving-rs-102-cr-in-tax-penalty-plans-to-file-appeal-1156043"
+     },
+     {
+      "source": "Rediff Money",
+      "url": "https://money.rediff.com/news/market/ambuja-cements-to-appeal-rs-102-cr-gst-tax-penalty-orders/60838720261226"
+     }
+    ]
+   },
+   {
+    "id": "2530bb0b56c0",
+    "company": "power",
+    "what": "Adani Power appointed Pragnesh Darji as its new Company Secretary and Compliance Officer, effective 28 December 2026.",
+    "why": "Fills a designated Key Managerial Personnel (KMP) role to maintain continuous corporate governance and secretarial compliance.",
+    "brief": {
+     "happened": "Adani Power Limited's Board of Directors approved the appointment of Pragnesh Darji as Company Secretary and Compliance Officer on Monday, 28 December 2026. The decision followed recommendations from the board's Nomination and Remuneration Committee. Darji joins on a full-time employment basis as a designated Key Managerial Personnel (KMP) and Senior Management Personnel.",
+     "background": "Darji previously served in other roles within the Adani Group, providing internal continuity for statutory compliance and secretarial functions at Adani Power.",
+     "next": "Regulatory filings confirming KMP details with stock exchanges under SEBI guidelines.",
+     "numbers": [
+      "Effective date of appointment: 28 December 2026"
+     ],
+     "views": [
+      "Adani Power Board approved the recommendation of the Nomination and Remuneration Committee",
+      "PSU Connect reports the appointment strengthens senior-level governance and compliance continuity"
+     ]
+    },
+    "evidence": "other",
+    "watch": "Routine regulatory compliance filings signed by the new KMP.",
+    "terms": [
+     "KMP",
+     "corporate governance"
+    ],
+    "title": "Adani Power Appoints Pragnesh Darji as Company Secretary and Compliance Officer",
+    "url": "https://www.psuconnect.in/power-sector-news/adani-power-appoints-pragnesh-darji-as-company-secretary-and-compliance-officer/70055",
+    "source": "PSU Connect",
+    "coverage": 1,
+    "also": []
+   },
+   {
+    "id": "5cbdd4be65cc",
+    "company": "group",
+    "what": "Ahmedabad cyber police launched an investigation after an event management firm was defrauded of ₹9.60 lakh through forged documents impersonating a ₹2.11 crore Adani Group vendor contract.",
+    "why": "Underscores operational and reputational risks associated with third-party brand impersonation and vendor fraud schemes.",
+    "brief": {
+     "happened": "Ahmedabad event management company TRIO EVENTS was defrauded of ₹9.60 lakh by cyber criminals using fabricated email addresses, forged PDF documents, and a fake ₹2.11 crore Adani Group vendor contract. The business owner, Alpeshkumar Manikant Jha, filed a complaint leading the Ahmedabad cyber police to launch a formal investigation into the impersonation scam.",
+     "background": "Large conglomerates frequently face brand misuse where fraudsters solicit advance payments or deposits from vendors using falsified tender and contract documentation.",
+     "next": "Cyber police investigation and tracing of fraudulent bank transfers.",
+     "numbers": [
+      "₹9.60 lakh lost by event management firm",
+      "₹2.11 crore value of forged contract document"
+     ],
+     "views": [
+      "Gujarat Samachar reports Ahmedabad cyber police launched a probe into the fraudulent Adani vendor contract scheme"
+     ]
+    },
+    "evidence": "other",
+    "watch": "Police updates on cyber fraud perpetrator identification and potential brand protection measures.",
+    "terms": [
+     "vendor scam"
+    ],
+    "title": "Ahmedabad Event Firm Duped of ₹9.60 Lakh Over Fake ₹2.11 Crore Adani Group Contract",
+    "url": "https://english.gujaratsamachar.com/news/ahmedabad/ahmedabad-event-firm-duped-of-rs-960-lakh-over-fake-rs-211-crore-adani-group-contract-14037424282",
+    "source": "Gujarat Samachar",
+    "coverage": 2,
+    "also": [
+     {
+      "source": "The 420.in",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLXVqNUw0TjcwMFlhTUx0WVhKVXYzSWVfMHhrRFd0U3lNWmdjY2RBZlFCSWw0aWd4MmdxellpajJFZDZ4TERTTzdzSEMyclZIRkV3eFVKSUJpOGFqeS11U1ZuN0dIR0kxS0xJUElaUkl0YWNzWDFickdZTlZTVE52LVNCbER6ZGtTelZaQ0pFbVU2bVVjNzV2cS1wRnZlZw?oc=5"
+     }
+    ]
+   }
+  ],
+  "concept": {
+   "term": "Input Tax Credit (ITC)",
+   "explain": "Input Tax Credit allows a business to reduce the Goods and Services Tax (GST) it owes on final sales by deducting the tax it already paid on business inputs and raw materials. In large manufacturing sectors like cement, disputes often arise over whether specific purchases legally qualify for these deductions. Managing ITC compliance carefully is critical to avoid sudden tax penalty demands."
+  },
+  "question": {
+   "q": "How does Gujarat's City Gas Distribution Policy 2026 structurally benefit Adani Total Gas's financial metrics?",
+   "a": "The policy provides direct cash subsidies of up to ₹6,000 per household, lowering consumer switching costs and accelerating last-mile PNG adoption. Increased domestic connections alongside commercial CNG/LNG incentives expand total gas throughput volumes without requiring extra customer acquisition spend by Adani Total Gas."
+  }
+ },
+ {
   "date": "2026-12-27",
   "headline": "Adani Outperforms Peers in 2026 as Power Posts Record Profit and Legal Wins Mount",
   "summary": "The Adani Group added nearly ₹1.4 lakh crore in market capitalization in 2026, outperforming peers like Tata and Reliance. Key drivers include stellar financial results at Adani Power, Supreme Court validation of the Dharavi redevelopment contract, and robust defense of group cash flows by senior management.",
