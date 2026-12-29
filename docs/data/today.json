@@ -1,226 +1,278 @@
 {
- "headline": "Adani Group outperforms peers in 2026 market value as strategic expansion gains policy support",
- "summary": "Adani Group added nearly ₹1.4 lakh crore in market value in 2026, defying broader market declines seen by major Indian conglomerates. The group is poised for further strategic growth supported by upcoming federal aviation policy changes and Gujarat's new City Gas Distribution Policy. Meanwhile, corporate governance and administrative updates continue across subsidiaries, including tax appeals by Ambuja Cements.",
+ "headline": "Adani Group drives 2026 expansion with ₹45,400 crore deal spree and ₹7,500 crore bond plans",
+ "summary": "The Adani Group added ₹1.4 lakh crore in market value in 2026, fueled by ₹45,409 crore in acquisitions and new capital-raising plans. Meanwhile, political friction in Parliament over tribal land allocations and upcoming Nifty index rebalancing flows dominated market sentiment.",
  "stories": [
   {
-   "id": "f89f9387534c",
-   "company": "group",
-   "what": "Adani Group added nearly ₹1.4 lakh crore in market value in 2026, outperforming major peers on Dalal Street. In contrast, Tata, Reliance, and HDFC Group collectively lost over ₹10 lakh crore in market value during the same period.",
-   "why": "Demonstrates the group's market resilience driven by easing legal concerns, successful capital raising, and aggressive acquisitions.",
+   "id": "1d888e25fa6d",
+   "company": "apsez",
+   "what": "Gautam Adani's conglomerate pursued an acquisition spree worth over ₹45,000 crore in 2026, spanning European logistics, fuel storage, and infrastructure.",
+   "why": "Demonstrates the group's aggressive global and domestic diversification strategy, establishing it among India's top corporate dealmakers for the year.",
    "brief": {
-    "happened": "During 2026, the Adani Group added approximately ₹1.4 lakh crore to its total market value, standing out among India's top business houses on Dalal Street. The gains were propelled by three major factors: the resolution of key legal issues, extensive fundraising activities, and a series of strategic acquisitions executed by Gautam Adani's conglomerate throughout the year.",
-    "background": "The broader Indian stock market experienced substantial value erosion in 2026, with major rival conglomerates including Tata Group, Reliance Industries, and HDFC Group losing a combined market capitalization exceeding ₹10 lakh crore.",
-    "next": "The group continues to leverage its cash flows and capital structure for ongoing asset expansion.",
+    "happened": "The Adani Group executed major acquisitions totalling ₹45,409 crore in 2026, led by Adani Ports and Special Economic Zone and Adani Enterprises. The deals expanded the conglomerate's footprint into European logistics, real estate, electricity distribution infrastructure, and a bankrupt infrastructure company with a Formula One racing circuit. The expansion builds on long-term coastal dominance strategies spearheaded by leadership across core port and transport verticals.",
+    "background": "Since Karan Adani took over as CEO of APSEZ in 2016 to capture market share along India's coastline, the group has progressively scaled up its ambitions into international assets and multi-sector infrastructure integration.",
+    "next": "Integration of newly acquired European and domestic assets into the group's operational framework throughout 2027.",
     "numbers": [
-     "₹1.4 lakh crore added in market value by Adani Group in 2026",
-     "Over ₹10 lakh crore collectively lost by Tata, Reliance, and HDFC Group in 2026"
+     "₹45,409 crore in total acquisition value",
+     "11,000-kilometre Indian coastline baseline"
     ],
     "views": [
-     "The Economic Times reports three key factors—easing legal concerns, massive fundraising, and strategic acquisitions—helped Adani outperform major peers",
-     "BW Businessworld reports executive Jugeshinder Robbie Singh described recent stock sell-offs as a manufactured crisis backed by a strong cash engine"
+     "The Economic Times reports the group emerged among India's biggest corporate dealmakers in 2026 behind Sun Pharma and the Tata Group."
     ]
    },
    "evidence": "independent",
-   "watch": "Market sentiment and stock performance trajectory entering Q1 2027.",
+   "watch": "Execution and margin contributions from newly acquired overseas logistics assets.",
    "terms": [
-    "market capitalization",
-    "dalal street"
+    "APSEZ"
    ],
-   "title": "Adani Beats Tata & Reliance in 2026: What Went Right? - The Economic Times Video | ET Tv",
-   "url": "https://economictimes.indiatimes.com/news/videos/adani-beats-tata-reliance-in-2026-what-went-right/videoshow/137062072.cms",
+   "title": "From F1 circuit to European ports: Inside Gautam Adani's Rs 45,000 crore shopping spree in 2026",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-f1-circuit-to-european-ports-inside-gautam-adanis-rs-45000-crore-shopping-spree-in-2026/articleshow/137129294.cms",
    "source": "The Economic Times",
    "coverage": 2,
    "also": [
     {
-     "source": "Business Outreach Magazine",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vNWpwWlI3RkkwZld1U1hwenB0QWZEdGZIZGZkRFpQcEs3b1J2ZklDM2VIeW9lQm5MXzJpRXJlODBnVE1jNHFSRVc2MUs0dllUT2ZYYzlYX1RKQTRqZ3ltWEQ4d3NpZC1FVzdSRg?oc=5"
+     "source": "Republic World",
+     "url": "https://www.republicworld.com/initiatives/inside-karan-adani-s-long-term-maritime-vision-2026-12-28-144282"
     }
    ]
   },
   {
-   "id": "2d4d3318c60a",
-   "company": "airports",
-   "what": "India's Ministry of Civil Aviation is planning five major policy changes in 2027 to lower entry barriers for new airlines in a duopoly-dominated market. The move coincides with Adani Group's reported interest in entering the airline operational business.",
-   "why": "An airline business entry would complement Adani's current aviation portfolio of 8 airports, lounge operations, cargo handling, and jet manufacturing partnerships.",
+   "id": "6f3d0e2a2fd4",
+   "company": "group",
+   "what": "Adani Group added nearly ₹1.4 lakh crore in market value in 2026, with total valuation rising 9.74% to ₹15.71 lakh crore.",
+   "why": "Signals recovering investor confidence following relief in US legal proceedings, institutional fundraising, and large-scale acquisitions.",
    "brief": {
-    "happened": "The Ministry of Civil Aviation is preparing a policy overhaul for 2027, introducing five key regulatory modifications to help new domestic airlines launch and survive. Civil Aviation Minister Ram Mohan Naidu stated that India urgently needs more carrier options beyond current market leaders IndiGo and Air India. Adani Group has signaled intent to invest in operating airlines, building upon its existing aviation footprint.",
-    "background": "India's aviation sector operates largely as a duopoly dominated by IndiGo and Air India. Adani already operates 8 domestic airports, airport lounges, and cargo handling services, and has announced a partnership with Brazil's Embraer for domestic jet manufacturing.",
-    "next": "Ministry of Civil Aviation to formalize and announce the five policy modifications ahead of 2027.",
+    "happened": "Adani Group market capitalization grew by nearly ₹1.4 lakh crore in 2026, outperforming the broader stock market where competitors like Reliance, Tata, and HDFC saw capitalisation erosion. The group's valuation rose 9.74% to reach ₹15.71 lakh crore. Analysts attribute the rebound to relief in US legal proceedings, fresh institutional capital raises, and ₹45,409 crore in new acquisitions.",
+    "background": "The group faced severe valuation pressures in prior periods following short-seller allegations, prompting a deliberate pivot toward debt reduction, transparent disclosures, and core infrastructure asset delivery in airports, renewable energy, and data centres.",
+    "next": "Continued focus on execution across airports, renewable energy, infrastructure, and artificial intelligence data centres.",
     "numbers": [
-     "5 key policy changes proposed for 2027 aviation overhaul",
-     "8 airports currently operated by Adani Group"
+     "₹1.4 lakh crore added market value",
+     "9.74% valuation increase",
+     "₹15.71 lakh crore total market capitalization",
+     "₹45,409 crore in acquisitions"
     ],
     "views": [
-     "Business Today reports civil aviation policy changes in 2027 are designed to enable new airline survival",
-     "Civil Aviation Minister Ram Mohan Naidu stated India needs more airlines in its duopolistic market"
+     "Business Today reports that relief in US legal proceedings and institutional fundraising triggered the remarkable recovery."
     ]
    },
    "evidence": "independent",
-   "watch": "Official release of the 2027 aviation policy modifications by the Ministry of Civil Aviation.",
-   "terms": [
-    "duopoly"
-   ],
-   "title": "Adani impact? Indian aviation policy to see key changes in 2027 for new airlines' takeoff",
-   "url": "https://www.businesstoday.in/latest/economy/story/adani-impact-indian-aviation-policy-to-see-key-changes-in-2027-for-new-airlines-takeoff-575831-2026-12-28",
+   "watch": "Debt management and execution timelines on ambitious greenfield projects.",
+   "terms": [],
+   "title": "Adani Group's ₹1.4 Lakh Crore Comeback: What's Driving The Rally In 2026?",
+   "url": "https://www.businesstoday.in/bt-tv/whats-hot/video/adani-groups-rs1-4-lakh-crore-comeback-whats-driving-the-rally-in-2026-576009-2026-12-28",
    "source": "Business Today",
    "coverage": 1,
    "also": []
   },
   {
-   "id": "bb57e1bcd984",
-   "company": "atgl",
-   "what": "The Gujarat government launched the Gujarat City Gas Distribution Policy 2026, offering financial incentives up to ₹6,000 for households switching to PNG and promoting heavy-duty commercial CNG/LNG vehicles.",
-   "why": "Directly supports volume acceleration and network expansion for Adani Total Gas across its key authorized operating geographical areas in Gujarat.",
+   "id": "aba6803a5b33",
+   "company": "power",
+   "what": "Adani Group firms, including Adani Electricity Mumbai and Adani Power, are planning to raise ₹7,500 crore via bond sales in the fourth quarter.",
+   "why": "Highlights ongoing capital expenditure funding mechanisms and liquidity management through domestic and international debt markets.",
    "brief": {
-    "happened": "Gujarat rolled out the City Gas Distribution (Expansion and Promotion) Policy 2026 to expand piped natural gas (PNG) into every taluka across the state. The policy provides up to ₹6,000 in cash assistance for domestic households converting from LPG to PNG, while establishing direct incentives for heavy-duty commercial CNG and LNG transport adoption.",
-    "background": "Last-mile conversion friction and upfront infrastructure costs have historically slowed household and commercial transitions to natural gas. Authorized operators like Adani Total Gas stand to gain immediate volume tailwinds from government-subsidized conversions.",
-    "next": "Rollout of taluka-level PNG connection infrastructure by city gas distribution operators.",
+    "happened": "Adani Electricity Mumbai is targeting a debt issue of around ₹2,500 crore in early January, likely opting for maturities of 10 years and above. Adani Power is similarly planning a bond sale during the same quarter as part of a broader ₹7,500 crore group fundraising target. The Adani Group did not respond to a Reuters email seeking comment.",
+    "background": "The group routinely taps debt markets to refinance existing obligations, fund capital expenditure in power transmission and generation, and optimize its capital structure.",
+    "next": "Final pricing and launch of the Adani Electricity Mumbai bond issue in early January.",
     "numbers": [
-     "Up to ₹6,000 financial assistance per household for LPG to PNG conversion"
+     "₹7,500 crore total planned bond sales",
+     "₹2,500 crore targeted by Adani Electricity Mumbai",
+     "10-year and above maturity targeted"
     ],
     "views": [
-     "Sahi reports the policy provides direct tailwinds for authorized operators like Adani Total Gas by removing last-mile conversion friction"
-    ]
-   },
-   "evidence": "other",
-   "watch": "Quarterly PNG connection additions and CNG/LNG volume growth in Gujarat operating zones.",
-   "terms": [
-    "PNG",
-    "CNG",
-    "LNG"
-   ],
-   "title": "Adani Total Gas Set to Benefit as Gujarat Launches City Gas Distribution Policy 2026",
-   "url": "https://www.sahi.com/news/adani-total-gas-set-to-benefit-as-gujarat-launches-city-gas-distribution-policy-2026",
-   "source": "Sahi",
-   "coverage": 1,
-   "also": []
-  },
-  {
-   "id": "a03b5a713ce0",
-   "company": "cement",
-   "what": "Ambuja Cements received two GST demand orders totaling over ₹102 crore including tax demands, interest, and penalties for FY 2022-23. The company announced plans to appeal both orders.",
-   "why": "Highlights tax regulatory scrutiny over input tax credits, though the company expects no material impact on financial or operational activities.",
-   "brief": {
-    "happened": "Ambuja Cements Limited, an Adani Group entity, received two tax orders totaling over ₹102 crore for alleged irregularities in Input Tax Credit (ITC) availment and utilization during FY 2022-23. One order from the Assistant Commissioner of State Tax (Audit) in Ropar, Punjab, demands ₹68.85 crore in tax, a ₹6.88 crore penalty, and ₹21.23 crore in interest. Ambuja Cements confirmed it will file appeals against the orders.",
-    "background": "GST authorities routinely audit corporate Input Tax Credit claims across operational financial years. Ambuja Cements stated in regulatory filings that the legal challenge will not materially affect its operations or finances.",
-    "next": "Filing of formal tax appeals by Ambuja Cements before appellate GST authorities.",
-    "numbers": [
-     "₹102 crore total GST demand, penalty, and interest across two orders",
-     "₹68.85 crore tax demand from Ropar, Punjab audit authority",
-     "₹6.88 crore penalty imposed in Punjab order",
-     "₹21.23 crore interest charged in Punjab order"
-    ],
-    "views": [
-     "Ambuja Cements says it foresees no material impact on its financial, operational, or other activities",
-     "The Hans India reports Punjab tax authorities issued a ₹68.85 crore tax demand plus interest and penalties"
+     "The Hindu BusinessLine reports bankers stated Adani Electricity Mumbai is targeting an issue in early January and Adani Power is planning a sale during the quarter."
     ]
    },
    "evidence": "independent",
-   "watch": "Filing timelines and tribunal proceedings regarding the ₹102 crore GST appeal.",
-   "terms": [
-    "input tax credit",
-    "GST"
-   ],
-   "title": "Ambuja Cements gets GST orders involving ₹102 crore in tax & penalty; plans to file appeal",
-   "url": "https://www.thehindu.com/business/Industry/ambuja-cements-gets-gst-orders-involving-102-crore-in-tax-penalty-plans-to-file-appeal/article71860117.ece",
-   "source": "The Hindu",
-   "coverage": 11,
+   "watch": "Coupon rates and investor subscription levels for the upcoming bond issues.",
+   "terms": [],
+   "title": "Adani Group firms plan to raise ₹7,500 crore via bond sales in Q4",
+   "url": "https://www.thehindubusinessline.com/companies/adani-group-firms-plan-to-raise-7500-crore-via-bond-sales-in-q4/article71867612.ece",
+   "source": "The Hindu BusinessLine",
+   "coverage": 9,
    "also": [
     {
-     "source": "The Economic Times",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcVJoQjAyYjZFak5lTmE3SXZadHpQMlBCakRNMWVsOElhanJ6dTRkYUFfeEVvMlVxaVpEV3dEQ2RaRGpuUmRIdGR4b0U0LTM5ZTl3MjB4bUY0Y244WnhqT1BwVHBEQnItR25hMkdtTVlHVHd3dXI5d05JMzVqYzFHeGNfUUdUczgxdGdPNXBMcVBIdWZBT1REZHZjTVJYRnJVMWgtNWZrQWpwSnBUd3dCZWs3OFloa3VBSnk3MGpPYjJubERRSUM1RUNfal8wZmJhRE81M0g1NFBFbVdRTmh6ZzBJclAwVUNqc2pTaXZybHNCbjlTUl9WWdIB_gFBVV95cUxNRUQ2TnJvRlprZE9VWTRZWnQ0QTJ4c205ckpVNEQtaUJUNngtY3ktYnpJOEJwM0ROSjVTRUdCeWNObm52SHRPZldmQ3pyekI1QU50UmtUNUt3dHVOTUFPZWxDTlFSelRpbDB0cUFqWk5Nc0hwWGE2QlNpLTV3MjRsWHhlX0NKaURRcGhQQjNWYy12dlY2ZHJIZDRxcVdQV2NGUjkwdXhHSnNTQ1c5aFFRcE1wcV9JYmt1TFBQMjB5MFkwMlpzVElQMkZIY1BqTkoxUUxVNHZJSkEyQUl0Ylk3SnlKYXhvcU9rQkJmTDJRUlpiRHJzODFpVlh3VS15Zw?oc=5"
+     "source": "Business Standard",
+     "url": "https://www.business-standard.com/companies/news/adani-group-firms-eye-800-million-debt-raise-through-local-bond-sales-126122900268_1.html"
     },
     {
      "source": "BusinessLine",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMEkwOE9oXzJ6M3pTUmJTT2YzSkdyOXVLZFJwNnNVYWxBQWc2M3dHYUVjV3dYUHJPVTUxSjByYTVwc1NxaTZIVTJZYU12TTFpSTEyTmNCc2hhU1FRM0t4eG81bjJYVFdaeTFkZFdHOXBBdFhLUzJTMEJSVGh0RlFfUVVVXzM4ZHJDVGQ0MlBWUE1GTEJMRnJYUURMeTVjMGdaOUtpUnlRTWpyMy1MRWtvajJMYlVaa3RPeWN4YXJfZGpaazhCYzR0TWdjdEQ5RmxRTkxzT01mdmNYZkN4V2hUcHZmQzXSAesBQVVfeXFMTVFfXzNRdUg5aVh0c0NRV19MYUJpZUVMbU1leEE3cVEwVDhKVk5pVTg3T2Y3VUxXSHNhRmpfaDR2T2Z2SEZ0SG1qajhxclFDTVc5dGNXcVlHdWJHR2w2V0J6U2lQZkxPMHN5ek1BUXNPQmwwellIcjNBaDZCTDVoY1hWRlRWb3IybFQ5OG4yU2xMeHhmZW9OSWw3WmRPbDZRN2RZQWhpZTFoQmVyRXFwOC1QQ2ZrRzJJSVRqSlZKTDZNZjRvNEJPWHZsRlBocG4zWmZNdDdhVUo4R2dGWTh4NHV5YjRSVDZUWU9tRQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeVFVU1RxaTNPdjlobklaVk9tdzhBRjZGS0Y1dmN6cl9rZnBkM1B6UUtMdHpYdnFsYW1VZTVkLWExMHg0QnNpdGtwM3ZjVWNYQzE3SEVsdzhlRWJBR3RJbUJZUWFBR2RoUC1OMHQwdWF0dHg3NldTSWxob0xVX210VjFqeFE2NlEwWkNZMFV0YnhzQ3k4ZmdMSHVWc3FOclptS2NpOWd4aVRtWkR4OFlWbXVJWi1qdko2dlNrLWM4N3NySVRCbkFxa3BR0gHQAUFVX3lxTE1xYUNCNnByQTFhdDNRcDZlalhKLXBVampIOGZmX2Q0S3RrR3pJWEtfNnh3Q2x2am8wY3E4bVY0bkdpSEhnRnkxY3l4VGprZDNUSzhUbWdIX3dQSHVfVkZlLXNLQm9sWlVkbkpnQTk5cDJmM1lJbGV1TW5kMEh0cUQwSnZrWHR0cXBWdWxYNURJbkZCZUswLW41REoxdDEtdnhoQ2tVZXg5S3NJMHl1bFNDdnJSQS1xYjVNM0tLLXhlNXZMdXVxWnhhbWxVM2NDQ20?oc=5"
     },
     {
-     "source": "The Hans India",
-     "url": "https://www.thehansindia.com/business/ambuja-cements-gets-gst-orders-involving-rs-102-cr-in-tax-penalty-plans-to-file-appeal-1156043"
+     "source": "NewsBytes",
+     "url": "https://www.newsbytesapp.com/news/business/adani-group-plans-rs7500cr-bond-sales-in-early-2027/tldr"
     },
     {
-     "source": "Rediff Money",
-     "url": "https://money.rediff.com/news/market/ambuja-cements-to-appeal-rs-102-cr-gst-tax-penalty-orders/60838720261226"
+     "source": "marketscreener.com",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPS1hUb1pCdnkzODVQVGdrdmdWVE9WWUUxVlJuQ2s0QzlvVllCdU9DWGRIN3gtdzVVc2piUHZYRW91b2RrZFNYTWc1SHVKS1NhLWFNeExnQ3RpWTZJZEV4LVFTeG8yc0p2eFdyZWR0QmNheWI2RVdibm55V2YxTzljZThyMjJPSmFvWGU2aXhnMHlEX2pya3RnVGxJY3R5X2dfMWRSSFNEaHpRbHVhb1NabTJ3ZEwxdHZMZEhDZXpLWDdwSzZubU4wREVscVpscm5JTWxHS3NWYw?oc=5"
     }
    ]
   },
   {
-   "id": "2530bb0b56c0",
-   "company": "power",
-   "what": "Adani Power appointed Pragnesh Darji as its new Company Secretary and Compliance Officer, effective 28 December 2026.",
-   "why": "Fills a designated Key Managerial Personnel (KMP) role to maintain continuous corporate governance and secretarial compliance.",
+   "id": "54c1f8b2f06e",
+   "company": "cement",
+   "what": "Hindustan Construction Company secured a ₹375 crore contract from Ambuja Cements subsidiary to build a grinding unit in Maharashtra.",
+   "why": "Demonstrates continuous capacity expansion within the cement vertical to capture growing regional construction demand.",
    "brief": {
-    "happened": "Adani Power Limited's Board of Directors approved the appointment of Pragnesh Darji as Company Secretary and Compliance Officer on Monday, 28 December 2026. The decision followed recommendations from the board's Nomination and Remuneration Committee. Darji joins on a full-time employment basis as a designated Key Managerial Personnel (KMP) and Senior Management Personnel.",
-    "background": "Darji previously served in other roles within the Adani Group, providing internal continuity for statutory compliance and secretarial functions at Adani Power.",
-    "next": "Regulatory filings confirming KMP details with stock exchanges under SEBI guidelines.",
+    "happened": "Hindustan Construction Company announced it secured a ₹375 crore contract from Ambuja Concrete North Private Limited, a wholly owned subsidiary of Ambuja Cements. The contract covers end-to-end execution of civil, structural, mechanical, electrical, and instrumentation works for a cement grinding unit with an annual production capacity of 2.9 million tonnes at Kalyan in Maharashtra.",
+    "background": "Ambuja Cements, managed under the Adani portfolio, has been scaling up its manufacturing footprint across India to drive market share and cost efficiencies.",
+    "next": "Project mobilization and civil construction commencement at Kalyan, Maharashtra.",
     "numbers": [
-     "Effective date of appointment: 28 December 2026"
+     "₹375 crore contract value",
+     "2.9 million tonnes annual production capacity"
     ],
     "views": [
-     "Adani Power Board approved the recommendation of the Nomination and Remuneration Committee",
-     "PSU Connect reports the appointment strengthens senior-level governance and compliance continuity"
+     "HCC says the order is part of its strategy to expand its presence in private-sector industrial construction.",
+     "CNBCTV18 and Free Press Journal report the contract involves end-to-end execution including fire-fighting systems and equipment commissioning."
     ]
    },
-   "evidence": "other",
-   "watch": "Routine regulatory compliance filings signed by the new KMP.",
-   "terms": [
-    "KMP",
-    "corporate governance"
-   ],
-   "title": "Adani Power Appoints Pragnesh Darji as Company Secretary and Compliance Officer",
-   "url": "https://www.psuconnect.in/power-sector-news/adani-power-appoints-pragnesh-darji-as-company-secretary-and-compliance-officer/70055",
-   "source": "PSU Connect",
+   "evidence": "independent",
+   "watch": "Adherence to construction milestones for the Kalyan grinding plant.",
+   "terms": [],
+   "title": "HCC bags ₹375 crore contract from Adani Group's Ambuja Cements for Maharashtra project",
+   "url": "https://www.cnbctv18.com/market/stocks/hcc-share-price-bags-rs-375-crore-contract-from-adani-groups-ambuja-cements-for-maharashtra-project-20061672.htm",
+   "source": "CNBCTV18",
+   "coverage": 13,
+   "also": [
+    {
+     "source": "CNBC TV18",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVXRwSFI3YlZCa3B6ZHg5V1RhVm1KYS03LTJ5UVo4d1lCQVM3cWZHOGJoS1Q2ekpFTWk4RnpGSlJJTlNmV1oxQjBpWEd1eVk5N28zMHk3VEF6eW9GbFo4MUxKTmVDZ1JBNWQxLVVZQk9yYWJyU1lDYUVXOGRCVGNCcFVMRkk0b2RsLTFDVV92bzhwUGVGQUdfSEVpV2JjM004YWprU0QtX01Db0tDUlAwSHJHRW9uV3JCc1RrcmtjUEtUdG1LOWtiUGpYVjhRcXN4b3ZoazM0S19fZG53d21obzl2dEpGZ9IB6wFBVV95cUxPWng1VWdTM0NTRWtFVF9YVnU0TEZELWg2UTFKRm9tbjNCcWIxZmEyQklyNnVtbU1scFRWd0p5azNJWG9FajI2NTZmZ2VhNnFLSzFZcXpZb3NGZDhNZG9ncTM4WE5jRHFOVUw2c0tLNDU0RnZpaEdsbGlpTWtiTWdMU2FFaWItQmM4aU9aNjZMZWl3cVhFdXdzb19FWkpOYndnLVZud1BUc01tZ3VPa29wRjdRdmt5d3dETHh5R0p1d1VLcXNoWS0tOGdEZVZCOHFUUWFMMHdLZ0ZfM0lPaHFIbjhtdkNIeXFxaUZF?oc=5"
+    },
+    {
+     "source": "ET Manufacturing",
+     "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNYzhGazNQMHJrYklYUnRPLWNsc0wxalpUbkI2Yk1jUjJyM1hVUmhiek5RZ01nbXotdjhXSUduTnFlcHhfTHVabmw5Sm9WMnN4bTdRLW9xdjd0VW1ha3NOVzI3di1XcEFhdFEyMTYyVllqVlpmQ0luRlY3ZFM2bTBFdzFfang1ek12WWwtOTlvb243bGRLOEd2SUxmdEdGOU92TUtlc0tnVDBMUHJJVGQtakJsLVQ2X0pKT1ZReWl5ano3bndDdE1qZ2loQXVJME15U0N1QUJvUnRZVV9tS2dQNUxDLUt5SW9UbzhQS2VQX3NVbk1WMzc5Z0pIdTRRbVYwNWgwQWtxWjhkckpsbFdKVlJjd9IB3AFBVV95cUxQSG1feXBRdEhHNndnbHo4TEhXU2pkbkpXWkozbjJFay15WTlYMDd3YkFFRHJBRm16dTNtY3pqeWp1VnNUV2l0SjUycUN5bXR2cjAxYXZySWo5ZWp0aE1Zc2tCSVdNSFJjMVZiZm9VbXJXbFNOaE1XVl9CaS1ma3pfY2IwMXRacGtXNHphOUI4YkVGcmNBVWV6OTRBeEpQODZkdEMyUGlKUlFmbEs5TGNnRzlubnpkUm41WXZIeVRNQ29VbHNsOWg2TXZaME11enNKeElLenFSek5INXQ1?oc=5"
+    },
+    {
+     "source": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/business/hcc-bags-375-crore-order-from-adani-group-expands-industrial-construction-footprint"
+    },
+    {
+     "source": "Business Upturn",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPck84cFF2RlJzcWZ5dFlsRm5qdDdSUWpuNG9pTXZYNi1BbXp1R2haOURuTlV0V1ZyMGxGT0ptNjlXbU5tY05jTGFjMHZJektDMTAyRy1pallwT0FfQ2RVc3IxZUFpQWN2enVMWHIyRU1DSXZnYlg2blpKUXFWVldXRHF1bjNpbUVLWlZISDRocS1BdE92TVdQdEZMUlp2ME9YWTBMcnVPSGJsYlFHS3JjWjR2VmN0X3BnVWRsbDY0NGxPc1k1VmRzWVZmenhiUzI3QTRWeFNDRHRjX2tTODdURjdqRTczejZiSlc2UHRMY2U4UU96TUZn?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "d165f8d0e171",
+   "company": "apsez",
+   "what": "Adani Ports and Special Economic Zone will impose new gateway and security fees at Mundra port starting 15 January 2027.",
+   "why": "Directly impacts trade logistics costs and revenue generation at the group's flagship commercial port facility.",
+   "brief": {
+    "happened": "APSEZ announced the introduction of new gateway and security fees applicable to export and import containers handled at Mundra port, taking effect from 15 January 2027. Market analysts note the charges are expected to increase logistics costs for the trading community utilizing the port gateway.",
+    "background": "Mundra port serves as India's largest private commercial port and acts as the primary operational anchor for APSEZ's maritime network.",
+    "next": "Implementation of the new fee schedule on 15 January.",
+    "numbers": [
+     "15 January 2027 implementation date"
+    ],
+    "views": [
+     "ET Infra reports the new gateway and security fees will apply to export and import containers, increasing logistics costs for the trade."
+    ]
+   },
+   "evidence": "independent",
+   "watch": "Customer feedback and volume impacts following the fee implementation.",
+   "terms": [],
+   "title": "APSEZ to impose new levies at Mundra port from 15 January",
+   "url": "https://infra.economictimes.indiatimes.com/amp/news/ports-shipping/apsez-to-impose-new-levies-at-mundra-port-from-15-january/137129771",
+   "source": "ET Infra",
    "coverage": 1,
    "also": []
   },
   {
-   "id": "5cbdd4be65cc",
-   "company": "group",
-   "what": "Ahmedabad cyber police launched an investigation after an event management firm was defrauded of ₹9.60 lakh through forged documents impersonating a ₹2.11 crore Adani Group vendor contract.",
-   "why": "Underscores operational and reputational risks associated with third-party brand impersonation and vendor fraud schemes.",
+   "id": "e48203ffbbfc",
+   "company": "power",
+   "what": "Dalal Street is preparing for portfolio rebalancing on December 30, with Adani Power facing potential passive selling outflows.",
+   "why": "Index rebalancing triggers short-term stock price volatility and passive fund adjustments across listed Adani entities.",
    "brief": {
-    "happened": "Ahmedabad event management company TRIO EVENTS was defrauded of ₹9.60 lakh by cyber criminals using fabricated email addresses, forged PDF documents, and a fake ₹2.11 crore Adani Group vendor contract. The business owner, Alpeshkumar Manikant Jha, filed a complaint leading the Ahmedabad cyber police to launch a formal investigation into the impersonation scam.",
-    "background": "Large conglomerates frequently face brand misuse where fraudsters solicit advance payments or deposits from vendors using falsified tender and contract documentation.",
-    "next": "Cyber police investigation and tracing of fraudulent bank transfers.",
+    "happened": "The December 30 rebalancing of Nifty indices is set to trigger passive buying and selling across multiple stocks. Adani Power is among the prominent names staring at sizeable outflows alongside BSE and Hindalco, driven by periodic index weight adjustments.",
+    "background": "Index providers periodically review stock compositions based on free-float market capitalization, liquidity, and trading volumes, causing institutional funds to rebalance portfolios.",
+    "next": "Execution of index-linked trades during the December 30 session.",
     "numbers": [
-     "₹9.60 lakh lost by event management firm",
-     "₹2.11 crore value of forged contract document"
+     "30 December rebalancing date"
     ],
     "views": [
-     "Gujarat Samachar reports Ahmedabad cyber police launched a probe into the fraudulent Adani vendor contract scheme"
+     "The Economic Times reports that BSE, Hindalco, and Adani Power are staring at sizeable outflows during the index reshuffle based on Nuvama estimates."
     ]
    },
-   "evidence": "other",
-   "watch": "Police updates on cyber fraud perpetrator identification and potential brand protection measures.",
-   "terms": [
-    "vendor scam"
-   ],
-   "title": "Ahmedabad Event Firm Duped of ₹9.60 Lakh Over Fake ₹2.11 Crore Adani Group Contract",
-   "url": "https://english.gujaratsamachar.com/news/ahmedabad/ahmedabad-event-firm-duped-of-rs-960-lakh-over-fake-rs-211-crore-adani-group-contract-14037424282",
-   "source": "Gujarat Samachar",
+   "evidence": "independent",
+   "watch": "Volume spikes and price action during the index rebalancing session.",
+   "terms": [],
+   "title": "Nifty rejig tomorrow: 4 days of trading volume in one session? BSE, Hindalco, Adani Power to face selling",
+   "url": "https://m.economictimes.com/markets/stocks/news/nifty-rejig-tomorrow-4-days-of-trading-volume-in-one-session-bse-hindalco-adani-power-to-face-selling-pressure/articleshow/137127581.cms",
+   "source": "The Economic Times",
+   "coverage": 1,
+   "also": []
+  },
+  {
+   "id": "f9e2b973f3b3",
+   "company": "airports",
+   "what": "Navi Mumbai International Airport completed its first year of commercial operations, handling rising passenger and cargo traffic.",
+   "why": "Marks a major milestone in the group's airport infrastructure portfolio execution and regional connectivity expansion.",
+   "brief": {
+    "happened": "Navi Mumbai International Airport marked its first year of operations following its launch on Christmas Day 2025 with an IndiGo flight to Hyderabad. Operating as a public-private partnership where Adani Airport Holdings Limited subsidiary Mumbai International Airport Limited holds 74 percent and CIDCO holds 26 percent, the airport has expanded to handle international services such as an Air India Express flight to Abu Dhabi launched in July 2026.",
+    "background": "The greenfield airport was developed to relieve congestion at the existing Mumbai Chhatrapati Shivaji Maharaj International Airport and capture surging air traffic in western India.",
+    "next": "Further infrastructure scaling and addition of international carrier routes.",
+    "numbers": [
+     "74% stake held by Adani subsidiary MIAL",
+     "26% stake held by CIDCO",
+     "4,000 passengers handled on day one across 35 flights"
+    ],
+    "views": [
+     "India Today reports NMIA can now focus on putting in place infrastructure needed to handle increasing passenger and cargo traffic as it completes one year of operations."
+    ]
+   },
+   "evidence": "independent",
+   "watch": "Passenger throughput growth and cargo facility utilization rates.",
+   "terms": [],
+   "title": "Why Mumbai airport's Terminal 1 plan is a relief for foreign carriers, Navi Mumbai airport",
+   "url": "https://www.indiatoday.in/india-today-insight/story/why-mumbai-airports-terminal-1-plan-is-a-relief-for-foreign-carriers-navi-mumbai-airport-3070356-2026-12-28",
+   "source": "India Today",
    "coverage": 2,
    "also": [
     {
-     "source": "The 420.in",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLXVqNUw0TjcwMFlhTUx0WVhKVXYzSWVfMHhrRFd0U3lNWmdjY2RBZlFCSWw0aWd4MmdxellpajJFZDZ4TERTTzdzSEMyclZIRkV3eFVKSUJpOGFqeS11U1ZuN0dIR0kxS0xJUElaUkl0YWNzWDFickdZTlZTVE52LVNCbER6ZGtTelZaQ0pFbVU2bVVjNzV2cS1wRnZlZw?oc=5"
+     "source": "PropNewsTime",
+     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNc1NKaEZITGxhZlp6eEZ4dU1ENjJNX2J2U1lPU2h5SVNwNWxhV05xX3A2Zl9UaFRDSmFYUUIySC04RG9IQlJ6ZUxGa09HcGhXbjVfbXFNYVBnUlNMWGdNRTNEQWktcGZtODFUSFdMZjYtX0RDclQtMmxtS1l4U08tYUFZdGtLV0hub3l5QnExZUNkbVdTVFVmeXdvNnpSUDVZQnpmNFpkWWZfdU1McThRdmxSb000SWM0TmJQMVNqR3FwMjZ2N25aUV9FR3MyXzlDeUtYZXIzZ3gyQ3ZSNjd3RWdxbndIYjhnQ1B4M1ZxalpOU0pSUU5CaGVKVHNjQW9WOW0zVS1vcFdjM1lneUdv?oc=5"
     }
    ]
+  },
+  {
+   "id": "e60a5b0719d0",
+   "company": "group",
+   "what": "Parliamentary Affairs Minister Kiren Rijiju challenged Rahul Gandhi in Lok Sabha to authenticate claims regarding industrial land allocations to Gautam Adani.",
+   "why": "Reflects ongoing political scrutiny and public debate regarding corporate land use and infrastructure project approvals.",
+   "brief": {
+    "happened": "During a Lok Sabha debate on tribal rights, a political confrontation erupted after opposition leader Rahul Gandhi alleged that 1.5 lakh acres of tribal land had been allocated to Gautam Adani. Parliamentary Affairs Minister Kiren Rijiju strongly rejected the allegation and demanded that Gandhi authenticate the figures before making the claim in the House. Gandhi maintained his position, stating the land transfers formed part of discussions on tribal displacement.",
+    "background": "Corporate land acquisition for industrial, mining, and energy projects frequently intersects with national political debates surrounding tribal rights and environmental clearances.",
+    "next": "Potential parliamentary follow-up or documentation submissions regarding the challenged claims.",
+    "numbers": [
+     "1.5 lakh acres of land referenced in political exchange"
+    ],
+    "views": [
+     "The New Indian Express reports Kiren Rijiju challenged Rahul Gandhi to substantiate his claim, while Gandhi insisted the statement was factual."
+    ]
+   },
+   "evidence": "independent",
+   "watch": "Any formal parliamentary filings or retractions concerning the land figures.",
+   "terms": [],
+   "title": "Rijiju challenges Rahul Gandhi to authenticate his claim that '1.5 lakh acres of tribal land went to Adani'",
+   "url": "https://www.newindianexpress.com/india/2026/Dec/28/rijiju-challenges-rahul-gandhi-to-authenticate-his-claim-that-15-lakh-acres-of-tribal-land-went-to-adani",
+   "source": "The New Indian Express",
+   "coverage": 1,
+   "also": []
   }
  ],
  "concept": {
-  "term": "Input Tax Credit (ITC)",
-  "explain": "Input Tax Credit allows a business to reduce the Goods and Services Tax (GST) it owes on final sales by deducting the tax it already paid on business inputs and raw materials. In large manufacturing sectors like cement, disputes often arise over whether specific purchases legally qualify for these deductions. Managing ITC compliance carefully is critical to avoid sudden tax penalty demands."
+  "term": "Free-Float Market Capitalization",
+  "explain": "Free-float market capitalization measures the value of a corporation's shares readily available for public trading in the open market, excluding locked-in shares held by promoters, governments, or insiders. Index providers like the National Stock Exchange use this metric to determine index weightings and periodic rebalancings. When an index adjusts its constituents, passive funds tracking that index must buy or sell shares proportional to the free-float changes, directly influencing short-term trading volumes and share price movements."
  },
  "question": {
-  "q": "How does Gujarat's City Gas Distribution Policy 2026 structurally benefit Adani Total Gas's financial metrics?",
-  "a": "The policy provides direct cash subsidies of up to ₹6,000 per household, lowering consumer switching costs and accelerating last-mile PNG adoption. Increased domestic connections alongside commercial CNG/LNG incentives expand total gas throughput volumes without requiring extra customer acquisition spend by Adani Total Gas."
+  "q": "With APSEZ expanding its global footprint through ₹45,400 crore in deals and introducing new port fees at Mundra, how do these international acquisitions affect our capital allocation strategy relative to domestic coastal dominance?",
+  "a": "Our international acquisitions allow us to diversify revenue streams into developed European logistics and port assets, while domestic tariff adjustments like the Mundra gateway fees protect operating margins against rising logistics inflation. Balancing overseas expansion with domestic cash-generating assets ensures sustainable capital recycling across the entire infrastructure portfolio."
  },
- "script": "Good morning, Aashish. Here is your Adani briefing for Monday, 28 December. The overall theme today centers on market resilience and regulatory tailwinds across the group portfolio. In stock performance, Adani Group outperformed major domestic peers in 2026 by adding nearly 1.4 lakh crore rupees in market value. The Economic Times reports that this market capitalization gain came while major business groups like Tata, Reliance, and HDFC collectively lost over 10 lakh crore rupees in market value. The group's momentum was aided by easing legal concerns, robust capital raising, and key strategic acquisitions over the past year. In aviation, Business Today reports that the Ministry of Civil Aviation is preparing a major policy overhaul for 2027 involving five key changes to help new airlines survive in India's duopolistic market. Civil Aviation Minister Ram Mohan Naidu highlighted the need for more carriers beyond IndiGo and Air India. This regulatory shift aligns directly with Adani Group's stated interest in entering airline operations to complement its 8 existing airports, lounges, cargo services, and jet manufacturing venture with Embraer. For city gas distribution, Sahi reports that the Gujarat government introduced the Gujarat City Gas Distribution Policy 2026. The policy provides financial assistance of up to 6,000 rupees for domestic households transitioning from LPG to PNG while offering incentives for heavy-duty commercial CNG and LNG transport. This regulatory push removes customer conversion friction, driving higher gas volumes for authorized operators like Adani Total Gas Limited, ATGL. Moving to cement, The Hindu reports that Ambuja Cements Limited plans to appeal two GST demand orders totaling over 102 crore rupees in tax demands, penalties, and interest for fiscal year 2023. This includes a demand from tax authorities in Ropar, Punjab, for 68.85 crore rupees in tax, 6.88 crore rupees in penalties, and 21.23 crore rupees in interest over input tax credit claims. Ambuja Cements stated that it expects no material impact on its operational or financial activities. In corporate appointments, PSU Connect reports that Adani Power Limited named Pragnesh Darji as its new Company Secretary and Compliance Officer, effective today, filling a key managerial personnel role. Finally, Gujarat Samachar reports that cyber police in Ahmedabad have opened a probe after a local event firm was cheated of 9.60 lakh rupees via a fake 2.11 crore rupee Adani Group vendor contract using forged emails and PDFs. Today's business concept is Input Tax Credit, or ITC. It is a mechanism under GST allowing companies to deduct taxes paid on input purchases from the tax owed on output sales. A sharp question your team might ask today: How does Gujarat's new City Gas Distribution policy improve revenue growth for Adani Total Gas? The key is that state conversion subsidies up to 6,000 rupees directly drive last-mile customer adoption and increase gas sales volume without raising customer acquisition costs.",
- "_model": "gemini-3.6-flash",
- "date": "2026-12-28",
- "generated": "2026-12-28T13:33:43.193242+05:30",
+ "script": "Good morning, Aashish. Here is your Adani briefing for Tuesday, 29 December. We begin with a look at the group's robust trajectory over the past year. The Economic Times reports that the Adani Group emerged among India's top corporate dealmakers in 2026, executing acquisitions worth over ₹45,400 crore across European logistics, fuel storage, and infrastructure. Business Today adds that this momentum helped the group add nearly ₹1.4 lakh crore in market value this year, pushing total valuation to ₹15.71 lakh crore, supported by relief in US legal proceedings and fresh institutional fundraising. In financing news, The Hindu BusinessLine reports that Adani Group firms are targeting ₹7,500 crore through bond sales in the fourth quarter, with Adani Electricity Mumbai planning a ₹2,500 crore issue in early January with maturities exceeding 10 years. In the cement vertical, CNBCTV18 and Free Press Journal report that Hindustan Construction Company secured a ₹375 crore contract from Ambuja Cements subsidiary Ambuja Concrete North Private Limited to construct a 2.9 million tonne grinding unit at Kalyan in Maharashtra. For port operations, ET Infra reports that Adani Ports and Special Economic Zone, or A-P-S-E-Z, will impose new gateway and security fees at Mundra port starting 15 January, which is expected to impact trade logistics costs. In the power sector, The Economic Times notes that Adani Power is facing potential passive selling outflows as part of the Nifty index rebalancing scheduled for December 30. In aviation, India Today highlights that Navi Mumbai International Airport has completed its first year of commercial operations since its launch on Christmas Day 2025, operating as a joint venture where Mumbai International Airport Limited holds a 74 percent stake. Finally, on the political front, The New Indian Express covers a heated exchange in Lok Sabha where Parliamentary Affairs Minister Kiren Rijiju challenged opposition claims regarding industrial land allocations. Today's news illustrates the concept of Free-Float Market Capitalization, which determines index weightings and drives passive fund flows during portfolio rebalancing. To wrap up, here is a sharp question for you to ponder: With APSEZ expanding globally through major acquisitions and introducing new port fees at Mundra, how do these international deals affect our capital allocation strategy relative to domestic coastal dominance? Have a productive day ahead.",
+ "_model": "gemini-3.5-flash-lite",
+ "date": "2026-12-29",
+ "generated": "2026-12-29T13:47:59.441853+05:30",
  "counts": {
-  "fresh": 16,
-  "archive": 1006
+  "fresh": 36,
+  "archive": 1036
  }
 }

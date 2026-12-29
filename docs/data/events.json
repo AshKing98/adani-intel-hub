@@ -1,16 +1,6 @@
 {
- "generated": "2026-12-28T13:37:13.363114+05:30",
+ "generated": "2026-12-29T13:50:29.427272+05:30",
  "items": [
-  {
-   "date": "2026-10-29",
-   "title": "Ambuja / ACC / Orient: results (period ended September 2026)",
-   "company": "cement",
-   "kind": "results",
-   "detail": "Ambuja Cements Limited has informed the Exchange about Board Meeting to be held on 29-Oct-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Half Yearly ended September 2026 .",
-   "source": "NSE",
-   "url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_1235_WebXMLFile_20261008_191758800.xml",
-   "past": true
-  },
   {
    "date": "2026-12-15",
    "approx": true,
@@ -21,6 +11,16 @@
    "source": "Ambuja Q2 FY27 investor deck",
    "url": "https://www.ambujacement.com/-/media/Project/AmbujaLimited/Investor/Investor-Presentations/ACL_Investor-Presentation-1.ashx",
    "past": true
+  },
+  {
+   "date": "2027-01-20",
+   "title": "Adani Power: results",
+   "company": "power",
+   "kind": "results",
+   "detail": "To consider and approve the financial results for the period ended December 31, 2026",
+   "source": "NSE",
+   "url": "https://nsearchives.nseindia.in/corporate/ADANIPOWER_28122026211221_APLQ3BMIntimation28122026.pdf",
+   "past": false
   },
   {
    "date": "2027-01-31",

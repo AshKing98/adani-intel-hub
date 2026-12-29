@@ -217,6 +217,14 @@
  ],
  "debt-funding": [
   {
+   "id": "aba6803a5b33",
+   "title": "Adani Group firms plan to raise ₹7,500 crore via bond sales in Q4",
+   "source": "The Hindu BusinessLine",
+   "tier": "independent",
+   "date": "2026-12-28T19:21:00+05:30",
+   "url": "https://www.thehindubusinessline.com/companies/adani-group-firms-plan-to-raise-7500-crore-via-bond-sales-in-q4/article71867612.ece"
+  },
+  {
    "id": "faf87fbce28f",
    "title": "GQG Sells $1 Bn Stake In Adani Enterprises",
    "source": "BW Businessworld",
@@ -271,17 +279,25 @@
    "tier": "independent",
    "date": "2026-12-21T14:19:21+05:30",
    "url": "https://www.thehindubusinessline.com/markets/stock-markets/adani-enterprises-slides-after-large-block-deal/article71840475.ece"
-  },
-  {
-   "id": "533e0e2bc5e9",
-   "title": "Adani Enterprises bond: Earn fixed return of 8.80% annually; check interest income on ₹1 lakh, 2 lakh investments",
-   "source": "Livemint",
-   "tier": "independent",
-   "date": "2026-12-21T11:55:57+05:30",
-   "url": "https://www.livemint.com/market/stock-market-news/adani-enterprises-bond-earn-fixed-return-of-8-80-annually-check-interest-income-on-rs-1-lakh-2-lakh-investments-11797833471200.html"
   }
  ],
  "business-moves": [
+  {
+   "id": "6f3d0e2a2fd4",
+   "title": "Adani Group's ₹1.4 Lakh Crore Comeback: What's Driving The Rally In 2026?",
+   "source": "Business Today",
+   "tier": "independent",
+   "date": "2026-12-29T11:39:31+05:30",
+   "url": "https://www.businesstoday.in/bt-tv/whats-hot/video/adani-groups-rs1-4-lakh-crore-comeback-whats-driving-the-rally-in-2026-576009-2026-12-28"
+  },
+  {
+   "id": "1d888e25fa6d",
+   "title": "From F1 circuit to European ports: Inside Gautam Adani's Rs 45,000 crore shopping spree in 2026",
+   "source": "The Economic Times",
+   "tier": "independent",
+   "date": "2026-12-29T04:29:00+05:30",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-f1-circuit-to-european-ports-inside-gautam-adanis-rs-45000-crore-shopping-spree-in-2026/articleshow/137129294.cms"
+  },
   {
    "id": "4e00609b492d",
    "title": "Adani beats Tata and Reliance in 2026 stock market race with Rs 1.4 lakh crore wealth surge",
@@ -329,22 +345,6 @@
    "tier": "independent",
    "date": "2026-12-08T22:00:23+05:30",
    "url": "https://www.cnbctv18.com/business/top-10at10-adani-powers-usd-1-billion-stake-sale-starlink-roadblock-scotch-tariff-tensions-20050844.htm"
-  },
-  {
-   "id": "4a966fc4b31a",
-   "title": "Adani Ports looks to acquisitions as growth pace moderates",
-   "source": "Mint",
-   "tier": "independent",
-   "date": "2026-12-08T05:02:00+05:30",
-   "url": "https://www.livemint.com/market/mark-to-market/adani-ports-acquisitions-evos-deal-karanja-terminal-cargo-growth-11796711547767.html"
-  },
-  {
-   "id": "ef08be21cb25",
-   "title": "MUFG looks to syndicate Adani loan for Evos B V buy",
-   "source": "The Economic Times",
-   "tier": "independent",
-   "date": "2026-12-02T00:52:17+05:30",
-   "url": "https://www.newsbytesapp.com/news/business/mufg-seeks-16-banks-for-eur28bn-adani-ports-evos-bv/tldr"
   }
  ]
 }

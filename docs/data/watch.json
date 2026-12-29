@@ -1,7 +1,7 @@
 {
  "pages": {
   "leadership": {
-   "hash": "131fa610011a1d6a34606231c69ac167079af83f",
+   "hash": "3b6276303c027610c2cbc243784e09ac9a00d18c",
    "lines": [
     "Our Leadership",
     "We are a team of over 48,000 people across the globe, working for a common purpose. We are led by one of India&#39;s most visionary chairmen, supported by a talented and experienced management team.",
@@ -20,6 +20,8 @@
     "Executive Director, Adani Green Energy Ltd",
     "Jeet Adani",
     "Director, Adani Airport Holdings Limited",
+    "Srushti Adani",
+    "Director, Adani Digital Labs",
     "Samir Vora",
     "Executive Director, Adani Australia",
     "Pranav Vora",
@@ -50,7 +52,7 @@
     "Vneet S Jaain",
     "Managing Director, AGEL and CEO Adani New Industries Limited"
    ],
-   "checked": "2026-12-28T13:37:06.461360+05:30"
+   "checked": "2026-12-29T13:50:22.883373+05:30"
   },
   "investors": {
    "hash": "13ae5eb5350d5a0efd71b3aec3fe3604e10379fb",
@@ -67,10 +69,20 @@
     "NDTV Ltd",
     "Orient Cement Ltd"
    ],
-   "checked": "2026-12-28T13:37:08.023040+05:30"
+   "checked": "2026-12-29T13:50:24.196551+05:30"
   }
  },
  "events": [
+  {
+   "page": "leadership",
+   "url": "https://www.adani.com/about-us/leadership",
+   "date": "2026-12-29",
+   "added": [
+    "Director, Adani Digital Labs",
+    "Srushti Adani"
+   ],
+   "removed": []
+  },
   {
    "page": "leadership",
    "url": "https://www.adani.com/about-us/leadership",
