@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T13:50:29.427272+05:30",
+ "generated": "2026-12-30T13:26:49.273423+05:30",
  "items": [
   {
    "date": "2026-12-15",
@@ -13,13 +13,23 @@
    "past": true
   },
   {
+   "date": "2027-01-19",
+   "title": "Adani Energy Solutions: results (period ended December 2026)",
+   "company": "aesl",
+   "kind": "results",
+   "detail": "ADANI ENERGY SOLUTIONS LIMITED has informed the Exchange about Board Meeting to be held on 19-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+   "source": "NSE",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_12931_WebXMLFile_20261229_173324814.xml",
+   "past": false
+  },
+  {
    "date": "2027-01-20",
-   "title": "Adani Power: results",
+   "title": "Adani Power: results (period ended December 2027)",
    "company": "power",
    "kind": "results",
-   "detail": "To consider and approve the financial results for the period ended December 31, 2026",
+   "detail": "ADANI POWER LIMITED has informed the Exchange about Board Meeting to be held on 20-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2027 .",
    "source": "NSE",
-   "url": "https://nsearchives.nseindia.in/corporate/ADANIPOWER_28122026211221_APLQ3BMIntimation28122026.pdf",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_2901_WebXMLFile_20261229_155148197.xml",
    "past": false
   },
   {

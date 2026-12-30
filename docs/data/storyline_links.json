@@ -59,14 +59,6 @@
    "tier": "independent",
    "date": "2026-12-01T04:12:00+05:30",
    "url": "https://www.livemint.com/industry/energy/adani-khavda-grid-disturbance-chinese-firm-tbea-equipment-failure-11796093988953.html"
-  },
-  {
-   "id": "3a3d5174d94f",
-   "title": "Inside the Khavda power grid scare: When 17 lines tripped in 16 seconds",
-   "source": "Business Standard",
-   "tier": "independent",
-   "date": "2026-11-29T23:18:12+05:30",
-   "url": "https://www.business-standard.com/industry/news/inside-the-khavda-power-grid-scare-when-17-lines-tripped-in-16-seconds-126112900853_1.html"
   }
  ],
  "hindenburg-sebi": [
@@ -217,11 +209,11 @@
  ],
  "debt-funding": [
   {
-   "id": "aba6803a5b33",
-   "title": "Adani Group firms plan to raise ₹7,500 crore via bond sales in Q4",
-   "source": "The Hindu BusinessLine",
+   "id": "53499d4038b0",
+   "title": "Adani Group firms eye $800 million debt raise through local bond sales",
+   "source": "Business Standard",
    "tier": "independent",
-   "date": "2026-12-28T19:21:00+05:30",
+   "date": "2026-12-29T03:26:00+05:30",
    "url": "https://www.thehindubusinessline.com/companies/adani-group-firms-plan-to-raise-7500-crore-via-bond-sales-in-q4/article71867612.ece"
   },
   {
@@ -291,6 +283,14 @@
    "url": "https://www.businesstoday.in/bt-tv/whats-hot/video/adani-groups-rs1-4-lakh-crore-comeback-whats-driving-the-rally-in-2026-576009-2026-12-28"
   },
   {
+   "id": "38ebf1a7b2ea",
+   "title": "Adani Ports plans $10-bn expansion, eyes global logistics play",
+   "source": "The Financial Express",
+   "tier": "independent",
+   "date": "2026-12-29T10:21:00+05:30",
+   "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/adani-ports-stock-sets-usd-10-billion-expansion-plan-through-2030/70709367"
+  },
+  {
    "id": "1d888e25fa6d",
    "title": "From F1 circuit to European ports: Inside Gautam Adani's Rs 45,000 crore shopping spree in 2026",
    "source": "The Economic Times",
@@ -337,14 +337,6 @@
    "tier": "independent",
    "date": "2026-12-11T12:46:18+05:30",
    "url": "https://propnewstime.com/latestnewsstories/NDIyODY\\u003d/adani-ports-gets-nclt-approval-to-acquire-karanja-terminal-plans-inr-2-000-crore-investment"
-  },
-  {
-   "id": "44f2b3d1be36",
-   "title": "Top 10@10: Adani Power’s $1 billion stake sale, Starlink roadblock, Scotch tariff tensions",
-   "source": "CNBC TV18",
-   "tier": "independent",
-   "date": "2026-12-08T22:00:23+05:30",
-   "url": "https://www.cnbctv18.com/business/top-10at10-adani-powers-usd-1-billion-stake-sale-starlink-roadblock-scotch-tariff-tensions-20050844.htm"
   }
  ]
 }
