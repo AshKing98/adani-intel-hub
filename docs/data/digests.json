@@ -1,5 +1,326 @@
 [
  {
+  "date": "2026-12-31",
+  "headline": "Adani expands wind, data centres, and supply chains while managing operational and political friction",
+  "summary": "Adani New Industries secured MNRE listing for its 5 MW turbine backed by 1 GW of orders, while AdaniConneX received an additional Rs 600 crore in JV funding. Concurrently, the group is navigating resistance from foreign airlines at Navi Mumbai Airport and formally refuted political allegations regarding land allotments.",
+  "stories": [
+   {
+    "id": "09b54788d896",
+    "company": "ael",
+    "what": "Adani Wind's MWL-185-5.0 MW turbine platform secured listing under MNRE's Approved List of Models and Manufacturers (ALMM-Wind). The company announced it has simultaneously secured roughly 1,000 MW of orders from Indian independent power producers.",
+    "why": "ALMM enlistment is a mandatory regulatory prerequisite for supplying equipment to government-backed and utility-scale projects in India, unlocking commercial deployment for high-capacity sites.",
+    "brief": {
+     "happened": "Adani Wind, the manufacturing division of Adani New Industries Limited under Adani Enterprises, announced that its 5 MW platform gained listing on the Ministry of New and Renewable Energy's Approved List of Models and Manufacturers. Concurrently, Indian independent power producers have placed orders totalling around 1,000 MW for the MWL-185-5.0 MW platform. The addition brings Adani Wind's total ALMM-enlisted variants to four, positioning it as the sole manufacturer with two listed turbines in the 5 MW-and-above segment.",
+     "background": "India has been shifting toward higher-capacity wind turbines to unlock low-wind sites previously deemed unviable, with commercial uptake heavily conditioned on domestic ALMM compliance.",
+     "next": "Turbines become eligible for deployment in upcoming domestic wind projects bound by ALMM guidelines.",
+     "numbers": [
+      "5 MW platform capacity",
+      "1,000 MW in orders from Indian IPPs",
+      "4 WTG variants listed under ALMM-Wind",
+      "2 listed WTGs in the 5 MW-and-above segment"
+     ],
+     "views": [
+      "Company press release says IPPs have placed orders totalling around 1,000 MW",
+      "Saur Energy reports Adani Wind is the only manufacturer with two ALMM-listed WTGs rated 5 MW and above"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Execution and delivery timelines for the 1,000 MW order backlog across independent power producers",
+    "terms": [
+     "ALMM",
+     "IPP",
+     "WTG"
+    ],
+    "title": "Adani Wind's 5 MW Turbine Secures MNRE Listing As 1 GW Orders Come In",
+    "url": "https://www.saurenergy.com/solar-energy-news/adani-winds-5-mw-turbine-secures-mnre-listing-as-1-gw-orders-come-in-12968537",
+    "source": "Saur Energy",
+    "coverage": 16,
+    "also": [
+     {
+      "source": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQTVxYUFHN1BoSnVHTG1qSTFmcmJQaEZmNFJHQzZBTUJvU1BMSVJ1d0ZzTXBPV2VNUW5HNlFmNjdaNXZBX1pBOUlyWXd2eUVfR1U0c3UwU2JUdk1zeGJueVI5a0p1UlRiUmZvMmNBR2dRZkxuRnNKTGFfTV9GaTJRMUFWYm5OU3dKSndvM0RxczhMQ0hwUVpVR3Q5aGNoLVFHMDdZQ0hSajdZMEZwZTlGRUZxUGFVbEVYWWZSMmhMMC01SEtpWEM4ZnZNRnc3Z24xMEHSAdIBQVVfeXFMTUE1cWFBRzdQaEp1R0xtakkxZnJiUGhGZjRSR0M2QU1Cb1NQTElSdXdGc01wT1dlTVFuRzZRZjY3WjV2QV9aQTlJcll3dnlFX0dVNHN1MFNiVHZNc3hibnlSOWtKdVJUYlJmbzJjQUdnUWZMbkZzSkxhX01fRmkyUTFBVmJuTlN3Skp3bzNEcXM4TENIcFFaVUd0OWhjaC1RRzA3WUNIUmo3WTBGcGU5RkVGcVBhVWxFWFlmUjJoTDAtNUhLaVhDOGZ2TUZ3N2duMTBB?oc=5"
+     },
+     {
+      "source": "Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZjFIU21sMjNLVV9QZjJ6aElwaFYxaGZFQmpudVY4UlowSGRGOHRacXBBd21lNlF3bHU3b3k0RmdtVEtwd2U4NzVBbGhPeFg1VGp0NzBfSU55ZDZnS1U3NEM5U3ZQRmJmc0dvNUhQdzRVclNySFpLZUdwWUV5cnM4T2NYUllYRWhTRTNyNGkxeTRGRVU0V2tLOWVVcklUcWdvNE42UlpuRkpiUWJhLUxBVVdFMVNFVzFLdUR3REhaNDVXeEI5andaaTJ0RDlYNTJJUWViUi1n0gHbAUFVX3lxTFA1dUZBZ2dfRndxUUItRWxLcTJBUTc1TmJsMThYd2tYUjlmWk9mUnowWlAwMlpJMGNsS0JNNjFkcWhYSmhMd08yZGZaOEV3dm9ic19DVUJraW5OemZ4TTM3bE1Yb2VVU2RFNm5WWTlLaFUyOVpPOXFhZUdWNHYtMWpobWsyRV9VWUdZVXRKdk1QdEE2R3lPUFFpaGlkOUhab2lBN0JZbVlYZVFtSURicXE3al9jLWM3bnlYa0JJN1pMbzZ0Q0lkcFRFQXROS3loMmFzTkg2aVl1RlMwOA?oc=5"
+     },
+     {
+      "source": "ET EnergyWorld",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMUpnUXI4dVVXVlhhWkRzc3NwX0ZVT1d5UG45SUJhUjU0VDFTdU5rM05NUzROcExiLWU1UlVrbDZBMFJXTFR4b1VLUjlLd2xScGdVWGNkampiZW5HSGs2YkFCbFBaeENxeXA2bUxqU3MtaHFtcDhqMVYzeVd3aURMUmtkTVQ4ZzNYQ3J5OXJwX1BudXBuNjdMaWJJUXdfZ2hmZXItSS1PWDhsX1J0SUpmR3dQUXlocDlmTHBsRVhn0gHDAUFVX3lxTE9za0Y4OGhHU1g3SFo3WTRSem5MWFhLV285Q3dQcjltUmdzdUtQbWQ0eHhhRlFzUGR1OXduUzZDMVlBUWtnZ3Q0Vmxkb010N01tOXB2M3JUYjlZZ1BFaE9yY3FacmNJd19FTE91UVJvTnFlZ1AwVktEWDVYRnZySHFOT3B1akFKNVoxTFBPczNMYVlDLUx6TUVRWXBnNzc5LTU4d1JfSnU1S1BzNkZTalhFc0xnaFZQNE95NDZOQW96VUZwMA?oc=5"
+     },
+     {
+      "source": "Oneindia",
+      "url": "https://www.oneindia.com/india/adani-wind-mwl-185-5mw-turbine-added-to-mnre-almm-wind-list-012-8304805.html"
+     }
+    ]
+   },
+   {
+    "id": "acd8556df26c",
+    "company": "dc",
+    "what": "Adani Enterprises and Virginia-based EdgeConneX infused Rs 600 crore into their joint venture, AdaniConneX, via compulsorily convertible debentures in December. This raised total JV equity infusion to Rs 8,250 crore in 2026.",
+    "why": "Reflects the heavy capital expenditure required to scale digital infrastructure and data center capacity across major Indian enterprise hubs.",
+    "brief": {
+     "happened": "Adani Enterprises and partner EdgeConneX completed a Rs 600 crore infusion into their joint venture, AdaniConneX, through compulsorily convertible debentures in December 2026. This transaction pushed total combined capital contributions into the entity to Rs 8,250 crore across calendar year 2026, marking the joint venture's largest annual infusion since Adani entered the data centre segment in 2020.",
+     "background": "Adani Enterprises partnered with US-based EdgeConneX to build a pan-India data centre platform, entering the sector in 2020.",
+     "next": "Conversion timelines and operational scaling of funded data center campuses under the JV.",
+     "numbers": [
+      "Rs 600 crore infused in December 2026",
+      "Rs 8,250 crore total infusion in 2026",
+      "2020 year of entry into the sector"
+     ],
+     "views": [
+      "BW Businessworld reports this marks their highest annual investment since entering the sector"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Pace of data center capacity energisation and debt-to-equity conversion terms",
+    "terms": [
+     "CCD",
+     "JV"
+    ],
+    "title": "AdaniConneX Gets Rs 600 Crore From Joint Venture Partners",
+    "url": "https://www.tradingview.com/news/moodys:f4ec6ef0cf5eb:0-adaniconnex-gets-rs-600-crore-from-joint-venture-partners/",
+    "source": "BW Businessworld",
+    "coverage": 2,
+    "also": []
+   },
+   {
+    "id": "ed964bb72141",
+    "company": "airports",
+    "what": "IndiGo plans to begin flights to the UAE and Nepal from Navi Mumbai Airport in February, while 12 foreign carriers continue to resist shifting operations from Mumbai Airport.",
+    "why": "Dual-airport operational integration in Mumbai depends on overcoming airline resistance to split schedules between the legacy hub and the new facility.",
+    "brief": {
+     "happened": "IndiGo is set to begin flights to the UAE and Nepal from the Navi Mumbai airport starting February. This move occurs amidst an ongoing stalemate between 12 foreign air carriers and the Adani Group-operated Mumbai Airport concerning management plans to shift international operations covering 14 destinations to the Navi Mumbai hub.",
+     "background": "The Adani Group operates Mumbai Airport and is developing Navi Mumbai Airport to ease metropolitan air congestion.",
+     "next": "Negotiations continue with foreign carriers ahead of planned international flight launches in February.",
+     "numbers": [
+      "12 foreign carriers resisting the shift",
+      "14 international destinations involved",
+      "February launch for IndiGo UAE and Nepal flights"
+     ],
+     "views": [
+      "The Indian Express reports a stalemate between 12 foreign carriers and the Adani-operated airport"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Resolution of scheduling disputes with foreign airlines regarding Navi Mumbai operations",
+    "terms": [],
+    "title": "As foreign airlines resist Adani’s plan, IndiGo to start UAE, Nepal flights from Navi Mumbai from February",
+    "url": "https://indianexpress.com/article/cities/mumbai/adani-foreign-airlines-clash-indigo-uae-nepal-flights-navi-mumbai-airport-11027969/",
+    "source": "The Indian Express",
+    "coverage": 1,
+    "also": []
+   },
+   {
+    "id": "01a7b4ecf991",
+    "company": "group",
+    "what": "Adani Group issued an official statement categorically rejecting allegations by the Congress Party that 1.5 lakh acres of Adivasi land had been gifted to the conglomerate.",
+    "why": "Public and political allegations over project land footprints create headline and regulatory risks for infrastructure execution.",
+    "brief": {
+     "happened": "Adani Group published a formal statement categorically rejecting Congress Party allegations that 1.5 lakh acres of Adivasi land were handed to the group. The company stated that the annexure circulated by the political party referenced 44 projects across 1,46,690 acres but erroneously conflated geographical footprints with actual land ownership, misrepresenting distinct categories like operational rights, mining concessions, and asset acquisitions.",
+     "background": "The Congress Party circulated a document citing 44 conglomerate projects, claiming around 1.5 lakh acres of tribal land had been inappropriately transferred.",
+     "next": "Monitoring further regulatory filings or political escalations regarding land allotments.",
+     "numbers": [
+      "1.5 lakh acres alleged by Congress",
+      "44 projects cited in Congress annexure",
+      "1,46,690 acres aggregate area listed"
+     ],
+     "views": [
+      "Company says the claims are a serious misrepresentation of facts",
+      "Company says the annexure conflates footprint with ownership, mining concessions, and leases",
+      "CNBCTV18 reports Congress raised questions over nationwide project land allotment"
+     ]
+    },
+    "evidence": "official",
+    "watch": "Any formal inquiry or state-level administrative review stemming from the opposition's claims",
+    "terms": [
+     "Mining concession"
+    ],
+    "title": "Adani Group Categorically Rejects Congress’s Adivasi Land Allegations",
+    "url": "https://www.adani.com/newsroom/media-releases/adani-group-categorically-rejects-congress-s-adivasi-land-allegations",
+    "source": "Adani newsroom · Adani Group",
+    "coverage": 43,
+    "also": [
+     {
+      "source": "CNBCTV18",
+      "url": "https://www.cnbctv18.com/market/adani-group-rejects-congress-charge-of-receiving-1-5-lakh-acres-of-adivasi-land-as-gift-20063073.htm"
+     },
+     {
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Industry/adani-rejects-congress-claim-of-15-lakh-acres-of-adivasi-land-gift-says-42455-acres-in-list-linked-to-projects-it-has-no-role-in/article71874049.ece"
+     },
+     {
+      "source": "Business Today",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNTWVhdjh6SXowcG1HbkdTdmx5dDQtam9YX1YybWktMFVEdGVTcXNCNExCdjJqYnNBaXFvTkJRdjJ1ZW11eVRsQWx2RldVT0tWZVlsdWN2VUx5M0VGZ3d4My1TWUNTWkUydHRuOEZxbmY1Z2dTekJTUXlHUUZ3WFNfTlBCTlRrWmtLMmw1Um14Y3FHd0Q1OHRuV1ZFR3RkVzBSamdKd2FLd3NhUFN4Y0QwbEZXSzh4MmthSUk2LTJKNmV2dHNmYUFNTDBNUXhJU3dmbUszVDdBMHp0eWdmc1JKWkliTDhFWnF3S3lUdkI5WS1zXzJ4bUVfdjRrMUIyTjcwWW82etIBigJBVV95cUxOa3ZPam9qY2RMbW9WdFNMZTZlZF9pQVdTUVJLVWJOTXd2ZVhHM3VlY2ZWZ1ZSa2RxYzFGTEM4TU5teG9uVGNvUXBfZkZrWm1rZ2RXT01uZWNMZElwbW1MRks2R1c0dXFjVFRxbVpabFV3N3hTQmJQbUhOWFdYOGdqXzc4NHhIdEI4RWRvclNMV21EaTBvN1VvU2NKalBzcUQtWnBZeE5DaTJvLU4wY0licWd4aDJ3MGhscXlVMEhpSEQyTl9zdVAtY3ZIS0JTVVNQemoyR2d2ZjV0QmdKYWR5R19oLXNhYjVCVG1xcmNEaEFEVDlDY21aMXZabDhsektqcVNIbDYzeGUtdw?oc=5"
+     },
+     {
+      "source": "Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZFhIWGRxbldFeXNOMVN5UlJuWDhGQUhidjFCS0ZzZDJqZl9wQnNhVFpkNEdkUXJ2THlKS24zU0RtMU9oeGRlcWZRb3Zhb2hsZWluTm5WWHI4UXhBX1lvb0hmWEY4Ri1NeGZINGhaUUJmREYzSy1LdlpQWm90WV9qYVNVdDBhOGJaZXRxWHhTUFJFU2ROLXFJS2F0cmIxQUl6RmtQeGFfZFdTNU9WYU5yWUk5THhpYjZPTm1MNmE1OVYxeVpYXzJuM3FKT0xaWklQU2o2N3RlNUhVNWg4aVJpNExZNVhRVGRNSV9MMjVB0gHzAUFVX3lxTE9EVDd0NTVmQVVDNmxDUXJ1a1ZDV1dFNzdxOWtfd2oxZzdPYmJKVktVQVlPb1NzQmFLaExINFhuSW1oWkxFZzlkLWVtM2h4WXF2N1RZSHp4Sl8weGF2NTFMU3RGZjZkT3o5blNGdzdYZE9fcm5LZHItU0k0SGtwZmF3NHpTUXdvS05QUTZwQVIyUnNEVllWWVYwWUM0RDhlbmZHYWZiUktOMmUyakRqeHV2UXJrNVo0TkRVOVZGUzNSTENBeGtoNFdYeWVWazFybjg1NlJCMi15TVdmLTd1LU5tRjBRSFIzQmtLZkY0bHZlc3M1aw?oc=5"
+     },
+     {
+      "source": "The Indian Express",
+      "url": "https://indianexpress.com/article/india/adani-rejects-rahul-gandhi-tribal-land-claim-11027631/"
+     }
+    ]
+   },
+   {
+    "id": "bdf31365d1fe",
+    "company": "group",
+    "what": "Waaree Energies entered a joint venture agreement with Adani-backed Vishakha Renewables to construct a 900-tonne-per-day solar glass manufacturing facility, taking a 26% stake.",
+    "why": "Strengthens domestic solar supply chain partnerships, helping secure critical upstream components like solar glass for module manufacturing.",
+    "brief": {
+     "happened": "Waaree Energies' board approved a joint venture with Adani-backed Vishakha Renewables to establish a 900 tonnes per day solar glass manufacturing facility in India, replacing a prior standalone proposal. Waaree will hold a 26 percent stake while Vishakha Renewables will hold the remaining 74 percent, subject to closing conditions. The structure secures 6 GW equivalent of glass supply for Waaree, alongside an additional 2 GW from other Vishakha plants.",
+     "background": "Waaree's board previously cleared a standalone solar glass manufacturing project on March 24, 2026, which is now replaced by this venture.",
+     "next": "Transaction completion subject to fulfilment of customary closing conditions.",
+     "numbers": [
+      "900 TPD facility capacity",
+      "26% stake held by Waaree Energies",
+      "74% stake held by Vishakha Renewables",
+      "8 GW total committed glass supply capacity secured"
+     ],
+     "views": [
+      "Waaree regulatory filing states the JV replaces its earlier standalone project approved in March 2026",
+      "Saur Energy reports the venture will secure 6 GW of supply plus 2 GW from other facilities"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Facility commissioning timeline and supply offtake commencement",
+    "terms": [
+     "JV",
+     "TPD"
+    ],
+    "title": "Waaree Drops Solo Solar Glass Plan, Joins Hands With Adani-Backed Vishakha",
+    "url": "https://www.saurenergy.com/solar-energy-news/waaree-drops-solo-solar-glass-plan-joins-hands-with-adani-backed-vishakha-12964097",
+    "source": "Saur Energy",
+    "coverage": 3,
+    "also": [
+     {
+      "source": "Dailyhunt",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNamZzMXRHcFVCdGhBLTRYUUFWOG1HN2ltWHREQVNzLUluYzJkWW9MM1N0dFE2X2ctMWtLbFg4SFc5aUpQT1lPRDZZQldyS1pxTERGLW1GNFNGemtKR2I3UGttWS1pMmFJeTR3RzZnV0ExR0tKcGU3blFrejJaWTlMeEpTbkh2WTV6eHJONTBDVFZFSjQyMW9XSmJpMHNGdGR4eXJHSDY5VnVmNFE3VWdyU29IbG52LVhlRUcyNktyQ1FlOERUZHBSbXk2VVZyUEFkTlVWMUtlb28yUjlmalFxYmFOaUh6VGpLYU5zMUJfLTlUbUczeUlORkdWSndjcmo1SlJJ?oc=5"
+     },
+     {
+      "source": "https://www.mvapulse.com/",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SWXJFNV84cF9UUzRaelhLRV9ydkkyOHBQQ2x1bGI1YWxpRGxEY19YZVhjcjRZbnpNdXJDTHdtcGhtZGt4QmNFczUxbWVpNmhJMU5LeGtaSHdhUDl1a3AyaGZicVNUVmhMT1J3UHc0YUhmbGhCLXJOQVE1SXUyUjA?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "7d57b19428da",
+    "company": "dc",
+    "what": "AdaniConneX submitted an application to establish corporate treasury operations at Gujarat International Finance Tec-City (GIFT City), joining an expanding roster of multinational applicants.",
+    "why": "Establishing treasury operations in GIFT City enables more efficient international capital mobilization, cross-border liquidity management, and foreign exchange handling.",
+    "brief": {
+     "happened": "AdaniConneX is among a group of major enterprises applying to set up Global and Regional Corporate Treasury Centres at GIFT City's International Financial Services Centre. Nine corporate entities submitted proposals to the GIFT Multiservice SEZ Approval Committee in the last month, as total loans and advances extended by treasury centers there surged 131 percent over the past year.",
+     "background": "GIFT City has seen sharp growth in cross-border finance, with total loans and advances by corporate treasury centres more than doubling to $7.21 billion over the past twelve months.",
+     "next": "Pending formal clearance by the GIFT Multiservice SEZ Approval Committee.",
+     "numbers": [
+      "$7.21 billion in loans extended by treasury centres",
+      "131% annual increase in treasury business",
+      "9 corporate entities proposed operations in the last month"
+     ],
+     "views": [
+      "The Hindu BusinessLine reports Adani Group is expanding its presence in the GIFT City treasury segment"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Approval committee decision on treasury unit licences and subsequent capital deployment",
+    "terms": [
+     "IFSC",
+     "SEZ",
+     "GRCTC"
+    ],
+    "title": "GIFT City’s treasury business surges 131% in a year; Bosch, AdaniConneX, NMDC among fresh entrants",
+    "url": "https://www.thehindubusinessline.com/markets/gift-citys-treasury-business-surges-131-in-a-year-bosch-adaniconnex-nmdc-among-fresh-entrants/article71871282.ece",
+    "source": "The Hindu BusinessLine",
+    "coverage": 3,
+    "also": [
+     {
+      "source": "BusinessLine",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNa2FWSFRZbDd5T3N6QWNpWEhFRkVhRVRGV0d0YnFaaVA2TTZMdGtBa0FIQVk3UUtTOGdjOXdPN05uRWEtZXlVQXFPcG5uVTRBdzloaklLRTdmRUI2TFowY1dxNUFpME53bG9wM2dTSzNmSjlUMWczWDlUTG5NTjV5OTIyc2JtTW9LX3UwWWJPN0d5cjVLZGpsMFhmUGxET0R1X3QtaXVPSkFIal9UTkNHNURBRlZlMnltc2tFUU9LTEViTFFsRDM5a05KeVM2MDIxamNBLU9VYW8wT3htdFYwbjRMY3Fvckg0c0tpYXpoMNIB9gFBVV95cUxQc1d5OGVPNUFURUR1Q0R1ekxwWks3dVdFMVBNZ3VGQkdSbnA2ZXFER0xKWkxKN0tMZ3dTLTBYbkZ1TVN2NXM4WDk0Tk5PM3I2alJCX0dzcDBRR2NRN2RIQnFOYnREQjlrS1NZVlI0dHZhNDRubTlxdTZPT0Q2RWZlTXlOMmhtYkN1TzA3a0RmRDVydE52MllvODFnM0xfNFk1WkVyNlVyM0E2ZmJNUUppdzktVWdRWFh2M2gyblN6OXF2WWxlY0NwOGxoTUtadWh5cjhCN196YVlfME85Qld2emNoOFBLRnhHakJCN21GOXVyaF9hNFE?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "71111f02aabf",
+    "company": "apsez",
+    "what": "Adani Gangavaram Port deployed mobile mist cannons and mechanised sweeping machinery to improve dust management, while Adani Gopalpur Port received an operational excellence award.",
+    "why": "Demonstrates operational compliance with state environmental guidelines across port assets handling dry bulk cargo.",
+    "brief": {
+     "happened": "Adani Gangavaram Port Limited deployed mobile mist cannons and mechanised road sweeping equipment to control particulate emissions and advance environmental protection. Officials from the Andhra Pradesh Pollution Control Board zonal and regional offices attended the launch event. Separately, Adani Gopalpur Ports Limited received the Par Excellence Award at the 40th National Convention on Quality Concepts 2026 in Bhubaneswar.",
+     "background": "Port handling facilities face tight environmental oversight from state pollution control authorities concerning dry bulk dust suppression.",
+     "next": "Routine operational compliance and emissions monitoring under APPCB supervision.",
+     "numbers": [
+      "40th National Convention on Quality Concepts where Gopalpur Port was recognised"
+     ],
+     "views": [
+      "The Hindu reports APPCB officials attended the operational deployment launch",
+      "The Statesman reports Gopalpur Port won the top operational award from QCFI"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Adherence to regional environmental standards across eastern seaboard port concessions",
+    "terms": [],
+    "title": "Adani Gangavaram Port deploys mist cannons, sweeping machines",
+    "url": "https://www.thehindu.com/news/cities/Visakhapatnam/adani-gangavaram-port-deploys-mist-cannons-sweeping-machines/article71873199.ece",
+    "source": "The Hindu",
+    "coverage": 6,
+    "also": [
+     {
+      "source": "The Statesman",
+      "url": "https://www.thestatesman.com/bhubaneswar/adani-gopalpur-port-wins-highest-par-excellence-award-at-ncqc-2026-1503680507.html"
+     },
+     {
+      "source": "Construction World",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZTRkY1poQWJSM3JQRWR5NkkyTDgwekhhYnptcFZCSUVPaUZrMjVfQ2x2VnU4bXNCdmlRUzMyOG16c2FJNjRpUW5kTWV2NmJBSnY3TERhX2EtZHZlaXJrT3FIVDVRQzI3UGdyV2czYWZiYURHbEl1bWpua0sxQjBUTEhlb1pVSHZIMnJ0SlV0OFJ0STB1amNHUnhXeUpxOVhRZzhlWU5DN094WVVwNnlDZTJFLVVpaFFSRkJFZkJZMFlER09SZGdDdGpCbllmUnlYVWZ4MWdVVWQ?oc=5"
+     },
+     {
+      "source": "Odisha Diary",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa3BiUGxvVV8yc1lJc1VMSkRTYnFGMXpOWUp0b3kxU2lCY2VtNXh0VVUteHhkbmtBeENQYU5uaEJ3V0NUM2tnY293U0VwSS1aM1k3QVNYcTU1bFFQUk1rcURHN25XNG5HUXpTWTNlNm9uNzRaczg4MDVPZUk2cWRaQWJoT3VnY05uVUhLcHNfUkZjSEJsTExmNGstR0Z1dTNkd2k3cWxfWXE?oc=5"
+     },
+     {
+      "source": "prameyanews.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOanY3OXZPcURkVW1oc2ZNMktmSlMwV3ZoR1BxUHFnbmdQWS1JTW1PYlVDWW5CTnNyaWwxSXk0TU1iNm91aHNQSUF0R2QybWhPak9kMFpQbHJKbm1vNVEtcERLTkRtX0xTUGxkZFFNWVQ3bVZXSmc3Ym1ETXVYdTAtOVQ4NFh4VUk?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "e22f521ff904",
+    "company": "group",
+    "what": "Adani Group and Reliance led Indian business groups in market wealth creation during 2026, unseating Bajaj and Aditya Birla, in a year where broad market gains slowed.",
+    "why": "Provides context on investor confidence and market valuation trajectory across group equities heading into 2027.",
+    "brief": {
+     "happened": "Adani and Reliance emerged as India's leading corporate groups in wealth creation in 2026, overtaking the previous year's leaders, Bajaj and Aditya Birla. Market gains were notably narrower across corporate India, with only five of the top ten business groups adding market value in 2026, down from eight groups in 2025, as peers like Tata and Godrej logged market losses.",
+     "background": "Indian equities saw valuation compression across several diversified conglomerates throughout 2026 relative to the broader gains recorded in 2025.",
+     "next": "Annual portfolio reporting and performance monitoring across constituent listed entities in 2027.",
+     "numbers": [
+      "5 of the top 10 conglomerates added market value in 2026",
+      "8 of the top 10 added value in 2025",
+      "2 consecutive years of valuation declines for some peers"
+     ],
+     "views": [
+      "Livemint reports Adani and Reliance unseated Bajaj and Aditya Birla at the top of wealth creation rankings"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Sustained equity market performance and foreign institutional inflows across group companies into 2027",
+    "terms": [],
+    "title": "Reliance and Adani led wealth creation in 2026. Who will top the charts in 2027?",
+    "url": "https://www.livemint.com/market/stock-market-news/reliance-and-adani-led-wealth-creation-in-2026-who-will-top-the-charts-in-2027-11797416534241.html",
+    "source": "Livemint",
+    "coverage": 1,
+    "also": []
+   }
+  ],
+  "concept": {
+   "term": "ALMM (Approved List of Models and Manufacturers)",
+   "explain": "ALMM is a non-tariff regulatory framework managed by India's Ministry of New and Renewable Energy that certifies specific equipment models for use in utility and state-supported projects. Equipment not listed cannot legally be procured for government-backed renewable tenders. For Adani Wind, gaining ALMM listing for its 5 MW turbine platform is the required gateway to translate its 1,000 MW of IPP orders into active project deployments."
+  },
+  "question": {
+   "q": "Why is securing an ALMM listing critical before Adani Wind can actually deliver on its 1,000 MW order backlog?",
+   "a": "Indian renewable regulations mandate that only equipment verified and listed under the ALMM can be deployed in government-backed power tenders and regulated grid projects. Without this specific listing, independent power producers cannot legally utilize the turbines to meet grid-connected commitments, regardless of commercial contract terms."
+  }
+ },
+ {
   "date": "2026-12-30",
   "headline": "Adani Group expands capital deployment across ports, cement, data centres, and local debt sales",
   "summary": "Adani Ports announced a $10-billion expansion plan through 2030, while AdaniConneX received ₹600 crore in JV funding. Group entities are eyeing an $800-million local bond raise, and Ambuja Cements awarded a ₹375-crore EPC contract alongside a tax demand reduction.",

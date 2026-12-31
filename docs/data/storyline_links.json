@@ -51,14 +51,6 @@
    "tier": "official",
    "date": "2026-12-08T00:00:00+05:30",
    "url": "https://www.adani.com/newsroom/media-releases/adani-green-energy-crosses-10-gwh-battery-storage-at-khavda-a-global-first"
-  },
-  {
-   "id": "0301f14b4453",
-   "title": "Khavda grid scare: Adani's Chinese equipment supplier in spotlight after May failure",
-   "source": "Mint",
-   "tier": "independent",
-   "date": "2026-12-01T04:12:00+05:30",
-   "url": "https://www.livemint.com/industry/energy/adani-khavda-grid-disturbance-chinese-firm-tbea-equipment-failure-11796093988953.html"
   }
  ],
  "hindenburg-sebi": [
@@ -155,14 +147,6 @@
    "tier": "independent",
    "date": "2026-12-10T00:18:00+05:30",
    "url": "https://www.sarkaritel.com/adani-electricity-three-gold-awards-icqcc-2026/"
-  },
-  {
-   "id": "5d0048c14351",
-   "title": "Bangladesh faces 1,200MW shortfall if Adani halts supplies: Power Minister",
-   "source": "The Financial Express",
-   "tier": "independent",
-   "date": "2026-11-30T19:42:28+05:30",
-   "url": "https://thefinancialexpress.com.bd/trade/bangladesh-faces-1200mw-shortfall-if-adani-halts-supplies-power-minister"
   }
  ],
  "dharavi": [
@@ -208,6 +192,14 @@
   }
  ],
  "debt-funding": [
+  {
+   "id": "a92d3f15d346",
+   "title": "NEW BULL IN TOWN: SANKARAN NAREN BETS BIG ON ADANI POWER",
+   "source": "BW Businessworld",
+   "tier": "independent",
+   "date": "2026-12-30T05:25:00+05:30",
+   "url": "https://www.tradingview.com/news/moodys:f034840baf16e:0-new-bull-in-town-sankaran-naren-bets-big-on-adani-power/"
+  },
   {
    "id": "53499d4038b0",
    "title": "Adani Group firms eye $800 million debt raise through local bond sales",
@@ -263,17 +255,17 @@
    "tier": "independent",
    "date": "2026-12-21T20:56:37+05:30",
    "url": "https://www.livemint.com/companies/news/two-big-foreign-funds-sell-adani-enterprises-shares-worth-6-703-crore-11797863340384.html"
-  },
-  {
-   "id": "d5fefa0768d9",
-   "title": "Adani Enterprises slides after large block deal",
-   "source": "BusinessLine",
-   "tier": "independent",
-   "date": "2026-12-21T14:19:21+05:30",
-   "url": "https://www.thehindubusinessline.com/markets/stock-markets/adani-enterprises-slides-after-large-block-deal/article71840475.ece"
   }
  ],
  "business-moves": [
+  {
+   "id": "01a7b4ecf991",
+   "title": "Adani Group Categorically Rejects Congress’s Adivasi Land Allegations",
+   "source": "Adani newsroom · Adani Group",
+   "tier": "official",
+   "date": "2026-12-30T00:00:00+05:30",
+   "url": "https://www.adani.com/newsroom/media-releases/adani-group-categorically-rejects-congress-s-adivasi-land-allegations"
+  },
   {
    "id": "6f3d0e2a2fd4",
    "title": "Adani Group's ₹1.4 Lakh Crore Comeback: What's Driving The Rally In 2026?",
@@ -329,14 +321,6 @@
    "tier": "independent",
    "date": "2026-12-16T21:30:00+05:30",
    "url": "https://www.financialexpress.com/about/adani-ports-and-sez/"
-  },
-  {
-   "id": "c55ab68064cf",
-   "title": "Cyril Amarchand Mangaldas advises Adani Ports on Rs 682 crore Karanja Terminal acquisition under IBC",
-   "source": "ETLegalWorld",
-   "tier": "independent",
-   "date": "2026-12-11T12:46:18+05:30",
-   "url": "https://propnewstime.com/latestnewsstories/NDIyODY\\u003d/adani-ports-gets-nclt-approval-to-acquire-karanja-terminal-plans-inr-2-000-crore-investment"
   }
  ]
 }

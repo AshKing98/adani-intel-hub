@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T13:26:49.273423+05:30",
+ "generated": "2026-12-31T13:28:05.445563+05:30",
  "items": [
   {
    "date": "2026-12-15",
@@ -20,6 +20,16 @@
    "detail": "ADANI ENERGY SOLUTIONS LIMITED has informed the Exchange about Board Meeting to be held on 19-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
    "source": "NSE",
    "url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_12931_WebXMLFile_20261229_173324814.xml",
+   "past": false
+  },
+  {
+   "date": "2027-01-19",
+   "title": "Adani Total Gas: results (period ended December 2026)",
+   "company": "atgl",
+   "kind": "results",
+   "detail": "ADANI TOTAL GAS LIMITED has informed the Exchange about Board Meeting to be held on 19-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+   "source": "NSE",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_16864_WebXMLFile_20261230_183259411.xml",
    "past": false
   },
   {
