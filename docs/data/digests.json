@@ -1,5 +1,344 @@
 [
  {
+  "date": "2027-01-01",
+  "headline": "Adani expands energy capacity, cements manufacturing footprint, and outlines strategic 2027 vision",
+  "summary": "Adani Group businesses reported major operational milestones spanning a ₹1,550 crore joint venture expansion with TotalEnergies, 3.2 MTPA new cement grinding capacity, and key energy storage agreements. Concurrently, Chairman Gautam Adani delivered his 2027 New Year address outlining five generational strategic bets across energy, infrastructure, and sovereign technology.",
+  "stories": [
+   {
+    "id": "a4b113fddf77",
+    "company": "agel",
+    "what": "TotalEnergies entered an agreement to invest ₹1,550 crore into Adani Renewable Energy Sixty Four Limited, an existing joint venture with Adani Green Energy.",
+    "why": "The transaction accelerates clean power deployment and deepens foreign direct investment partnerships to fund renewable pipeline additions without overleveraging internal capital.",
+    "brief": {
+     "happened": "TotalEnergies agreed to invest ₹1,550 crore into Adani Renewable Energy Sixty Four Limited, an existing joint venture housing a 1,150 MW portfolio. The deal more than doubles the venture's operational and development capacity with Adani Green contributing 1,250 MW of additional assets split equally between operational and under-construction projects. TotalEnergies will fund half of the equity book value of the under-construction project upon commercial operations.",
+     "background": "TotalEnergies previously invested $444 million in September 2024 to create the equally owned joint venture with Adani Green, targeting India's natural gas and clean energy markets.",
+     "next": "TotalEnergies will fund half of the under-construction projects' equity book value once commercial operations begin.",
+     "numbers": [
+      "₹1,550 crore fresh investment from TotalEnergies",
+      "1,150 MW existing JV capacity",
+      "1,250 MW additional assets contributed by Adani Green",
+      "$444 million initial investment in September 2024"
+     ],
+     "views": [
+      "The Hindu BusinessLine reports TotalEnergies identified India as a key market for natural gas and renewables",
+      "CNBCTV18 reports agreements include an immediate expansion and a multi-year clean power supply roadmap"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Commercial operation milestones for the contributed 625 MW under-development assets.",
+    "terms": [
+     "Equity book value",
+     "Commercial operations"
+    ],
+    "title": "TotalEnergies to invest another ₹1,550 crore in JV with Adani Green",
+    "url": "https://www.thehindubusinessline.com/companies/totalenergies-to-invest-another-1550-crore-in-jv-with-adani-green/article71879319.ece",
+    "source": "The Hindu BusinessLine",
+    "coverage": 17,
+    "also": [
+     {
+      "source": "CNBCTV18",
+      "url": "https://www.cnbctv18.com/market/adani-green-energy-share-price-total-energies-binding-term-sheet-1550-crore-jv-commitment-pipeline-clean-power-projects-20063987.htm"
+     },
+     {
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/totalenergies-to-invest-another-166-million-in-jv-with-adani-green-energy-127010100294_1.html"
+     },
+     {
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/companies/totalenergies-to-invest-rs-1-550-crore-more-in-adani-green-jv-partnership-extended-till-2031-14114961.html"
+     },
+     {
+      "source": "CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOdnlQUU9kUVhHZlJNN2ZvUmcwcmJQekNWWXp4SEVTblhmaFlibUtfV21wWGY1QUNsRkttZG45N3huaDRiQUtsRUh6V21YeGY2bVBIQVpHbGlvdnlCazZURXlIcURNWXlFak82UjQ5c0VWSG0xc25Zc2lmTnRKLUZfbmNub2NGZkJTVUxOMTlWVWs2UC1MRGdxSTE0MEpJRTRfbzZMSk1JSHNHQTFsZ0dNRS1TekpGbC1aQXBORnAwUjhOMG9VN3JibGl4TlpmRkQ0MkMxN3lLUGNwbHdIWGpUZWlza29VUWxkb1o0TkZzSFhmREtZX2RTSlRoeV_SAfwBQVVfeXFMTnZ5UFFPZFFYR2ZSTTdmb1JnMHJiUHpDVll6eEhFU25YZmhZYm1LX1dtcFhmNUFDbEZLbWRuOTd4bmg0YkFLbEVIeldtWHhmNm1QSEFaR2xpb3Z5Qms2VEV5SHFETVl5RWpPNlI0OXNFVkhtMXNuWXNpZk50Si1GX25jbm9jRmZCU1VMTjE5VlVrNlAtTERncUkxNDBKSUU0X282TEpNSUhzR0ExbGdHTUUtU3pKRmwtWkFwTkZwMFI4TjBvVTdyYmxpeE5aZkZENDJDMTd5S1BjcGx3SFhqVGVpc2tvVVFsZG9aNE5Gc0hYZkRLWV9kU0pUaHlf?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "221fa16e2baf",
+    "company": "cement",
+    "what": "Ambuja Cements commissioned 3.2 MTPA of cement capacity across Punjab and Rajasthan, taking total consolidated capacity to 116.65 MTPA.",
+    "why": "Scaling physical grinding capacity advances the group's market share target in building materials ahead of consolidating ACC and Orient Cement.",
+    "brief": {
+     "happened": "Ambuja Cements commissioned a 1.2 MTPA brownfield expansion of its grinding unit in Bathinda, Punjab, alongside a 2 MTPA greenfield expansion at Ghodawat in Jodhpur, Rajasthan. Together, these additions raised consolidated capacity to 116.65 MTPA, as disclosed under Regulation 30 of SEBI LODR Regulations. Separately, Ambuja Cements fixed January 13, 2027, as the record date for amalgamating ACC and Orient Cement into Ambuja Cements.",
+     "background": "Ambuja Cements is executing nationwide expansion and consolidation schemes to integrate regional brands into a consolidated cement platform.",
+     "next": "Shareholder eligibility for the merger share exchange will be determined on the January 13, 2027 record date.",
+     "numbers": [
+      "1.2 MTPA brownfield expansion in Bathinda",
+      "2.0 MTPA greenfield expansion in Jodhpur",
+      "116.65 MTPA total consolidated capacity",
+      "January 13, 2027 merger record date"
+     ],
+     "views": [
+      "Company says expansions were formally intimated under SEBI LODR Regulation 30",
+      "The Economic Times reports ACC and Orient Cement shares are in focus ahead of the January 13 record date"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Execution of share allotment following the January 13 merger record date.",
+    "terms": [
+     "MTPA",
+     "Brownfield expansion",
+     "Greenfield"
+    ],
+    "title": "Ambuja Cements commissions projects in Punjab, Rajasthan; capacity rises to 116.65 MTPA",
+    "url": "https://www.cnbctv18.com/market/ambuja-cements-commissions-projects-in-punjab-rajasthan-capacity-rises-to-116-65-mtpa-20063634.htm",
+    "source": "CNBCTV18",
+    "coverage": 20,
+    "also": [
+     {
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/ambuja-cements-shares-in-focus-after-announcing-record-date-for-acc-and-orient-cement-merger-all-you-need-to-know/articleshow/137215119.cms"
+     },
+     {
+      "source": "CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdjNmN2NWUkhINnFIWTNLMkFQOWxjT1NWTlFKdUlwSE9WejFxVDhfOWpZV0tVNGlsRjVyOGY4QVhDUDZhbllsazZTZG1MMkI0Smx0UUEyckR0amU3LWxtRkFTSmpPWWRiZmkwZXVXa2REYk0xLWlPU05DeFpqMTJZbU5KNXBuekQ4aVVPQjh5akl0Q2hWM1BoWTZkbHRwM0xqTTFZUk9sTXk5SXlhNlVMNG1PNDQ2M1h4NGg2bW5jY2ZyMFRMalVXU0F30gHPAUFVX3lxTFBxaGFNNXRTWXBHek9IUDFCTUtqZWZSV3VFMFZqc1JDRzFrQzhmWnRpRUh4V194alBsdF9CNUE5ZTFNYy1WOWY5WE9Pd2RGa2JzNk5rWXo5TEMzQnE4Q2t2LWZRX1dGdDY3T2F5NjFzeFdDVV9yMy0zbHhmQ25wdG9XTTYtQlctc2xVY01qWkphc1Y0UGZDc3VmcldRZFVxYmVLQkF1bGNXT1NuRjdLX3BpZkxvdVZScm1lcFcyV1Z4VGhpUVFGX0NWWEY4ME14NA?oc=5"
+     },
+     {
+      "source": "BW Businessworld",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZzRSQXZTLUsweWN3djlkREtzOUFYeHNXdW9KeUVPaTFabWVXNkZrVUtqTUh1RjY5U2l2M1ZwY1B0LXJSSzR4UDd5SFZybVpWTzZ4b3R4VHY2YzhNOXNncDJfdkJBX2dvVTAtWm9rSXFaLWh1VG82VXNCYkJZSkN5S3ljQjB3Z1E0Z1p2cVBBRFdob3h2aTdZTGFjaS12bHpIa1N2b1dwQXE2MTFJYVFQQTVpWkZhamwtQkk1UHFZdlAyQQ?oc=5"
+     },
+     {
+      "source": "BigMint",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQenRucmFmN2hPenhXZ29oRnY1Q2E5TVRPS1FZQ2ZmVnZRN3lORXg5Mi1hZnV6QlVUbmI0YnJSRTQ3MjU0cnp3QXdZQU1UTTBJVDl3c3g2aHlYWnE4eENYSEIyY29rU0dKSjhjcW1CS0J1Y2wyaFR4Vm9pQ04xVm5KZ09DU0k4M3g1ZDRtRTZnYk1rR0tMazMyeUg1RG5aWVplVUNRemNVTWRTWnBkWlZPczdjdzRsXzV0SV9UdVVWNkc5Zw?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "892f6af5771e",
+    "company": "aesl",
+    "what": "An arm of Adani Energy Solutions signed two energy storage agreements covering 600 MW and 900 MW pumped storage capacities.",
+    "why": "Securing dispatchable storage services enables AESL to manage intermittent power flows and bolster grid reliability under predictable tariff structures.",
+    "brief": {
+     "happened": "An arm of Adani Energy Solutions signed two Energy Storage Service Agreements for dispatchable power capacities of 600 MW and 900 MW. The procurement agreements were signed at a fixed rate of ₹75.50 lakh per MW per annum, tied to current project costs, with applicable taxes charged additionally. The company stated the transactions were conducted in the ordinary course of business.",
+     "background": "Grid transmission and distribution players require pumped hydro and battery storage to balance grid demand amid growing variable renewable energy integration.",
+     "next": "Operational deployment and dispatch scheduling of the contracted 1,500 MW pumped storage assets.",
+     "numbers": [
+      "600 MW dispatchable storage capacity",
+      "900 MW dispatchable storage capacity",
+      "₹75.50 lakh per MW per annum agreed rate"
+     ],
+     "views": [
+      "Company says agreements were executed in the ordinary course of business",
+      "CNBCTV18 reports procurement rates are based on current project costs plus applicable taxes"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Commissioning schedules for the underlying pumped storage projects.",
+    "terms": [
+     "Pumped storage",
+     "Dispatchable capacity"
+    ],
+    "title": "Adani Energy Solutions arm signs two energy storage agreements for 600 MW and 900 MW pumped storage projects",
+    "url": "https://www.cnbctv18.com/business/companies/adani-energy-solutions-arm-signs-two-energy-storage-agreements-for-600-mw-and-900-mw-pumped-storage-projects-20063681.htm",
+    "source": "CNBCTV18",
+    "coverage": 6,
+    "also": [
+     {
+      "source": "CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQOWRremxuMngzWkp2OGhvQWJCRmU4ZWRtZ2VZYUdLRnFoM2QwbTAwZmRMYTVTNnNnZ1NJWEotRktYcHhXbkh3ODJlMGYxakR4TGlBLWJHVm90VEh1YjM1bGV1aDhvNW9oRkxnRFU5OUctZllHdUJ5ako5TUU4Y3ZXc1ozNFdVVDQzdFl6S2U4d25VWWp2WDZ4SGRCRWtiZTRQZnpuZkI3UjRDRmZrcVZNVXJXM3JlNFI5VzRzM2IybGtnUjNORE5Nc0ljVVhmeXU2ZHFFTGFOUW1aRFc1R21BTUNMaW9ZQnU3OVo2Qk4wWDVobFdxZS03QdIB_gFBVV95cUxNclNDZTNpcHFLUUpnNWJkd2hSaDdENkh4YzdnSVRWOF80RUhrSENvRjlrSHNMd0Z0MzBMZVI3Z3NpUEU2VVZUNmNWMDNmYUJ2d1dHZGNHemxqMFZQak0ycDM5VUFDdjZFb0Eta3pNeFYwVkgxcmVib182VGM1TTBLTi1DN3ExUjF2SVEtSWJ4alJ0QURha1cxM0FlV1lBc3ZPT0tZMVQtUUVoak94WE5nNmY1WnJPUTZEQUo2b3lYOGZnYnpYN2FhMVhUTVdCZTlKZzZGYWV3NDJqOGtNUVpHdnRsRW5lMzZXWC1ZcXZOUjhPZ3VfTnRXMThFY1E4Zw?oc=5"
+     },
+     {
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOV25TVDg1YTRzeURqU25ueWFjTlN0RVVkT0tkY0dDTmRScEhJV2FYc09CZHpLQ0FfY2lkWlhCbmFWR3l1V2NoUGhDeXpZNjJBMndFdG02U0tXOXpYdDNmWWQwOEpqZk5aQWh2WWFXYzBJQjVwbnhwX2F3ZVV1ZUZzNGpfQnV6V094UlhaX2RPR0plTXBCdW5vODVnN3FSdjRPb1U4Xzc0YzdiQ0xuR1UtOHBVVFAzTnBTNkkxSTl3Ny1oQ0Q5Mk1Ed21JQkl3WW10cndvUWhPa3pUN01SeWtUMWhOQlNuUlZvSXhfMFlMS3VBaDVZVHhyNVpOSXE?oc=5"
+     },
+     {
+      "source": "Sahi",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnVUSXFLb3F2Z3FyT2djX2s0bXpoRl9sRHlzdksydDhvTG56eGh3dlZyU0VFS09vS0ZVajgzY2JDNm43aWlvWUdJM1dqMVFhVk5PWjdTN0R0ZlhZYVdSbFVmQTNHWk9FUGxUQTFUV3NzQWlUUnRlWFBIejBKdFlzZzNNUDg1Vlp5OFFTQWduTTd3TkNGVHhybExyZEVGZFcwWkRrV0tOSnJlZw?oc=5"
+     },
+     {
+      "source": "Univest",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQc2VQWENhaWdJSXUtT3NBaG1SdWR1WXJSUG1MdTk5eG52cXVERGVkOVdhYkluS1VoczRSVG5OVHlncDk5bGRJYll1S2cwNEVfVXBROUxDbmd6V0U4SzVhNWVsWUVjSWtQeXN3UTIxbW1xN0pBalNhYmc3T01Ia2dUSGpyaXdiMEUyLUczOVBnSFZwNlJHM1RzN2cwaW9JamN5Q0ZNbnV2dXpJeW5BNTJRb3hvTFVvdVd3TTExUTZoTkdORGFKRHNwcDhsOVl1XzdB?oc=5"
+     },
+     {
+      "source": "AD HOC NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOejBjYlh4NG1RTlNpY1pkdmkwN0dOLXJvZ0F4em1NR2M3OWR2ZG1GRXJjNHUzRFM4c2tsakR2VjBCczcyaDJlWU5memdRemlTMkg0UmNUQTRYdFBmOFJvdFJkTTlTbFRDUkx1eW1iemdnWGVXdGlSWlRic2FwcWZYS0tLTkhCdm0wLUtOaEVxOUVlU1J1RXRQRUR3S0Q4WTNPeGwyQlRpX09pMEJ2YUVwZWpWMTNPN25k?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "738c8556ae1a",
+    "company": "ael",
+    "what": "Adani New Industries secured MNRE ALMM enlistment for its MWL-185-5.0 MW wind turbine generator, bringing its enlisted models to four.",
+    "why": "ALMM listing makes the 5 MW turbine eligible for domestic utility projects, enabling internal equipment supply and capitalizing on government local-content rules.",
+    "brief": {
+     "happened": "Adani New Industries Limited, a wholly owned subsidiary of Adani Enterprises Limited, secured the enlistment of its MWL-185-5.0 MW wind turbine in the Ministry of New and Renewable Energy's Approved List of Models and Manufacturers. Enlistment qualifies the 5 MW platform for deployment in compliant domestic projects. The company reported that Indian independent power producers have already placed orders totalling approximately 1,000 MW for the turbine platform.",
+     "background": "The Ministry mandates ALMM listing for wind turbine models used in government and utility-backed wind installations across India.",
+     "next": "Commercial fulfillment and manufacturing ramp-up for the 1,000 MW order book.",
+     "numbers": [
+      "5.0 MW turbine capacity rating",
+      "1,000 MW orders placed by Indian IPPs",
+      "4 wind turbine variants enlisted under ALMM-Wind"
+     ],
+     "views": [
+      "Company says major components of the MWL-185-5.0 MW platform are localized",
+      "Saur Energy reports the enlistment brings Adani Wind's total ALMM-listed variants to four"
+     ]
+    },
+    "evidence": "official",
+    "watch": "Delivery schedules of the MWL-185-5.0 MW units to independent power producers.",
+    "terms": [
+     "ALMM",
+     "Independent power producers"
+    ],
+    "title": "Adani Wind Powers Atmanirbhar Bharat with 5 MW Turbine, Secures Place on Ministry’s Approved List",
+    "url": "https://www.adani.com/newsroom/media-releases/adani-wind-powers-atmanirbhar-bharat-with-5-mw-turbine",
+    "source": "Adani newsroom · Adani Enterprises Ltd",
+    "coverage": 27,
+    "also": [
+     {
+      "source": "Adani",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMnhMMlFTOUYwVjRmc2o5V3QzeWJqd1JvdGs3eUxVTFZHWUxXRDhSNzdVVFBKNXJIMkZQcWVPSGJ4R25lRjBvaVBldU8tb0huR2Y4R09BQm1KYlZ4ZHBzY05jdXdUdTF1MUpHU0Z5ZHVVdlF6RjNWdzJGbVZRMHJhQV90amRZbEJTYVNKbExLSGtrYXhCZ3d2dU5tZTAzakNvLWc?oc=5"
+     },
+     {
+      "source": "BW Businessworld",
+      "url": "https://www.businessworld.in/article/adani-wind-s-5-mw-turbine-gets-mnre-nod-bags-1-gw-orders-640775"
+     },
+     {
+      "source": "Saur Energy",
+      "url": "https://www.saurenergy.com/solar-energy-news/adani-winds-5-mw-turbine-secures-mnre-listing-as-1-gw-orders-come-in-12968537"
+     },
+     {
+      "source": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNWl0TDFmbmdmYmNrWlNTUjI5ei1tRG5QR0FZenFiVzRzWGsyOFV4elpJZXhZaGFoa3BFMFlSd3VzZDBIN2NielVzZGxCQ19kd1ktczAtNHlJSS1GTU5Oa2g1QXQwbGdiUUxwQ0g5dkZvcVJJY2Yxb3lDZ0VqUE8tb2tXSEZHa3hySERya3gtTHB5b29nZFJKd1J2QUhQcGxpQU40dE54RURvZzFrWnJmN3haMXRtMG94U0xnUTRxYWZRVFZGeEt6MHRQT1nSAdIBQVVfeXFMTUE1cWFBRzdQaEp1R0xtakkxZnJiUGhGZjRSR0M2QU1Cb1NQTElSdXdGc01wT1dlTVFuRzZRZjY3WjV2QV9aQTlJcll3dnlFX0dVNHN1MFNiVHZNc3hibnlSOWtKdVJUYlJmbzJjQUdnUWZMbkZzSkxhX01fRmkyUTFBVmJuTlN3Skp3bzNEcXM4TENIcFFaVUd0OWhjaC1RRzA3WUNIUmo3WTBGcGU5RkVGcVBhVWxFWFlmUjJoTDAtNUhLaVhDOGZ2TUZ3N2duMTBB?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "2dbd846541dd",
+    "company": "power",
+    "what": "Adani Power's ₹2 trillion expansion drive has generated an estimated ₹80,000 crore in equipment orders for vendors Larsen and Toubro and BHEL.",
+    "why": "Heavy equipment procurement locks in vendor manufacturing slots, demonstrating the physical commitment behind the group's thermal generation targets.",
+    "brief": {
+     "happened": "Adani Power Limited's ₹2 trillion capital expenditure drive is driving significant procurement volumes for major domestic equipment manufacturers. BHEL and Larsen & Toubro have captured roughly ₹80,000 crore in orders connected to the programme. Adani Power now accounts for approximately 40% of the boiler-turbine-generator order books of both BHEL and L&T.",
+     "background": "Adani Power is executing long-term thermal capacity expansions to support base-load power requirements across multiple Indian states.",
+     "next": "Manufacturing delivery and civil foundation work across Adani Power's project sites.",
+     "numbers": [
+      "₹2 trillion total expansion budget",
+      "₹80,000 crore in combined orders to BHEL and L&T",
+      "40% share of BTG order books at BHEL and L&T"
+     ],
+     "views": [
+      "Mint analysis reports Adani Power accounts for around 40% of BHEL and L&T's BTG order books"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "Equipment delivery timeliness from BHEL and L&T to prevent project cost overruns.",
+    "terms": [
+     "BTG",
+     "Order book"
+    ],
+    "title": "Adani Power’s ₹2 trillion expansion sparks bonanza for L&T, Bhel, other vendors",
+    "url": "https://www.livemint.com/companies/adani-power-45gw-expansion-bhel-lt-btg-orders-kirloskar-brothers-thermal-capex-11798613730484.html",
+    "source": "Mint",
+    "coverage": 2,
+    "also": [
+     {
+      "source": "Livemint",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM2gyT04waUtfZHozR252M1hLNWRCdVVzUFVtUldlcVVBclJUNVI4ZVN3Z1FXeXRvNk4wNmVNUjZENXFWVmV1T1F1ODI0eTZLN0RnUk9JOFdnMUFfR29YcVIxOVRxcVRPRERpMkdoa0U5dVdvbFBNNDI5bVpaeVpwWGlLWC1BLW9tVExBMTdIcm9WcmNFTGpWZ29FTlpyRU1CejEwd3FZR1ZhZFNOWEdBNnNlMkdoa3k3NUkwNVlJbnR6RE12Mk1kdE5RXzJoQdIB0wFBVV95cUxNYWNCc0RDN3FYOElxSEo0enBhUlAzWGt0aVFMSVBjRUZ6M01DbEJrRG9RU3Z5OXhBNk1sUm8yOVJSZ05ZTE9HeTJZZFpqTmdCM1ZUR3lQaDAwVmZ0VGpuMU1jWDVCdFRUcGVwVkNYYzQ5c2tVd3d4VDNNQ1dsb1dZc3pYa1JLVXl1Z1c0NnhuWmM1NXF2YTF2bHpjbmM1T2tUUEdNWnhqQ3RfS3RLZm55SXhFU2s5OW5Za1BDeU9JbGpNSmw3Vmxoc3owR1ZYcVU4RzhN?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "4f288363fa7e",
+    "company": "group",
+    "what": "Chairman Gautam Adani issued his 2027 New Year address outlining five generational bets spanning AI, renewables, nuclear energy, aluminium, and aircraft manufacturing.",
+    "why": "Sets the conglomerate's high-level capital allocation roadmap toward strategic sovereignty, high-tech manufacturing, and advanced energy systems.",
+    "brief": {
+     "happened": "Gautam Adani delivered his 2027 New Year message, outlining five long-term pillars: sovereign artificial intelligence data centres, renewable energy and battery storage, nuclear power, aluminium, and aircraft manufacturing. Characterizing energy, infrastructure, and intelligence as the modern currency of national strength, the Chairman highlighted changing trade routes and noted India's recent trade agreements with the US, Canada, and the EU as tailwinds.",
+     "background": "The group's operational footprint has broadened from ports and logistics into power, green technologies, data centres, and industrial manufacturing.",
+     "next": "Release of detailed business plans and capital allocations across the new business verticals.",
+     "numbers": [
+      "5 generational bets outlined",
+      "400,000 employees, partners, and contractors addressed"
+     ],
+     "views": [
+      "Chairman says energy, infrastructure and intelligence will form the new currency of national power",
+      "Business Today reports Chairman challenged the organization to overhaul operations in 2027",
+      "IANS reports focus areas include AI data centres, BESS, nuclear, aluminium, and aircraft manufacturing"
+     ]
+    },
+    "evidence": "official",
+    "watch": "Regulatory approvals and joint venture formations in nuclear and aerospace domains.",
+    "terms": [
+     "BESS",
+     "Sovereign AI"
+    ],
+    "title": "Chairman’s 2027 New Year Message",
+    "url": "https://www.adani.com/newsroom/media-releases/chairmans-2027-new-year-message",
+    "source": "Adani newsroom · Adani Group",
+    "coverage": 1,
+    "also": []
+   },
+   {
+    "id": "b2b6d6ff689b",
+    "company": "legal",
+    "what": "Offshore investor Chang Chung Ling approached the Securities Appellate Tribunal challenging a ₹20 lakh SEBI disclosure penalty linked to the Adani minimum public shareholding probe.",
+    "why": "Highlights continuing appellate activity surrounding market regulator probes into historical public shareholding compliance.",
+    "brief": {
+     "happened": "Taiwan-based investor Chang Chung Ling filed an appeal before the Securities Appellate Tribunal seeking exemption from a ₹20 lakh penalty imposed by SEBI for failing to furnish complete information during its Adani group minimum public shareholding investigation. The appellant argued minimal involvement and offshore status. SEBI did not establish promoter control or public shareholding rule violations in the matter. Separately, Adani entities previously settled related proceedings by paying ₹1.48 crore without admitting guilt.",
+     "background": "SEBI conducted extensive inquiries into offshore fund structures connected to public shareholding limits in listed Adani entities.",
+     "next": "Hearings and judgment by the Securities Appellate Tribunal on the penalty appeal.",
+     "numbers": [
+      "₹20 lakh penalty challenged",
+      "₹1.48 crore settlement previously paid by Adani entities"
+     ],
+     "views": [
+      "Chang Chung Ling argues offshore status and minimal involvement before SAT",
+      "Business Standard reports SEBI did not establish promoter control or MPS violations in the order"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "SAT ruling on offshore investor disclosure obligations.",
+    "terms": [
+     "SAT",
+     "MPS"
+    ],
+    "title": "Chang Chung Ling moves SAT against Sebi's ₹20 lakh penalty in Adani case",
+    "url": "https://flipit.money/flips/chang-chung-ling-challenges-sebis-rs20-lakh-penalty-in-adani-case-before-sat",
+    "source": "Business Standard",
+    "coverage": 2,
+    "also": [
+     {
+      "source": "FlipItMoney",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX0s5cl9BaFpVQS1pc0VoMGJXQW9hNlEzWUItVWdIV2lPUTVOdUIyUENCQl9CNDliQ18wcEFYRDlKTmExTW9pcjBmYUsyU01DQUpmR3VGbFVaTjRsZEtUN0RDQTA0cGkwSmJLRG54V3ZRdDdEaV9LSXgyQmlmdGY1Z0FLNDZHVV90ZUdOcjhBVmhPQW90MjZtUG82ZWJ5RFo1ZjNNT3NR?oc=5"
+     }
+    ]
+   },
+   {
+    "id": "c9ee7b83dbc7",
+    "company": "power",
+    "what": "Adani Power's proposed expansion plan received local support at a public hearing conducted in Bhagalpur.",
+    "why": "Local public support at statutory environmental hearings is essential for securing site clearances and avoiding operational delays.",
+    "brief": {
+     "happened": "Adani Power's proposed expansion plan received local community support during a formal public hearing conducted in Bhagalpur. Public hearings represent a mandatory statutory requirement in India for environmental and industrial clearances before executing plant expansions.",
+     "background": "Adani Power is pursuing regional brownfield and greenfield generation expansions to meet projected baseload power requirements.",
+     "next": "Submission of the public hearing proceedings to environmental authorities for project appraisal.",
+     "views": [
+      "The Times of India reports local support was granted during the Bhagalpur public hearing"
+     ]
+    },
+    "evidence": "independent",
+    "watch": "State and central environmental clearance approvals for the Bhagalpur expansion.",
+    "terms": [
+     "Public hearing"
+    ],
+    "title": "Adani Power’s expansion plan gets local support at public hearing in Bhagalpur",
+    "url": "https://timesofindia.indiatimes.com/city/patna/adani-powers-expansion-plan-gets-local-support-at-public-hearing-in-bhagalpur/articleshow/137204519.cms",
+    "source": "The Times of India",
+    "coverage": 1,
+    "also": []
+   }
+  ],
+  "concept": {
+   "term": "Brownfield vs Greenfield Expansion",
+   "explain": "A greenfield project involves building a brand-new industrial facility entirely from the ground up on previously undeveloped land, whereas a brownfield project expands, modifies, or upgrades an existing operational site. Greenfield projects offer complete design freedom but face longer permitting, land acquisition, and civil construction timelines. Brownfield projects leverage pre-existing logistics, utilities, and regulatory clearances, enabling faster execution at lower capital cost, as shown today by Ambuja Cements commissioning both a 2 MTPA greenfield unit in Rajasthan and a 1.2 MTPA brownfield expansion in Punjab."
+  },
+  "question": {
+   "q": "How does pairing a 5 MW localized wind turbine listing with long-term pumped storage contracts protect the group's integrated power margins?",
+   "a": "Enlisting the 5 MW turbine on the Approved List of Models and Manufacturers captures domestic equipment supply margins internally across captive and IPP projects. Concurrently, contracting 1,500 MW of dispatchable pumped storage at ₹75.50 lakh per MW per annum allows the group to store intermittent wind generation and deliver firm, round-the-clock power at premium commercial tariffs."
+  }
+ },
+ {
   "date": "2026-12-31",
   "headline": "Adani expands wind, data centres, and supply chains while managing operational and political friction",
   "summary": "Adani New Industries secured MNRE listing for its 5 MW turbine backed by 1 GW of orders, while AdaniConneX received an additional Rs 600 crore in JV funding. Concurrently, the group is navigating resistance from foreign airlines at Navi Mumbai Airport and formally refuted political allegations regarding land allotments.",

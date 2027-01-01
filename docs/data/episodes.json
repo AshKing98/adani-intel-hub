@@ -1,5 +1,13 @@
 [
  {
+  "date": "2027-01-01",
+  "kind": "daily",
+  "title": "Adani expands energy capacity, cements manufacturing footprint, and outlines strategic 2027 vision",
+  "file": "audio/daily/2027-01-01.mp3",
+  "words": 538,
+  "secs": 296
+ },
+ {
   "date": "2026-12-31",
   "kind": "daily",
   "title": "Adani expands wind, data centres, and supply chains while managing operational and political friction",
@@ -234,14 +242,6 @@
   "file": "audio/daily/2026-12-02.mp3",
   "words": 641,
   "secs": 360
- },
- {
-  "date": "2026-12-01",
-  "kind": "daily",
-  "title": "Adani charts ₹2.5 lakh crore nuclear foray, battery sales, and airline entry ambitions",
-  "file": "audio/daily/2026-12-01.mp3",
-  "words": 565,
-  "secs": 293
  },
  {
   "date": "2026-11-29",
