@@ -267,6 +267,30 @@
  ],
  "business-moves": [
   {
+   "id": "ff3044556228",
+   "title": "Of a law tweak and Adani’s cement mega merger",
+   "source": "Mint",
+   "tier": "independent",
+   "date": "2027-01-01T21:40:00+05:30",
+   "url": "https://www.livemint.com/companies/news/adani-ambuja-acc-cement-holcim-consolidation-ultratech-11798801644229.html"
+  },
+  {
+   "id": "92a9032fab1a",
+   "title": "Ambuja Cements announces record dates for ACC, Orient Cement merger - What shareholders need to know",
+   "source": "CNBCTV18",
+   "tier": "independent",
+   "date": "2026-12-31T23:49:00+05:30",
+   "url": "https://www.cnbctv18.com/market/ambuja-cements-share-price-record-date-for-orient-cement-acc-merger-announced-details-shareholders-retail-eligibility-returns-20063790.htm"
+  },
+  {
+   "id": "40c1c507b01c",
+   "title": "Adani unveils Rs 2.5 lakh crore nuclear power push as part of five ‘generational bets’",
+   "source": "Telegraph India",
+   "tier": "independent",
+   "date": "2026-12-31T22:31:00+05:30",
+   "url": "https://m.dailyhunt.in/news/india/english/the+telegraph-epaper-thtlgrph/adani+unveils+rs+25+lakh+crore+nuclear+power+push+as+part+of+five+generational+bets-newsid-n738318029"
+  },
+  {
    "id": "3ee0a983b2d4",
    "title": "India Inc's Biggest Deals Of 2026: Sun Pharma, Tata, Adani & Billions In Investments",
    "source": "Business Today",
@@ -305,30 +329,6 @@
    "tier": "independent",
    "date": "2026-12-29T04:29:00+05:30",
    "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-f1-circuit-to-european-ports-inside-gautam-adanis-rs-45000-crore-shopping-spree-in-2026/articleshow/137129294.cms"
-  },
-  {
-   "id": "4e00609b492d",
-   "title": "Adani beats Tata and Reliance in 2026 stock market race with Rs 1.4 lakh crore wealth surge",
-   "source": "The Economic Times",
-   "tier": "independent",
-   "date": "2026-12-24T09:42:32+05:30",
-   "url": "https://m.economictimes.com/markets/stocks/news/adani-beats-tata-and-reliance-in-2026-stock-market-race-with-rs-1-4-lakh-crore-wealth-surge/articleshow/137002438.cms"
-  },
-  {
-   "id": "d67eed673539",
-   "title": "Why Adani Enterprises stock fell 24% in 3 months; Can it bounce back? Buy, sell or hold? Here's what analysts say",
-   "source": "Livemint",
-   "tier": "independent",
-   "date": "2026-12-22T15:50:05+05:30",
-   "url": "https://www.livemint.com/market/stock-market-news/why-adani-enterprises-stock-fell-24-in-3-months-can-it-bounce-back-buy-sell-or-hold-here-what-analysts-say-11797931623440.html"
-  },
-  {
-   "id": "445c46ea3757",
-   "title": "NCLT approves merger of Orient Cement with Ambuja Cements",
-   "source": "ET Realty",
-   "tier": "independent",
-   "date": "2026-12-18T13:45:00+05:30",
-   "url": "https://www.equitybulls.com/news/380958/lcc-projects-wins-service-orders-worth-565-07"
   }
  ]
 }
